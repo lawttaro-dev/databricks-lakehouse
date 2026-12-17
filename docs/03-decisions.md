@@ -104,3 +104,12 @@ Short log of decisions taken, newest last. Each entry: context, decision, conseq
 - **Alternatives:** full scope in qa too (twice the load on LoC); copying dev's landing into prod (mixes environments); a Databricks schedule for the job (could run before the extraction ends).
 - **Consequences:** prod silver is at most one day old. The backfill end year is fixed in the workflow and must be bumped each January. GitHub disables scheduled workflows after 60 days without repository activity.
 
+## ADR-015 — Keep Free Edition, and keep it alive with a human login
+
+- **Context:** Free Edition refuses new job runs (`FEATURE_DISABLED`) once no human has used the workspace for about 4-6 days, and accepts them again shortly after the owner logs in (see the 2026-12-17 entry in `06-lessons-learned.md`). Scheduled runs come from a service principal, so they never count as activity.
+- **Decision:**
+  - Stay on Free Edition. The owner logs in to the workspace at least every 3 days.
+  - The extract workflow runs jobs through `.github/scripts/run-job.sh`: a refused run is a warning while the job last succeeded less than 2 days ago, and a failure after that, with "log in to the workspace" as the action.
+- **Alternatives:** a paid workspace (no block, a few USD a day at our ~1 DBU/day, needs an account migration); running CI with the owner's personal credentials to look like human activity (works around a platform control, risks the account, puts personal credentials in GitHub: rejected); a Databricks-native schedule (the block is organization-wide, so it would most likely be refused too).
+- **Consequences:** the pipeline depends on the owner's routine; an absence of more than ~4 days pauses bronze/silver, while extraction keeps landing files that the first run afterwards ingests. Revisit if the project gets real users.
+
