@@ -50,5 +50,7 @@ databricks bundle deploy -t dev  # ask before running: writes to the workspace
 ## Safety
 
 - Free to run: tests, linters, `bundle validate`, read-only CLI/SQL queries.
-- Ask first: `bundle deploy`/`run`, anything that writes to the workspace or Unity Catalog, `git push`, creating or changing GitHub settings or secrets.
+- Free to do on a branch: create it, commit, `git push`, open the PR and fix it until CI is green. Never merge: merging is the owner's call (it deploys to qa).
+- Free in `dev` only: `bundle deploy -t dev`, `bundle run -t dev`, writes to the `dev` catalog.
+- Ask first: anything touching `qa` or `prod` (deploy, run, writes), pushing to `main`, tags, workspace-level settings, creating or changing GitHub settings or secrets.
 - Never commit secrets. CI authenticates as a service principal (OAuth M2M) through GitHub secrets.
