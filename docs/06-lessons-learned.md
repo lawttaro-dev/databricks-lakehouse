@@ -2,11 +2,13 @@
 
 What surprised us while building, newest first. Each entry: what happened, why, and what we changed. Decisions themselves live in [03-decisions.md](03-decisions.md).
 
-## 2026-12-17 — The Databricks run block comes and goes
+## 2026-12-17 — The Databricks run block follows our own inactivity
 
-- **It is an organization-level block, not a permission problem.** Job runs were refused from 11-21 to 12-08, worked from 12-09 to 12-12 with the same service principal and the same GitHub workflow, and were refused again from 12-13. A 401/403 would mean credentials or grants; this message means Databricks stopped all new runs.
-- **No usage is recorded while it lasts.** `system.billing.usage` has no rows for those days, not even storage, although normal usage is ~1 DBU/day. SQL warehouses still answer queries.
-- **Changes:** the extract workflow runs jobs through `.github/scripts/run-job.sh`, which turns this one error into a warning and a step-summary note, so scheduled runs stay green and the daily email only arrives for something we can act on. The extraction keeps landing files, and the first run after the block lifts ingests them all.
+- **It is not a permission problem, a quota or an outage.** Job runs were refused (`FEATURE_DISABLED`) from 11-13 to 11-16, from 11-21 to 12-08 and from 12-13 to 12-17, with the same service principal that succeeded on the days in between.
+- **The audit log explained it.** `system.access.audit` shows the block starting 4-6 days after the last human event in the workspace, and lifting within hours of the owner logging in, three times out of three (11-16: refused 09:03, login 15:04, accepted 15:29; 12-09: login 13:14, accepted 13:33; 12-17: refused 13:14, login 18:05, accepted 18:23). Undocumented; our reading is that Free Edition pauses unattended automation.
+- **Look at the audit log before blaming the platform.** We first concluded "Databricks is blocking us and nothing can be done"; one query grouping events per day by human vs service principal showed the pattern.
+- **No usage is recorded while it lasts**, not even storage, which made billing look like the place to search.
+- **Changes:** ADR-015. The extract workflow runs jobs through `.github/scripts/run-job.sh`: a warning on the first blocked day, a failure (and an email that says "log in") once the job has not succeeded for 2 days.
 
 ## 2026-11-16 — Nine red scheduled runs
 
