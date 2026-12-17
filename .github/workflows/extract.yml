@@ -36,7 +36,7 @@ jobs:
         run: uv run lakehouse-extract --mode window --window-years 1 --countries CL --catalog qa
       - name: Run loc-sru (bronze -> silver)
         if: ${{ !cancelled() }}  # ingest whatever landed, even if a partition failed
-        run: databricks bundle run -t qa loc_sru
+        run: .github/scripts/run-job.sh qa loc_sru
 
   prod:
     needs: qa
@@ -61,4 +61,4 @@ jobs:
         run: uv run lakehouse-extract --mode window --catalog prod --max-requests 600
       - name: Run loc-sru (bronze -> silver)
         if: ${{ !cancelled() }}
-        run: databricks bundle run -t prod loc_sru
+        run: .github/scripts/run-job.sh prod loc_sru

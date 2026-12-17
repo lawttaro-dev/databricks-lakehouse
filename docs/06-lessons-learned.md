@@ -2,6 +2,12 @@
 
 What surprised us while building, newest first. Each entry: what happened, why, and what we changed. Decisions themselves live in [03-decisions.md](03-decisions.md).
 
+## 2026-12-17 — The Databricks run block comes and goes
+
+- **It is an organization-level block, not a permission problem.** Job runs were refused from 11-21 to 12-08, worked from 12-09 to 12-12 with the same service principal and the same GitHub workflow, and were refused again from 12-13. A 401/403 would mean credentials or grants; this message means Databricks stopped all new runs.
+- **No usage is recorded while it lasts.** `system.billing.usage` has no rows for those days, not even storage, although normal usage is ~1 DBU/day. SQL warehouses still answer queries.
+- **Changes:** the extract workflow runs jobs through `.github/scripts/run-job.sh`, which turns this one error into a warning and a step-summary note, so scheduled runs stay green and the daily email only arrives for something we can act on. The extraction keeps landing files, and the first run after the block lifts ingests them all.
+
 ## 2026-11-16 — Nine red scheduled runs
 
 - **Owning a catalog does not let you read its tables.** qa/prod tables are owned by the service principal that created them; the catalog owner could manage grants but got `INSUFFICIENT_PERMISSIONS` on `SELECT`. `infra/grants.sql` now gives `account users` read-only access (`USE`, `SELECT`, `READ VOLUME`) on qa and prod.
