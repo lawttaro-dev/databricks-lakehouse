@@ -106,10 +106,22 @@ Short log of decisions taken, newest last. Each entry: context, decision, conseq
 
 ## ADR-015 — Keep Free Edition, and keep it alive with a human login
 
+**Superseded by ADR-016 (2026-12-17).**
+
 - **Context:** Free Edition refuses new job runs (`FEATURE_DISABLED`) once no human has used the workspace for about 4-6 days, and accepts them again shortly after the owner logs in (see the 2026-12-17 entry in `06-lessons-learned.md`). Scheduled runs come from a service principal, so they never count as activity.
 - **Decision:**
   - Stay on Free Edition. The owner logs in to the workspace at least every 3 days.
   - The extract workflow runs jobs through `.github/scripts/run-job.sh`: a refused run is a warning while the job last succeeded less than 2 days ago, and a failure after that, with "log in to the workspace" as the action.
 - **Alternatives:** a paid workspace (no block, a few USD a day at our ~1 DBU/day, needs an account migration); running CI with the owner's personal credentials to look like human activity (works around a platform control, risks the account, puts personal credentials in GitHub: rejected); a Databricks-native schedule (the block is organization-wide, so it would most likely be refused too).
 - **Consequences:** the pipeline depends on the owner's routine; an absence of more than ~4 days pauses bronze/silver, while extraction keeps landing files that the first run afterwards ingests. Revisit if the project gets real users.
+
+## ADR-016 — The Free Edition run block is a limit of the lab, not something to work around
+
+- **Context:** ADR-015 made the owner part of the pipeline (log in every 3 days, an email when runs are blocked). That contradicts the project's goal: an architecture that runs unattended and moves to a paid account by changing bundle targets only. Free Edition was a budget constraint, never part of the design. prod has no consumers yet, so a few days of stale silver cost nothing.
+- **Decision:**
+  - Accept that on Free Edition bronze/silver are refreshed only while the workspace is in use. Extraction keeps landing files every day; the first accepted run ingests them all, so nothing is lost.
+  - A refused run is always a warning in the extract workflow (`.github/scripts/run-job.sh`), never a failure or an email. No login routine, no reminders.
+  - Move qa and prod to a paid workspace (serverless pay-as-you-go, dev stays on Free Edition) when gold exists and someone consumes the catalog. That move is also the test of the portability promise.
+- **Alternatives:** ADR-015 (the owner as a pipeline component); paying now (freshness nobody uses yet); running CI with the owner's credentials to look like human activity (works around a platform control: rejected).
+- **Consequences:** prod silver can lag by days or weeks while nobody uses the workspace; the step summary of each extract run says when a run was refused. "Refreshed daily" holds for extraction, not for bronze/silver, until the paid move.
 
