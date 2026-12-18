@@ -1,0 +1,313 @@
+{
+ "part": 40,
+ "file_mb": 98.7,
+ "records": 250000,
+ "latam_any": 17449,
+ "latam_about_geo_043": 11215,
+ "latam_about_subject_words": 10203,
+ "latam_published_008": 15376,
+ "published_by_country": {
+  "BR": 3579,
+  "AR": 3236,
+  "MX": 3128,
+  "CO": 875,
+  "VE": 741,
+  "PE": 499,
+  "CU": 475,
+  "BO": 380,
+  "UY": 330,
+  "PA": 277,
+  "CR": 249,
+  "CL": 225,
+  "GT": 209,
+  "EC": 192,
+  "HN": 191,
+  "DO": 173,
+  "PR": 160,
+  "PY": 155,
+  "SV": 123,
+  "NI": 94,
+  "HT": 85
+ },
+ "about_by_country_words": {
+  "BR": 2740,
+  "MX": 2733,
+  "AR": 1860,
+  "CO": 620,
+  "CU": 472,
+  "VE": 441,
+  "PE": 411,
+  "BO": 369,
+  "CL": 268,
+  "UY": 252,
+  "EC": 176,
+  "PY": 132
+ },
+ "decades": {
+  "0770s": 2,
+  "1000s": 1,
+  "1470s": 9,
+  "1480s": 28,
+  "1490s": 34,
+  "1500s": 1,
+  "1510s": 4,
+  "1520s": 1,
+  "1540s": 1,
+  "1550s": 3,
+  "1560s": 4,
+  "1570s": 2,
+  "1580s": 1,
+  "1590s": 3,
+  "1600s": 7,
+  "1610s": 7,
+  "1620s": 2,
+  "1630s": 5,
+  "1640s": 4,
+  "1650s": 4,
+  "1660s": 5,
+  "1670s": 8,
+  "1680s": 10,
+  "1690s": 15,
+  "1700s": 10,
+  "1710s": 17,
+  "1720s": 16,
+  "1730s": 7,
+  "1740s": 8,
+  "1750s": 17,
+  "1760s": 20,
+  "1770s": 30,
+  "1780s": 55,
+  "1790s": 44,
+  "1800s": 41,
+  "1810s": 26,
+  "1820s": 33,
+  "1830s": 46,
+  "1840s": 241,
+  "1850s": 84,
+  "1860s": 100,
+  "1870s": 120,
+  "1880s": 252,
+  "1890s": 391,
+  "1900s": 597,
+  "1910s": 657,
+  "1920s": 421,
+  "1930s": 429,
+  "1940s": 260,
+  "1950s": 221,
+  "1960s": 232,
+  "1970s": 281,
+  "1980s": 560,
+  "1990s": 1364,
+  "2000s": 13422,
+  "2010s": 229549,
+  "2100s": 2,
+  "9990s": 12,
+  "unknown": 274
+ },
+ "latam_decades": {
+  "1780s": 5,
+  "1790s": 1,
+  "1800s": 1,
+  "1820s": 1,
+  "1830s": 1,
+  "1840s": 3,
+  "1850s": 3,
+  "1860s": 2,
+  "1870s": 4,
+  "1880s": 2,
+  "1890s": 5,
+  "1900s": 6,
+  "1910s": 6,
+  "1920s": 8,
+  "1930s": 9,
+  "1940s": 12,
+  "1950s": 26,
+  "1960s": 36,
+  "1970s": 23,
+  "1980s": 21,
+  "1990s": 43,
+  "2000s": 1573,
+  "2010s": 15642,
+  "unknown": 16
+ },
+ "samples": [
+  {
+   "001": "  2012376592",
+   "year": "2011",
+   "pub": "dcu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Collecting the pre-Columbian past : a symposium at Dumbarton Oaks, 6th and 7th October 1990 /"
+  },
+  {
+   "001": "  2012376595",
+   "year": "2006",
+   "pub": "ht",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "André Paul Wesner Osias : mémoires et souvenirs d'un Haïtien pas comme les autres /"
+  },
+  {
+   "001": "  2012376611",
+   "year": "2009",
+   "pub": "enk",
+   "geo": [
+    "n------",
+    "n-mx---"
+   ],
+   "title": "Filming Pancho : how Hollywood shaped the Mexican Revolution /"
+  },
+  {
+   "001": "  2012376622",
+   "year": "2012",
+   "pub": "nyu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Brazil on the rise : the story of a country transformed /"
+  },
+  {
+   "001": "  2012376843",
+   "year": "2011",
+   "pub": "txu",
+   "geo": [
+    "n-us-tx",
+    "n-mx---"
+   ],
+   "title": "Marfa rocks : a Chef Brett mystery /"
+  },
+  {
+   "001": "  2012377000",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---",
+    "n-mx---"
+   ],
+   "title": "La educación libertaria en la Argentina y en México, 1861-1945 /"
+  },
+  {
+   "001": "  2012377001",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Acerca de la epifanía de la Virgen de Luján : acuerdos y desacuerdos /"
+  },
+  {
+   "001": "  2012377002",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Buenos Aires, pasado y presente : español, English, français /"
+  },
+  {
+   "001": "  2012377003",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "La historia del fútbol argentino : en 1.500 frases /"
+  },
+  {
+   "001": "  2012377004",
+   "year": "2010",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Beatriz Castillo : honrar la vida /"
+  },
+  {
+   "001": "  2012377006",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "110 : más de un siglo rojo y blanco /"
+  },
+  {
+   "001": "  2012377007",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Salud en las metrópolis : desafíos en el conurbano bonaerense /"
+  },
+  {
+   "001": "  2012377008",
+   "year": "2010",
+   "pub": "ag",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Amores y tribulaciones de un cubano /"
+  },
+  {
+   "001": "  2012377009",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "El país invisible : debates sobre la Argentina reciente /"
+  },
+  {
+   "001": "  2012377010",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-uy---"
+   ],
+   "title": "Dilemas de la intervención estatal en la economía : autonomía administrativa y control político en la temprana historia del Banco República, 1896-1931 /"
+  },
+  {
+   "001": "  2012377011",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "La gracia disciplinada : detrás de los muros del Asilo Unzué : Mar del Plata, 1912-1955 /"
+  },
+  {
+   "001": "  2012377013",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [],
+   "title": "Borges y los otros : Jornadas VII-X : (2007-2010) /"
+  },
+  {
+   "001": "  2012377014",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Pasado y presente del anarquismo y del anarcosindicalismo en Colombia /"
+  },
+  {
+   "001": "  2012377015",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [],
+   "title": "El libro de los plagios /"
+  },
+  {
+   "001": "  2012377016",
+   "year": "2011",
+   "pub": "ag",
+   "geo": [],
+   "title": "Gestión de colecciones /"
+  }
+ ]
+}

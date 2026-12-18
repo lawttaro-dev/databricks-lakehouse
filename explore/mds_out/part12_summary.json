@@ -1,0 +1,299 @@
+{
+ "part": 12,
+ "file_mb": 63.1,
+ "records": 250000,
+ "latam_any": 17235,
+ "latam_about_geo_043": 10214,
+ "latam_about_subject_words": 9302,
+ "latam_published_008": 14417,
+ "published_by_country": {
+  "BR": 5026,
+  "MX": 1891,
+  "AR": 1593,
+  "CO": 982,
+  "VE": 963,
+  "PE": 650,
+  "CL": 598,
+  "UY": 465,
+  "BO": 341,
+  "CU": 281,
+  "CR": 281,
+  "PR": 252,
+  "EC": 224,
+  "HT": 165,
+  "DO": 148,
+  "GT": 121,
+  "SV": 106,
+  "NI": 96,
+  "PY": 88,
+  "HN": 83,
+  "PA": 63
+ },
+ "about_by_country_words": {
+  "BR": 3297,
+  "MX": 1759,
+  "AR": 905,
+  "CO": 741,
+  "PE": 632,
+  "VE": 550,
+  "CL": 445,
+  "UY": 318,
+  "BO": 315,
+  "CU": 304,
+  "EC": 150,
+  "PY": 100
+ },
+ "decades": {
+  "1470s": 1,
+  "1490s": 4,
+  "1500s": 4,
+  "1510s": 1,
+  "1520s": 1,
+  "1530s": 2,
+  "1540s": 2,
+  "1550s": 4,
+  "1560s": 5,
+  "1570s": 8,
+  "1580s": 3,
+  "1590s": 11,
+  "1600s": 6,
+  "1610s": 9,
+  "1620s": 10,
+  "1630s": 3,
+  "1640s": 2,
+  "1650s": 6,
+  "1660s": 8,
+  "1670s": 4,
+  "1680s": 6,
+  "1690s": 9,
+  "1700s": 7,
+  "1710s": 8,
+  "1720s": 9,
+  "1730s": 5,
+  "1740s": 10,
+  "1750s": 10,
+  "1760s": 15,
+  "1770s": 21,
+  "1780s": 15,
+  "1790s": 18,
+  "1800s": 36,
+  "1810s": 25,
+  "1820s": 45,
+  "1830s": 53,
+  "1840s": 78,
+  "1850s": 52,
+  "1860s": 66,
+  "1870s": 119,
+  "1880s": 123,
+  "1890s": 168,
+  "1900s": 766,
+  "1910s": 255,
+  "1920s": 432,
+  "1930s": 587,
+  "1940s": 934,
+  "1950s": 1756,
+  "1960s": 19396,
+  "1970s": 167646,
+  "1980s": 56396,
+  "1990s": 21,
+  "2000s": 3,
+  "2960s": 1,
+  "9990s": 1,
+  "unknown": 814
+ },
+ "latam_decades": {
+  "1620s": 1,
+  "1750s": 1,
+  "1800s": 2,
+  "1820s": 7,
+  "1830s": 2,
+  "1840s": 11,
+  "1850s": 4,
+  "1860s": 4,
+  "1870s": 11,
+  "1880s": 6,
+  "1890s": 6,
+  "1900s": 86,
+  "1910s": 16,
+  "1920s": 22,
+  "1930s": 31,
+  "1940s": 48,
+  "1950s": 134,
+  "1960s": 1127,
+  "1970s": 14512,
+  "1980s": 1186,
+  "1990s": 1,
+  "unknown": 17
+ },
+ "samples": [
+  {
+   "001": "   79008868 ",
+   "year": "1980",
+   "pub": "nyu",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "Guitarrero Cave : early man in the Andes /"
+  },
+  {
+   "001": "   79009142 ",
+   "year": "1979",
+   "pub": "nbu",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "The fall of the royal government in Peru /"
+  },
+  {
+   "001": "   79009207 ",
+   "year": "1969",
+   "pub": "flu",
+   "geo": [],
+   "title": "Mexico income tax service."
+  },
+  {
+   "001": "   79009253 ",
+   "year": "1979",
+   "pub": "mau",
+   "geo": [],
+   "title": "The wonderful country /"
+  },
+  {
+   "001": "   79009345 ",
+   "year": "1823",
+   "pub": "enk",
+   "geo": [
+    "nw-----"
+   ],
+   "title": "A brief view of the nature and effects of Negro slavery, as it exists in the colonies of Great Britain."
+  },
+  {
+   "001": "   79009347 ",
+   "year": "1979",
+   "pub": "miu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "New towns for colonial Brazil : spatial and social planning of the eighteenth century /"
+  },
+  {
+   "001": "   79009436 ",
+   "year": "1979",
+   "pub": "dcu",
+   "geo": [
+    "ncpn---",
+    "s------"
+   ],
+   "title": "Vertebrate ecology in the northern neotropics /"
+  },
+  {
+   "001": "   79009496 ",
+   "year": "1979",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Tzintzuntzan : Mexican peasants in a changing world /"
+  },
+  {
+   "001": "   79009557 ",
+   "year": "1980",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Aztecs /"
+  },
+  {
+   "001": "   79009955 ",
+   "year": "1979",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexico /"
+  },
+  {
+   "001": "   79010158 ",
+   "year": "1979",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Fire and blood : a history of Mexico /"
+  },
+  {
+   "001": "   79010172 ",
+   "year": "1979",
+   "pub": "flu",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "The craft of community study : fieldwork dialogues /"
+  },
+  {
+   "001": "   79010311 ",
+   "year": "1979",
+   "pub": "pau",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Chile at the turning point : lessons of the socialist years, 1970-1973 /"
+  },
+  {
+   "001": "   79010313 ",
+   "year": "1979",
+   "pub": "pau",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Revolutionary Cuba in the world arena /"
+  },
+  {
+   "001": "   79010463 ",
+   "year": "1980",
+   "pub": "pr",
+   "geo": [],
+   "title": "Versos de cada día : estampas numeradas /"
+  },
+  {
+   "001": "   79010687 ",
+   "year": "1979",
+   "pub": "mau",
+   "geo": [
+    "n-us-ca"
+   ],
+   "title": "Chicanos in a changing society : from Mexican pueblos to American barrios in Santa Barbara and southern California, 1848-1930 /"
+  },
+  {
+   "001": "   79010689 ",
+   "year": "1979",
+   "pub": "mau",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Dialectical societies : the Gê and Bororo of central Brazil /"
+  },
+  {
+   "001": "   79010817 ",
+   "year": "1967",
+   "pub": "cu",
+   "geo": [],
+   "title": "Cuba's position on the Middle East crisis."
+  },
+  {
+   "001": "   79010939 ",
+   "year": "1970",
+   "pub": "nyu",
+   "geo": [],
+   "title": "The World and its peoples: Mexico."
+  },
+  {
+   "001": "   79010963 ",
+   "year": "1969",
+   "pub": "ilu",
+   "geo": [],
+   "title": "In Castro's clutches."
+  }
+ ]
+}

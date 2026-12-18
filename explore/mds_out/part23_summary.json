@@ -1,0 +1,308 @@
+{
+ "part": 23,
+ "file_mb": 73.6,
+ "records": 250000,
+ "latam_any": 20437,
+ "latam_about_geo_043": 12111,
+ "latam_about_subject_words": 10175,
+ "latam_published_008": 17714,
+ "published_by_country": {
+  "MX": 4345,
+  "BR": 2598,
+  "AR": 2174,
+  "CO": 1094,
+  "PE": 1013,
+  "VE": 993,
+  "CL": 953,
+  "BO": 633,
+  "EC": 577,
+  "CR": 511,
+  "UY": 414,
+  "DO": 328,
+  "CU": 325,
+  "PR": 325,
+  "GT": 297,
+  "PY": 246,
+  "PA": 238,
+  "HN": 213,
+  "NI": 204,
+  "SV": 140,
+  "HT": 93
+ },
+ "about_by_country_words": {
+  "MX": 3329,
+  "BR": 1829,
+  "AR": 1090,
+  "PE": 876,
+  "CO": 691,
+  "CL": 519,
+  "VE": 506,
+  "BO": 448,
+  "EC": 356,
+  "CU": 336,
+  "UY": 246,
+  "PY": 172
+ },
+ "decades": {
+  "1000s": 2,
+  "1380s": 1,
+  "1430s": 1,
+  "1450s": 1,
+  "1470s": 2,
+  "1480s": 3,
+  "1490s": 2,
+  "1500s": 26,
+  "1510s": 32,
+  "1520s": 12,
+  "1530s": 13,
+  "1540s": 36,
+  "1550s": 41,
+  "1560s": 43,
+  "1570s": 73,
+  "1580s": 49,
+  "1590s": 36,
+  "1600s": 58,
+  "1610s": 31,
+  "1620s": 33,
+  "1630s": 32,
+  "1640s": 40,
+  "1650s": 44,
+  "1660s": 55,
+  "1670s": 40,
+  "1680s": 44,
+  "1690s": 38,
+  "1700s": 26,
+  "1710s": 36,
+  "1720s": 44,
+  "1730s": 52,
+  "1740s": 43,
+  "1750s": 24,
+  "1760s": 34,
+  "1770s": 34,
+  "1780s": 40,
+  "1790s": 44,
+  "1800s": 94,
+  "1810s": 25,
+  "1820s": 68,
+  "1830s": 65,
+  "1840s": 71,
+  "1850s": 105,
+  "1860s": 198,
+  "1870s": 389,
+  "1880s": 452,
+  "1890s": 693,
+  "1900s": 1480,
+  "1910s": 584,
+  "1920s": 1399,
+  "1930s": 1527,
+  "1940s": 1610,
+  "1950s": 1515,
+  "1960s": 1724,
+  "1970s": 2760,
+  "1980s": 12818,
+  "1990s": 221090,
+  "2000s": 41,
+  "unknown": 127
+ },
+ "latam_decades": {
+  "1560s": 1,
+  "1590s": 2,
+  "1650s": 1,
+  "1760s": 2,
+  "1770s": 2,
+  "1780s": 2,
+  "1800s": 1,
+  "1820s": 2,
+  "1830s": 5,
+  "1840s": 6,
+  "1850s": 7,
+  "1860s": 5,
+  "1870s": 16,
+  "1880s": 9,
+  "1890s": 13,
+  "1900s": 123,
+  "1910s": 27,
+  "1920s": 49,
+  "1930s": 68,
+  "1940s": 75,
+  "1950s": 106,
+  "1960s": 145,
+  "1970s": 293,
+  "1980s": 2431,
+  "1990s": 17029,
+  "2000s": 1,
+  "unknown": 16
+ },
+ "samples": [
+  {
+   "001": "   93136605 ",
+   "year": "1993",
+   "pub": "bo",
+   "geo": [],
+   "title": "Antología de poesías."
+  },
+  {
+   "001": "   93136621 ",
+   "year": "1992",
+   "pub": "ck",
+   "geo": [],
+   "title": "Las vueltas del baile /"
+  },
+  {
+   "001": "   93136682 ",
+   "year": "1978",
+   "pub": "mx",
+   "geo": [
+    "e-au---"
+   ],
+   "title": "Freud psicoanalizado /"
+  },
+  {
+   "001": "   93136690 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [],
+   "title": "Tres levantamientos populares : Pugachóv, Túpac Amaru, Hidalgo /"
+  },
+  {
+   "001": "   93136703 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "La Formación de América Latina : la época colonial /"
+  },
+  {
+   "001": "   93136718 ",
+   "year": "1992",
+   "pub": "pn",
+   "geo": [],
+   "title": "La cabeza del cangrejo /"
+  },
+  {
+   "001": "   93136719 ",
+   "year": "1952",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Cocina mexicana de abolengo /"
+  },
+  {
+   "001": "   93136725 ",
+   "year": "1991",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Hechizo de Oaxaca."
+  },
+  {
+   "001": "   93136743 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [
+    "n-mx---",
+    "n-us---",
+    "e------"
+   ],
+   "title": "La pintura militar de México en el siglo XIX /"
+  },
+  {
+   "001": "   93136775 ",
+   "year": "1990",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Chiapas /"
+  },
+  {
+   "001": "   93136796 ",
+   "year": "1992",
+   "pub": "dcu",
+   "geo": [
+    "nwpr---",
+    "n-us---"
+   ],
+   "title": "Proceso plebiscitario, 1989-1991 = Political status referendum, 1989-1991."
+  },
+  {
+   "001": "   93136812 ",
+   "year": "1992",
+   "pub": "au",
+   "geo": [
+    "s-pe---",
+    "e-au---"
+   ],
+   "title": "Brücken in die Zukunft : textile Kunst vor Kolumbus /"
+  },
+  {
+   "001": "   93136869 ",
+   "year": "1992",
+   "pub": "ag",
+   "geo": [],
+   "title": "Argentina y Japón : se conocieron en el violento amanecer del mundo moderno /"
+  },
+  {
+   "001": "   93136875 ",
+   "year": "1992",
+   "pub": "gt",
+   "geo": [],
+   "title": "Estudio de las artes y artesanías populares de Guatemala."
+  },
+  {
+   "001": "   93136883 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "El Ejército y Fuerza Aérea mexicanos /"
+  },
+  {
+   "001": "   93136904 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [],
+   "title": "El árbol de los nombres /"
+  },
+  {
+   "001": "   93136912 ",
+   "year": "1992",
+   "pub": "gt",
+   "geo": [
+    "ncgt---"
+   ],
+   "title": "Estampas del recuerdo /"
+  },
+  {
+   "001": "   93136915 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Oratorios de San Felipe Neri en México : y un testimonio vivo, la fundación del Oratorio de San Felipe Neri en la villa de Orizaba /"
+  },
+  {
+   "001": "   93136924 ",
+   "year": "1992",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Calendario de palabras : doce poetas jóvenes de Jalisco."
+  },
+  {
+   "001": "   93136927 ",
+   "year": "1990",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "100 años en la vida de Guadalajara /"
+  }
+ ]
+}

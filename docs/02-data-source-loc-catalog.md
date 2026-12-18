@@ -22,7 +22,7 @@ Status: **access validated by hand (Nov 2026)**. Exploration scripts live in [`e
 | Source | Adds | Access | Cadence |
 |---|---|---|---|
 | Open Library dumps | 20M+ editions worldwide, JSON, ISBNs, work/edition links | Monthly dumps on archive.org (~12 GB) | Monthly |
-| LoC MDSConnect | ~25M MARC records worldwide, bulk (approx. 1968–2014); weekly updates are paid | Bulk files | Static |
+| LoC MDSConnect | Books All 2016: 10.5M book records worldwide, 639k about or published in Latin America (measured, see [below](#bulk-snapshot-mdsconnect-books-all-2016)) | 43 bulk files, binary MARC 21 or MARCXML | Static (2016 snapshot); weekly updates are paid |
 | OpenAlex | Scholarly works with author-institution country and pre-computed topics | Free API + S3 snapshot | Daily/monthly |
 | National libraries | What was actually published per country (legal deposit) | SRU / OAI-PMH / Z39.50, to be surveyed | Varies |
 
@@ -126,6 +126,32 @@ Records per publication year, subject = name OR adjective (from `explore/sru_out
 - 2020 drop in all four countries, likely pandemic (acquisition/cataloging halted). Inferred, not verified.
 - Estimate for Latin America: ~6,500 records per publication year, ~500k records for 1900–2025.
 
+## Bulk snapshot: MDSConnect Books All 2016
+
+Measured on 2026-12-17 with `explore/mds_explore.py` over all 43 parts (2.9 GB gzipped, binary MARC 21 UTF-8; the same parts exist as MARCXML).
+
+| Measure | Value |
+|---|---|
+| Book records | 10,543,015 |
+| About or published in Latin America (any of the three below) | **639,403** (6.1%) |
+| Published in Latin America (008/15-17, 21 countries) | 535,980 |
+| About Latin America by geographic code (043 `s-`, `n-mx`, `nc`, `nw`) | 369,963 |
+| About a country by subject words (650/651, like the SRU query) | 355,406 |
+| Coverage | Mostly 1960s–2016: 1970s 73k, 1980s 111k, 1990s 132k, 2000s 158k, 2010s 59k |
+
+Published in, top countries: Brazil 135k, Mexico 93k, Argentina 82k, Colombia 33k, Venezuela 28k, Peru 26k, Chile 24k.
+
+**Overlap with prod silver (by LCCN):** 79,937 records are in both. That is 57% of silver; the rest of silver is mostly 2017+ (after the snapshot). MDSConnect adds **559,466 records** we do not have: more countries, older years, and works published in the region whose subjects do not name the country.
+
+Quirks:
+
+| Quirk | Handling |
+|---|---|
+| **001 is the LCCN here, but LoC's internal record id in SRU** (`00002972` vs `2082759`): the same catalog with two different keys | Join and merge the two loads on the normalized LCCN (010 $a), not on 001 |
+| Downloads sit behind Cloudflare: HTTP 520/522 now and then | Retry with backoff, 5 s between files |
+| The server sometimes closes a download early without an error, or stalls mid-file for hours | Compare with `Content-Length`, read the gzip to the end, cap each file at 10 minutes, write to a temp name |
+| The "combined" file reports exactly 2 GiB of `Content-Length` | Use the 43 parts |
+
 ## Load strategy
 
 | Load | Scope | Cadence | Cost (estimate) |
@@ -164,3 +190,5 @@ python3 sru_explore.py sample --terms Argentina Argentine --year 1950 --limit 25
 - `explore/sru_out/`: counts CSVs and a flattened JSONL sample.
 - `explore/sru_samples/`: raw MARCXML and DC responses.
 - `explore/hlas_probe.py`: loc.gov JSON API probe (currently blocked, kept for reference).
+- `explore/mds_explore.py`: MDSConnect Books All 2016: `scan` downloads and measures the 43 parts (resumable, raw files in the gitignored `explore/mds_raw/`), `overlap` compares their Latin American LCCNs with silver. Results in `explore/mds_out/`.
+- `explore/nlp_probe.py`: embeddings and topic detection on a silver sample through the UNC Supercómputo LLM service (see `06-lessons-learned.md`, 2026-12-17). Results in `explore/nlp_out/`.

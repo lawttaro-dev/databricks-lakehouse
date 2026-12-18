@@ -1,0 +1,285 @@
+{
+ "part": 11,
+ "file_mb": 63.2,
+ "records": 250000,
+ "latam_any": 13016,
+ "latam_about_geo_043": 7549,
+ "latam_about_subject_words": 7123,
+ "latam_published_008": 10562,
+ "published_by_country": {
+  "BR": 3279,
+  "AR": 1537,
+  "MX": 1213,
+  "VE": 716,
+  "CO": 704,
+  "PE": 630,
+  "CL": 442,
+  "UY": 391,
+  "BO": 303,
+  "EC": 229,
+  "CU": 214,
+  "PR": 156,
+  "CR": 143,
+  "DO": 142,
+  "HN": 116,
+  "PY": 79,
+  "GT": 69,
+  "PA": 62,
+  "SV": 53,
+  "NI": 47,
+  "HT": 37
+ },
+ "about_by_country_words": {
+  "BR": 2252,
+  "MX": 1322,
+  "AR": 849,
+  "PE": 561,
+  "CO": 519,
+  "VE": 427,
+  "CL": 381,
+  "BO": 263,
+  "UY": 252,
+  "CU": 212,
+  "EC": 150,
+  "PY": 84
+ },
+ "decades": {
+  "1400s": 1,
+  "1470s": 1,
+  "1480s": 5,
+  "1490s": 10,
+  "1500s": 4,
+  "1510s": 2,
+  "1530s": 5,
+  "1540s": 10,
+  "1550s": 3,
+  "1560s": 6,
+  "1570s": 8,
+  "1580s": 14,
+  "1590s": 13,
+  "1600s": 6,
+  "1610s": 5,
+  "1620s": 5,
+  "1630s": 2,
+  "1640s": 5,
+  "1650s": 8,
+  "1660s": 13,
+  "1670s": 5,
+  "1680s": 6,
+  "1690s": 15,
+  "1700s": 7,
+  "1710s": 10,
+  "1720s": 15,
+  "1730s": 5,
+  "1740s": 12,
+  "1750s": 12,
+  "1760s": 14,
+  "1770s": 18,
+  "1780s": 25,
+  "1790s": 42,
+  "1800s": 42,
+  "1810s": 50,
+  "1820s": 45,
+  "1830s": 52,
+  "1840s": 58,
+  "1850s": 66,
+  "1860s": 90,
+  "1870s": 86,
+  "1880s": 117,
+  "1890s": 142,
+  "1900s": 793,
+  "1910s": 212,
+  "1920s": 426,
+  "1930s": 689,
+  "1940s": 1176,
+  "1950s": 1890,
+  "1960s": 25363,
+  "1970s": 213588,
+  "1980s": 4564,
+  "1990s": 10,
+  "unknown": 229
+ },
+ "latam_decades": {
+  "1640s": 1,
+  "1690s": 3,
+  "1730s": 1,
+  "1750s": 1,
+  "1760s": 1,
+  "1780s": 1,
+  "1810s": 1,
+  "1820s": 3,
+  "1830s": 4,
+  "1840s": 4,
+  "1850s": 1,
+  "1860s": 5,
+  "1870s": 5,
+  "1880s": 8,
+  "1890s": 4,
+  "1900s": 68,
+  "1910s": 19,
+  "1920s": 30,
+  "1930s": 24,
+  "1940s": 38,
+  "1950s": 132,
+  "1960s": 1363,
+  "1970s": 11206,
+  "1980s": 83,
+  "unknown": 10
+ },
+ "samples": [
+  {
+   "001": "   77512653 ",
+   "year": "1977",
+   "pub": "bl",
+   "geo": [
+    "e-bu---"
+   ],
+   "title": "Ruskite uchiteli na bŭlgarskoto voinstvo : [1877-1885 : izsledvane] /"
+  },
+  {
+   "001": "   77512662 ",
+   "year": "1976",
+   "pub": "bl",
+   "geo": [],
+   "title": "Madzharski pŭtepisi za Balkanite : XVI-XIX v. /"
+  },
+  {
+   "001": "   77512738 ",
+   "year": "1976",
+   "pub": "bl",
+   "geo": [],
+   "title": "Epopei︠a︡ na osvoboditelnata borba na bŭlgarski︠a︡ narod v slavi︠a︡nskite literaturi : [izsledvane] /"
+  },
+  {
+   "001": "   77513369 ",
+   "year": "1969",
+   "pub": "ec",
+   "geo": [],
+   "title": "Evaluacion del programa de transportes y comunicaciones."
+  },
+  {
+   "001": "   77513594 ",
+   "year": "1970",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Contrato de trabalho."
+  },
+  {
+   "001": "   77513744 ",
+   "year": "1969",
+   "pub": "ho",
+   "geo": [],
+   "title": "La cosecha; poemas y sonetos."
+  },
+  {
+   "001": "   77513914 ",
+   "year": "1972",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Plano experimental da Delegacia Regional de Ensino de Juiz de Fora; estudos sociais -- 3a. parte do programa."
+  },
+  {
+   "001": "   77513932 ",
+   "year": "1951",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Acta final."
+  },
+  {
+   "001": "   77513945 ",
+   "year": "1969",
+   "pub": "ag",
+   "geo": [],
+   "title": "Artes y artesanías argentinas"
+  },
+  {
+   "001": "   77513972 ",
+   "year": "1971",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Programa para a introdução da cultura do gergelim no Nordeste /"
+  },
+  {
+   "001": "   77513983 ",
+   "year": "1977",
+   "pub": "bl",
+   "geo": [],
+   "title": "Nedovŭrshena sreshta : lirika /"
+  },
+  {
+   "001": "   77513994 ",
+   "year": "1977",
+   "pub": "bl",
+   "geo": [],
+   "title": "Vecheren trompet : stikhotvorenii︠a︡ /"
+  },
+  {
+   "001": "   77514033 ",
+   "year": "1976",
+   "pub": "bl",
+   "geo": [
+    "e-bu---"
+   ],
+   "title": "Tradit︠s︡ii︠a︡ i novi cherti v bŭlgarskoto izkustvo : sb. ot nauch. izsledvanii︠a︡ i sŭobshtenii︠a︡ /"
+  },
+  {
+   "001": "   77514064 ",
+   "year": "1976",
+   "pub": "bl",
+   "geo": [],
+   "title": "Zemia : povesti i razkazi /"
+  },
+  {
+   "001": "   77514499 ",
+   "year": "1976",
+   "pub": "ru",
+   "geo": [],
+   "title": "Chetvertichnoe osadkonakoplenie i formirovanie relʹefa Kuby /"
+  },
+  {
+   "001": "   77514932 ",
+   "year": "1977",
+   "pub": "bl",
+   "geo": [],
+   "title": "Bŭlgarskata literatura i narodnoto tvorchestvo : [sb. statii] /"
+  },
+  {
+   "001": "   77515016 ",
+   "year": "1970",
+   "pub": "ag",
+   "geo": [],
+   "title": "Semblanzas heroicas"
+  },
+  {
+   "001": "   77515706 ",
+   "year": "1970",
+   "pub": "ag",
+   "geo": [],
+   "title": "Héctor Negri,"
+  },
+  {
+   "001": "   77515801 ",
+   "year": "1970",
+   "pub": "ho",
+   "geo": [],
+   "title": "Aves regionales de Honduras."
+  },
+  {
+   "001": "   77515896 ",
+   "year": "1972",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Teoria e prática do IPI; [novo regulamento explicado e comentado."
+  }
+ ]
+}

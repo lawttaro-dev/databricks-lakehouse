@@ -1,0 +1,274 @@
+{
+ "part": 9,
+ "file_mb": 62.3,
+ "records": 250000,
+ "latam_any": 11056,
+ "latam_about_geo_043": 6100,
+ "latam_about_subject_words": 5804,
+ "latam_published_008": 8558,
+ "published_by_country": {
+  "BR": 3132,
+  "AR": 1589,
+  "MX": 883,
+  "CO": 597,
+  "CL": 404,
+  "VE": 403,
+  "PE": 385,
+  "UY": 186,
+  "PR": 156,
+  "BO": 151,
+  "EC": 143,
+  "DO": 106,
+  "CU": 94,
+  "GT": 72,
+  "CR": 72,
+  "HT": 46,
+  "PA": 36,
+  "SV": 35,
+  "PY": 35,
+  "HN": 17,
+  "NI": 16
+ },
+ "about_by_country_words": {
+  "BR": 1797,
+  "MX": 1198,
+  "AR": 736,
+  "CO": 461,
+  "CL": 416,
+  "PE": 400,
+  "VE": 294,
+  "CU": 197,
+  "BO": 139,
+  "EC": 109,
+  "UY": 106,
+  "PY": 58
+ },
+ "decades": {
+  "1380s": 1,
+  "1470s": 11,
+  "1480s": 21,
+  "1490s": 29,
+  "1500s": 10,
+  "1510s": 12,
+  "1520s": 3,
+  "1530s": 4,
+  "1540s": 5,
+  "1550s": 8,
+  "1560s": 5,
+  "1570s": 9,
+  "1580s": 12,
+  "1590s": 6,
+  "1600s": 4,
+  "1610s": 3,
+  "1620s": 3,
+  "1630s": 11,
+  "1640s": 9,
+  "1650s": 7,
+  "1660s": 11,
+  "1670s": 10,
+  "1680s": 9,
+  "1690s": 6,
+  "1700s": 12,
+  "1710s": 3,
+  "1720s": 18,
+  "1730s": 10,
+  "1740s": 17,
+  "1750s": 16,
+  "1760s": 5,
+  "1770s": 15,
+  "1780s": 24,
+  "1790s": 29,
+  "1800s": 55,
+  "1810s": 31,
+  "1820s": 49,
+  "1830s": 60,
+  "1840s": 81,
+  "1850s": 88,
+  "1860s": 115,
+  "1870s": 138,
+  "1880s": 170,
+  "1890s": 254,
+  "1900s": 769,
+  "1910s": 314,
+  "1920s": 569,
+  "1930s": 795,
+  "1940s": 873,
+  "1950s": 2083,
+  "1960s": 37961,
+  "1970s": 204695,
+  "1980s": 340,
+  "1990s": 8,
+  "2000s": 2,
+  "unknown": 192
+ },
+ "latam_decades": {
+  "1770s": 2,
+  "1810s": 3,
+  "1820s": 5,
+  "1830s": 2,
+  "1840s": 7,
+  "1850s": 2,
+  "1860s": 5,
+  "1870s": 5,
+  "1880s": 5,
+  "1890s": 2,
+  "1900s": 45,
+  "1910s": 13,
+  "1920s": 21,
+  "1930s": 55,
+  "1940s": 43,
+  "1950s": 240,
+  "1960s": 2370,
+  "1970s": 8207,
+  "1980s": 19,
+  "unknown": 5
+ },
+ "samples": [
+  {
+   "001": "   74456908 ",
+   "year": "1968",
+   "pub": "ag",
+   "geo": [],
+   "title": "Algunos indicadores de la actividad industrial en 1967."
+  },
+  {
+   "001": "   74457195 ",
+   "year": "1968",
+   "pub": "xx",
+   "geo": [],
+   "title": "Nuevo concepto de vida; avanzada comunitaria en función social."
+  },
+  {
+   "001": "   74457207 ",
+   "year": "1965",
+   "pub": "bl",
+   "geo": [],
+   "title": "Meu amigo, o ministro; [romance."
+  },
+  {
+   "001": "   74457388 ",
+   "year": "1969",
+   "pub": "ag",
+   "geo": [],
+   "title": "La segunda esclavitud. Ha terminado la esclavitud humana?"
+  },
+  {
+   "001": "   74458097 ",
+   "year": "1969",
+   "pub": "cl",
+   "geo": [],
+   "title": "Vuelva mañana!"
+  },
+  {
+   "001": "   74458239 ",
+   "year": "1967",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Los organismos descentralizados y las empresas de participación estatal : su control y vigilancia /"
+  },
+  {
+   "001": "   74458255 ",
+   "year": "1969",
+   "pub": "ag",
+   "geo": [],
+   "title": "El castillo de Perth; [novela] Breve memoria acerca de los extraños sucesos acaecidos en dicho castillo la noche del 2 de junio del año 1134."
+  },
+  {
+   "001": "   74458263 ",
+   "year": "1968",
+   "pub": "bo",
+   "geo": [],
+   "title": "Antología mínima"
+  },
+  {
+   "001": "   74458519 ",
+   "year": "1969",
+   "pub": "bl",
+   "geo": [],
+   "title": "O Desafio da Modernização política : fatos e personalidades na transição entre o estilo discursivo e a tecnologia triunfante /"
+  },
+  {
+   "001": "   74458527 ",
+   "year": "1969",
+   "pub": "ck",
+   "geo": [],
+   "title": "Notas sobre el arte hispanoamericano."
+  },
+  {
+   "001": "   74458578 ",
+   "year": "1969",
+   "pub": "xx",
+   "geo": [],
+   "title": "Os judaizantes nas capitanias de cima; estudios sôbre os cristãos-novos do Brasil nos séculos XVI e XVII."
+  },
+  {
+   "001": "   74458586 ",
+   "year": "1968",
+   "pub": "ck",
+   "geo": [],
+   "title": "Encuentro Universitario Latinoamericano, Medellin, Colombia, septiembre 17-21 de 1968, Universidad Autonoma Latinoamericana; ponencias y conclusiones."
+  },
+  {
+   "001": "   74458657 ",
+   "year": "1969",
+   "pub": "ag",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Derecho de la integración latinoamericana; ensayo de sistematización."
+  },
+  {
+   "001": "   74459717 ",
+   "year": "1969",
+   "pub": "mx",
+   "geo": [],
+   "title": "Retórica y poética; literatura perceptiva."
+  },
+  {
+   "001": "   74459725 ",
+   "year": "1969",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Lecciones de derechos reales"
+  },
+  {
+   "001": "   74460042 ",
+   "year": "1969",
+   "pub": "bl",
+   "geo": [],
+   "title": "Tenda dos milagres; romance."
+  },
+  {
+   "001": "   74460838 ",
+   "year": "1969",
+   "pub": "es",
+   "geo": [],
+   "title": "A vocação e as vocações no Vaticano II; conseqüências para a pastoral vocacional."
+  },
+  {
+   "001": "   74460917 ",
+   "year": "1970",
+   "pub": "bl",
+   "geo": [],
+   "title": "Seis deuses nagôs em festa na Bahia."
+  },
+  {
+   "001": "   74461232 ",
+   "year": "1969",
+   "pub": "bl",
+   "geo": [],
+   "title": "Frei Orlando, o capelão que não voltou."
+  },
+  {
+   "001": "   74461338 ",
+   "year": "1969",
+   "pub": "ag",
+   "geo": [],
+   "title": "La balada del sol."
+  }
+ ]
+}

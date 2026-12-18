@@ -1,0 +1,341 @@
+{
+ "part": 1,
+ "file_mb": 70.2,
+ "records": 250000,
+ "latam_any": 14429,
+ "latam_about_geo_043": 8925,
+ "latam_about_subject_words": 8146,
+ "latam_published_008": 11413,
+ "published_by_country": {
+  "MX": 2407,
+  "AR": 1995,
+  "BR": 1083,
+  "PE": 865,
+  "CO": 795,
+  "VE": 580,
+  "CL": 506,
+  "CU": 500,
+  "CR": 440,
+  "BO": 434,
+  "EC": 334,
+  "PR": 303,
+  "DO": 245,
+  "HN": 154,
+  "PY": 148,
+  "UY": 147,
+  "GT": 114,
+  "NI": 112,
+  "PA": 97,
+  "HT": 81,
+  "SV": 73
+ },
+ "about_by_country_words": {
+  "MX": 2593,
+  "AR": 1233,
+  "BR": 1064,
+  "PE": 709,
+  "CO": 560,
+  "CU": 541,
+  "CL": 435,
+  "VE": 417,
+  "BO": 357,
+  "EC": 252,
+  "UY": 156,
+  "PY": 119
+ },
+ "decades": {
+  "1260s": 1,
+  "1350s": 1,
+  "1360s": 3,
+  "1380s": 1,
+  "1390s": 1,
+  "1410s": 1,
+  "1470s": 16,
+  "1480s": 20,
+  "1490s": 20,
+  "1500s": 2,
+  "1510s": 6,
+  "1520s": 14,
+  "1530s": 23,
+  "1540s": 26,
+  "1550s": 49,
+  "1560s": 32,
+  "1570s": 61,
+  "1580s": 54,
+  "1590s": 63,
+  "1600s": 38,
+  "1610s": 33,
+  "1620s": 38,
+  "1630s": 43,
+  "1640s": 62,
+  "1650s": 65,
+  "1660s": 89,
+  "1670s": 74,
+  "1680s": 114,
+  "1690s": 113,
+  "1700s": 94,
+  "1710s": 129,
+  "1720s": 119,
+  "1730s": 108,
+  "1740s": 116,
+  "1750s": 160,
+  "1760s": 145,
+  "1770s": 197,
+  "1780s": 255,
+  "1790s": 615,
+  "1800s": 483,
+  "1810s": 522,
+  "1820s": 712,
+  "1830s": 879,
+  "1840s": 1194,
+  "1850s": 1528,
+  "1860s": 1862,
+  "1870s": 1987,
+  "1880s": 3106,
+  "1890s": 5545,
+  "1900s": 10346,
+  "1910s": 179,
+  "1920s": 273,
+  "1930s": 500,
+  "1940s": 448,
+  "1950s": 505,
+  "1960s": 590,
+  "1970s": 1538,
+  "1980s": 3310,
+  "1990s": 105579,
+  "2000s": 104397,
+  "2010s": 2,
+  "9990s": 7,
+  "unknown": 1507
+ },
+ "latam_decades": {
+  "1520s": 1,
+  "1550s": 5,
+  "1570s": 3,
+  "1580s": 1,
+  "1590s": 3,
+  "1610s": 4,
+  "1620s": 3,
+  "1630s": 3,
+  "1640s": 3,
+  "1650s": 3,
+  "1660s": 4,
+  "1670s": 3,
+  "1680s": 9,
+  "1690s": 9,
+  "1700s": 5,
+  "1710s": 2,
+  "1720s": 6,
+  "1730s": 3,
+  "1740s": 15,
+  "1750s": 5,
+  "1760s": 7,
+  "1770s": 6,
+  "1780s": 11,
+  "1790s": 23,
+  "1800s": 23,
+  "1810s": 28,
+  "1820s": 84,
+  "1830s": 56,
+  "1840s": 112,
+  "1850s": 110,
+  "1860s": 157,
+  "1870s": 92,
+  "1880s": 183,
+  "1890s": 278,
+  "1900s": 123,
+  "1920s": 2,
+  "1930s": 2,
+  "1940s": 3,
+  "1950s": 10,
+  "1960s": 18,
+  "1970s": 28,
+  "1980s": 116,
+  "1990s": 9217,
+  "2000s": 3549,
+  "unknown": 101
+ },
+ "samples": [
+  {
+   "001": "   00002972 ",
+   "year": "1900",
+   "pub": "mau",
+   "geo": [],
+   "title": "A dream of a throne; the story of a Mexican revolt,"
+  },
+  {
+   "001": "   00003359 ",
+   "year": "1900",
+   "pub": "nyu",
+   "geo": [
+    "nw-----"
+   ],
+   "title": "The storied West Indies,"
+  },
+  {
+   "001": "   00003385 ",
+   "year": "1900",
+   "pub": "nyu",
+   "geo": [],
+   "title": "The life of Isaac Ingalls Stevens,"
+  },
+  {
+   "001": "   00004974 ",
+   "year": "1900",
+   "pub": "mau",
+   "geo": [],
+   "title": "The golden Caribbean; a winter visit to the republics of Colombia, Costa Rica, Spanish Honduras, Belize and the Spanish Main via Boston and New Orleans;"
+  },
+  {
+   "001": "   00008033 ",
+   "year": "2000",
+   "pub": "txu",
+   "geo": [
+    "nc-----",
+    "n-mx---"
+   ],
+   "title": "Gender and power in Prehispanic Mesoamerica /"
+  },
+  {
+   "001": "   00008064 ",
+   "year": "2000",
+   "pub": "miu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "Voices of a new Chicana/o history /"
+  },
+  {
+   "001": "   00008073 ",
+   "year": "2000",
+   "pub": "azu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "Chicano renaissance : contemporary cultural trends /"
+  },
+  {
+   "001": "   00008080 ",
+   "year": "2000",
+   "pub": "azu",
+   "geo": [
+    "n-mx---",
+    "n-us-tx"
+   ],
+   "title": "Cormac McCarthy's western novels /"
+  },
+  {
+   "001": "   00008113 ",
+   "year": "2000",
+   "pub": "azu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Radio nation : communication, popular culture, and nationalism in Mexico, 1920-1950 /"
+  },
+  {
+   "001": "   00008197 ",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "n-us-tx",
+    "n-mx---"
+   ],
+   "title": "El puente = The bridge /"
+  },
+  {
+   "001": "   00008212 ",
+   "year": "2000",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Frida Kahlo : a spiritual biography /"
+  },
+  {
+   "001": "   00008254 ",
+   "year": "2000",
+   "pub": "azu",
+   "geo": [
+    "s-ag---",
+    "s-py---",
+    "s-bo---"
+   ],
+   "title": "The Chaco Mission Frontier : the Guaycuruan experience /"
+  },
+  {
+   "001": "   00008268 ",
+   "year": "2000",
+   "pub": "utu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Cidermaster of Rio Oscuro /"
+  },
+  {
+   "001": "   00008417 ",
+   "year": "2000",
+   "pub": "alu",
+   "geo": [
+    "ncbh---"
+   ],
+   "title": "Last rites for the Tipu Maya : genetic structuring in a colonial cemetery /"
+  },
+  {
+   "001": "   00008468 ",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "After \"the year eighty\" : the demise of Franciscan power in Spanish New Mexico /"
+  },
+  {
+   "001": "   00008524 ",
+   "year": "2001",
+   "pub": "mnu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Brazil /"
+  },
+  {
+   "001": "   00008527 ",
+   "year": "2001",
+   "pub": "mnu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexico /"
+  },
+  {
+   "001": "   00008555 ",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "nc-----",
+    "n-mx---"
+   ],
+   "title": "The great Maya droughts : water, life, and death /"
+  },
+  {
+   "001": "   00008564 ",
+   "year": "2001",
+   "pub": "azu",
+   "geo": [
+    "n-ust--",
+    "n-mx---"
+   ],
+   "title": "Food plants of the Sonoran Desert /"
+  },
+  {
+   "001": "   00008565 ",
+   "year": "2000",
+   "pub": "azu",
+   "geo": [
+    "n-us-az"
+   ],
+   "title": "Hecho a mano : the traditional arts of Tucson's Mexican American community /"
+  }
+ ]
+}

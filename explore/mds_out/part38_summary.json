@@ -1,0 +1,317 @@
+{
+ "part": 38,
+ "file_mb": 93.3,
+ "records": 250000,
+ "latam_any": 15638,
+ "latam_about_geo_043": 10746,
+ "latam_about_subject_words": 9894,
+ "latam_published_008": 13671,
+ "published_by_country": {
+  "BR": 4154,
+  "MX": 2731,
+  "AR": 2187,
+  "VE": 771,
+  "CO": 750,
+  "PE": 515,
+  "CU": 349,
+  "BO": 348,
+  "CL": 339,
+  "EC": 334,
+  "GT": 237,
+  "UY": 197,
+  "PY": 185,
+  "NI": 147,
+  "PR": 127,
+  "DO": 87,
+  "PA": 86,
+  "HT": 61,
+  "SV": 30,
+  "CR": 21,
+  "HN": 15
+ },
+ "about_by_country_words": {
+  "BR": 3129,
+  "MX": 2465,
+  "AR": 1468,
+  "CO": 596,
+  "VE": 445,
+  "PE": 420,
+  "CU": 357,
+  "BO": 349,
+  "CL": 302,
+  "EC": 282,
+  "UY": 195,
+  "PY": 141
+ },
+ "decades": {
+  "0000s": 3,
+  "1380s": 1,
+  "1470s": 7,
+  "1480s": 19,
+  "1490s": 18,
+  "1500s": 2,
+  "1530s": 5,
+  "1540s": 2,
+  "1580s": 4,
+  "1590s": 2,
+  "1600s": 8,
+  "1610s": 9,
+  "1620s": 6,
+  "1630s": 6,
+  "1640s": 30,
+  "1650s": 47,
+  "1660s": 50,
+  "1670s": 77,
+  "1680s": 102,
+  "1690s": 139,
+  "1700s": 207,
+  "1710s": 157,
+  "1720s": 218,
+  "1730s": 192,
+  "1740s": 180,
+  "1750s": 227,
+  "1760s": 320,
+  "1770s": 538,
+  "1780s": 599,
+  "1790s": 670,
+  "1800s": 1724,
+  "1810s": 644,
+  "1820s": 521,
+  "1830s": 585,
+  "1840s": 585,
+  "1850s": 565,
+  "1860s": 536,
+  "1870s": 659,
+  "1880s": 440,
+  "1890s": 372,
+  "1900s": 377,
+  "1910s": 202,
+  "1920s": 383,
+  "1930s": 395,
+  "1940s": 500,
+  "1950s": 622,
+  "1960s": 619,
+  "1970s": 459,
+  "1980s": 770,
+  "1990s": 2596,
+  "2000s": 62760,
+  "2010s": 168044,
+  "2080s": 1,
+  "2090s": 2,
+  "3000s": 1,
+  "9990s": 14,
+  "unknown": 1779
+ },
+ "latam_decades": {
+  "1610s": 1,
+  "1730s": 1,
+  "1740s": 1,
+  "1820s": 1,
+  "1830s": 2,
+  "1840s": 2,
+  "1850s": 3,
+  "1870s": 9,
+  "1880s": 4,
+  "1890s": 12,
+  "1900s": 5,
+  "1910s": 7,
+  "1920s": 7,
+  "1930s": 9,
+  "1940s": 22,
+  "1950s": 21,
+  "1960s": 30,
+  "1970s": 17,
+  "1980s": 28,
+  "1990s": 91,
+  "2000s": 8312,
+  "2010s": 7034,
+  "9990s": 1,
+  "unknown": 18
+ },
+ "samples": [
+  {
+   "001": "  2010420228",
+   "year": "2010",
+   "pub": "fr",
+   "geo": [
+    "ncgt---"
+   ],
+   "title": "Orphelins de sang : roman /"
+  },
+  {
+   "001": "  2010420264",
+   "year": "2009",
+   "pub": "fr",
+   "geo": [],
+   "title": "Paysages de la lusophonie : intimisme et idéologie /"
+  },
+  {
+   "001": "  2010420417",
+   "year": "2001",
+   "pub": "no",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Jakten på djevelgrotten : \"verdens verste skogstur\" til det indre av Venezuelas jungel /"
+  },
+  {
+   "001": "  2010420482",
+   "year": "1998",
+   "pub": "ht",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Mouvman Peyizan Papay (MPP) : bilan 25 an, 1973-1998."
+  },
+  {
+   "001": "  2010420483",
+   "year": "1997",
+   "pub": "ht",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Sere Pou Chofe : SPC se yon manchèt kap koupe kou koulèv kap souse san malere /"
+  },
+  {
+   "001": "  2010420493",
+   "year": "1998",
+   "pub": "ht",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Estati MPP."
+  },
+  {
+   "001": "  2010420548",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "s-ec---",
+    "e-sp---"
+   ],
+   "title": "El papel de las asociaciones de inmigrantes ecuatorianos de la Comunidad Valenciana en el codesarrollo Ecuador-España /"
+  },
+  {
+   "001": "  2010420589",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [],
+   "title": "De Lugones a Subiela : estudios sobre poesía argentina /"
+  },
+  {
+   "001": "  2010420596",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Dónde estás Guevara? : magia, aventura y leyendas en la isla de Cuba /"
+  },
+  {
+   "001": "  2010420598",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "e-sp---",
+    "s-cl---"
+   ],
+   "title": "Los que han vuelto /"
+  },
+  {
+   "001": "  2010420641",
+   "year": "2010",
+   "pub": "sp",
+   "geo": [
+    "s-----"
+   ],
+   "title": "La creación de UNASUR en el marco de la seguridad y la defensa /"
+  },
+  {
+   "001": "  2010420655",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "e-sp---",
+    "s-ag---",
+    "n-mx---"
+   ],
+   "title": "Violencia y redes de apoyo social en el noviazgo : realidad en universitarias IberoAmericanas (España, Argentina y Mẽxico) /"
+  },
+  {
+   "001": "  2010420752",
+   "year": "2009",
+   "pub": "po",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "As missões : bandeirantes, jesuítas e guaranís /"
+  },
+  {
+   "001": "  2010420761",
+   "year": "2009",
+   "pub": "po",
+   "geo": [
+    "e-po---",
+    "s-bl---"
+   ],
+   "title": "Do lirismo ao pragmatismo : a dimensão multilateral das relações luso-brasileiras (1974-1976) /"
+  },
+  {
+   "001": "  2010420822",
+   "year": "2010",
+   "pub": "po",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Duas vidas numa só : entre cifrões e canções /"
+  },
+  {
+   "001": "  2010420855",
+   "year": "2008",
+   "pub": "po",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "D. Pedro IV : liberdade, paixões, honra /"
+  },
+  {
+   "001": "  2010420856",
+   "year": "2009",
+   "pub": "po",
+   "geo": [
+    "s-bl---",
+    "e-po---"
+   ],
+   "title": "Padre António Vieira : colóquio /"
+  },
+  {
+   "001": "  2010420886",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Ortega y Gasset en la curva histórica de la Institución Cultural Española /"
+  },
+  {
+   "001": "  2010420934",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "La política exterior de Cuba (1962-2009) /"
+  },
+  {
+   "001": "  2010420937",
+   "year": "2009",
+   "pub": "sp",
+   "geo": [
+    "n------",
+    "s------",
+    "nc-----"
+   ],
+   "title": "América indígena ante el siglo XXI /"
+  }
+ ]
+}

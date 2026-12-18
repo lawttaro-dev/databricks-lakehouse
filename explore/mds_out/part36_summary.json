@@ -1,0 +1,328 @@
+{
+ "part": 36,
+ "file_mb": 86.2,
+ "records": 250000,
+ "latam_any": 17137,
+ "latam_about_geo_043": 11510,
+ "latam_about_subject_words": 10735,
+ "latam_published_008": 15123,
+ "published_by_country": {
+  "BR": 4205,
+  "MX": 2800,
+  "AR": 2183,
+  "PE": 917,
+  "CO": 817,
+  "VE": 718,
+  "BO": 714,
+  "CL": 490,
+  "UY": 436,
+  "CU": 368,
+  "GT": 287,
+  "CR": 277,
+  "DO": 183,
+  "EC": 173,
+  "PR": 172,
+  "PY": 157,
+  "SV": 96,
+  "HN": 82,
+  "HT": 32,
+  "NI": 10,
+  "PA": 6
+ },
+ "about_by_country_words": {
+  "BR": 3526,
+  "MX": 2383,
+  "AR": 1368,
+  "PE": 684,
+  "CO": 652,
+  "BO": 616,
+  "VE": 412,
+  "CU": 397,
+  "CL": 384,
+  "UY": 327,
+  "EC": 139,
+  "PY": 113
+ },
+ "decades": {
+  "0000s": 1,
+  "1340s": 1,
+  "1410s": 1,
+  "1470s": 7,
+  "1480s": 7,
+  "1490s": 16,
+  "1500s": 2,
+  "1510s": 2,
+  "1520s": 2,
+  "1530s": 5,
+  "1540s": 6,
+  "1550s": 9,
+  "1560s": 6,
+  "1570s": 10,
+  "1580s": 7,
+  "1590s": 10,
+  "1600s": 13,
+  "1610s": 11,
+  "1620s": 8,
+  "1630s": 5,
+  "1640s": 8,
+  "1650s": 10,
+  "1660s": 17,
+  "1670s": 21,
+  "1680s": 20,
+  "1690s": 9,
+  "1700s": 21,
+  "1710s": 21,
+  "1720s": 9,
+  "1730s": 15,
+  "1740s": 27,
+  "1750s": 21,
+  "1760s": 24,
+  "1770s": 26,
+  "1780s": 20,
+  "1790s": 39,
+  "1800s": 35,
+  "1810s": 50,
+  "1820s": 150,
+  "1830s": 239,
+  "1840s": 97,
+  "1850s": 64,
+  "1860s": 81,
+  "1870s": 115,
+  "1880s": 173,
+  "1890s": 312,
+  "1900s": 399,
+  "1910s": 367,
+  "1920s": 384,
+  "1930s": 326,
+  "1940s": 294,
+  "1950s": 297,
+  "1960s": 468,
+  "1970s": 620,
+  "1980s": 3068,
+  "1990s": 4250,
+  "2000s": 206104,
+  "2010s": 31013,
+  "2200s": 1,
+  "2550s": 1,
+  "2990s": 1,
+  "5000s": 1,
+  "9990s": 12,
+  "unknown": 641
+ },
+ "latam_decades": {
+  "1600s": 1,
+  "1640s": 1,
+  "1680s": 1,
+  "1700s": 1,
+  "1710s": 1,
+  "1760s": 1,
+  "1780s": 1,
+  "1800s": 1,
+  "1820s": 2,
+  "1830s": 3,
+  "1840s": 1,
+  "1850s": 3,
+  "1860s": 2,
+  "1870s": 3,
+  "1890s": 4,
+  "1900s": 8,
+  "1910s": 11,
+  "1920s": 2,
+  "1930s": 13,
+  "1940s": 14,
+  "1950s": 11,
+  "1960s": 15,
+  "1970s": 11,
+  "1980s": 44,
+  "1990s": 195,
+  "2000s": 16272,
+  "2010s": 480,
+  "2200s": 1,
+  "unknown": 34
+ },
+ "samples": [
+  {
+   "001": "  2008428243",
+   "year": "2007",
+   "pub": "onc",
+   "geo": [
+    "n-cn---",
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "The Canadian snowbird guide : everything you need to know about living part-time in the U.S.A. and Mexico /"
+  },
+  {
+   "001": "  2008428334",
+   "year": "1999",
+   "pub": "enk",
+   "geo": [
+    "s-ec---",
+    "s-pe---"
+   ],
+   "title": "The Ecuador-Peru boundary dispute : the road to settlement /"
+  },
+  {
+   "001": "  2008428454",
+   "year": "2008",
+   "pub": "enk",
+   "geo": [
+    "nwtr---"
+   ],
+   "title": "The world is what it is : the authorized biography of V.S. Naipaul /"
+  },
+  {
+   "001": "  2008428671",
+   "year": "2008",
+   "pub": "enk",
+   "geo": [
+    "e-sp---",
+    "s-bl---"
+   ],
+   "title": "Arqueología e historia del mundo antiguo : contribuciones brasileñas y españolas /"
+  },
+  {
+   "001": "  2008428672",
+   "year": "2008",
+   "pub": "enk",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "Fluvial dynamics and cultural landscape evolution in the Rio Grade de Nazca drainage basin, Southern Peru /"
+  },
+  {
+   "001": "  2008428908",
+   "year": "2008",
+   "pub": "enk",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Recursos forestales y el proceso de diferenciación social en tiempos prehispánicos en el Valle de Ambato, Catamara, Argentina /"
+  },
+  {
+   "001": "  2008429205",
+   "year": "1953",
+   "pub": "bl",
+   "geo": [
+    "ee-----",
+    "e-xr---"
+   ],
+   "title": "Der emes̀ ṿegn di letsṭe gesheenishn unṭern \"Ayzernem Forhang.\""
+  },
+  {
+   "001": "  2008429390",
+   "year": "2007",
+   "pub": "is",
+   "geo": [
+    "a-ag---",
+    "a-is---"
+   ],
+   "title": "ʻAl ʻatsmenu : zokhrim, mesaprim, yotsrim /"
+  },
+  {
+   "001": "  2008429734",
+   "year": "1948",
+   "pub": "ag",
+   "geo": [],
+   "title": "Hagadah shel Pesaḥ : ʻim perush Ḥokhmah ʻim naḥalah /"
+  },
+  {
+   "001": "  2008429907",
+   "year": "2008",
+   "pub": "ja",
+   "geo": [
+    "s------"
+   ],
+   "title": "Nanbei nanbu chiiki ni okeru tennen gasu no infura seibi to chiiki tōgō : kokka shugiteki hassō to chiiki shugiteki hassō no hazama de /"
+  },
+  {
+   "001": "  2008429908",
+   "year": "2008",
+   "pub": "ja",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Aruzenchin kenkyū no kiso shiryō : kokusei chōsa, keizai shakai tōkei /"
+  },
+  {
+   "001": "  2008430825",
+   "year": "2006",
+   "pub": "bl",
+   "geo": [],
+   "title": "Antigas letras /"
+  },
+  {
+   "001": "  2008430831",
+   "year": "2005",
+   "pub": "is",
+   "geo": [
+    "a-is---",
+    "nc-----",
+    "nw-----",
+    "s------"
+   ],
+   "title": "Beli maḳom li-ḳero lo bayit : galut poliṭit, zarut ṿe-zehut : tahalikhe havnayat zehut be-ḳerev golim poliṭiyim me-Ameriḳah ha-Laṭinit le-Yiśraʼel 1970-2004 /"
+  },
+  {
+   "001": "  2008430855",
+   "year": "1998",
+   "pub": "is",
+   "geo": [
+    "s-uy---"
+   ],
+   "title": "Judaismo Uruguayo : identidad nacional Judía y tendencias de asimilición en su desarrollo histórico /"
+  },
+  {
+   "001": "  2008431361",
+   "year": "2008",
+   "pub": "enk",
+   "geo": [],
+   "title": "Contemporary phonology in Brazil /"
+  },
+  {
+   "001": "  2008431808",
+   "year": "2008",
+   "pub": "enk",
+   "geo": [
+    "e-uk-en",
+    "nwjm"
+   ],
+   "title": "Kill-Devil and water /"
+  },
+  {
+   "001": "  2008431913",
+   "year": "2008",
+   "pub": "quc",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Regard sur les jeunes du Brésil /"
+  },
+  {
+   "001": "  2008431948",
+   "year": "2006",
+   "pub": "enk",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Fidel Castro /"
+  },
+  {
+   "001": "  2008435762",
+   "year": "2008",
+   "pub": "pn",
+   "geo": [],
+   "title": "Conmemorando los 75 años de la Hermandad KSI /"
+  },
+  {
+   "001": "  2008436735",
+   "year": "2004",
+   "pub": "ko",
+   "geo": [
+    "n-us---",
+    "s-bl---"
+   ],
+   "title": "Noran tubu chŏgŭmtʻong : Kim Yŏng-ja ŭi chasŏjŏn."
+  }
+ ]
+}

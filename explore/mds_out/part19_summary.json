@@ -1,0 +1,301 @@
+{
+ "part": 19,
+ "file_mb": 72.7,
+ "records": 250000,
+ "latam_any": 19372,
+ "latam_about_geo_043": 11679,
+ "latam_about_subject_words": 9717,
+ "latam_published_008": 16785,
+ "published_by_country": {
+  "BR": 4905,
+  "MX": 2706,
+  "AR": 1668,
+  "CL": 1125,
+  "CO": 1060,
+  "VE": 901,
+  "PE": 782,
+  "EC": 542,
+  "UY": 513,
+  "CU": 427,
+  "BO": 392,
+  "CR": 349,
+  "DO": 288,
+  "PY": 232,
+  "PR": 224,
+  "GT": 144,
+  "NI": 127,
+  "PA": 116,
+  "HN": 102,
+  "HT": 92,
+  "SV": 90
+ },
+ "about_by_country_words": {
+  "BR": 2935,
+  "MX": 2143,
+  "AR": 924,
+  "PE": 646,
+  "CO": 631,
+  "CL": 618,
+  "VE": 529,
+  "CU": 396,
+  "EC": 341,
+  "BO": 325,
+  "UY": 315,
+  "PY": 182
+ },
+ "decades": {
+  "1190s": 2,
+  "1300s": 1,
+  "1340s": 1,
+  "1390s": 1,
+  "1470s": 4,
+  "1480s": 8,
+  "1490s": 7,
+  "1500s": 6,
+  "1510s": 6,
+  "1520s": 7,
+  "1530s": 10,
+  "1540s": 27,
+  "1550s": 9,
+  "1560s": 14,
+  "1570s": 77,
+  "1580s": 30,
+  "1590s": 26,
+  "1600s": 23,
+  "1610s": 55,
+  "1620s": 30,
+  "1630s": 29,
+  "1640s": 26,
+  "1650s": 22,
+  "1660s": 16,
+  "1670s": 18,
+  "1680s": 14,
+  "1690s": 17,
+  "1700s": 24,
+  "1710s": 29,
+  "1720s": 25,
+  "1730s": 27,
+  "1740s": 15,
+  "1750s": 24,
+  "1760s": 34,
+  "1770s": 36,
+  "1780s": 46,
+  "1790s": 62,
+  "1800s": 128,
+  "1810s": 85,
+  "1820s": 124,
+  "1830s": 225,
+  "1840s": 98,
+  "1850s": 99,
+  "1860s": 145,
+  "1870s": 176,
+  "1880s": 303,
+  "1890s": 464,
+  "1900s": 1324,
+  "1910s": 418,
+  "1920s": 788,
+  "1930s": 1476,
+  "1940s": 1179,
+  "1950s": 811,
+  "1960s": 1282,
+  "1970s": 4010,
+  "1980s": 208133,
+  "1990s": 27869,
+  "2000s": 2,
+  "unknown": 53
+ },
+ "latam_decades": {
+  "1710s": 1,
+  "1750s": 1,
+  "1780s": 1,
+  "1790s": 9,
+  "1800s": 2,
+  "1820s": 6,
+  "1830s": 1,
+  "1840s": 1,
+  "1850s": 2,
+  "1860s": 1,
+  "1870s": 3,
+  "1880s": 3,
+  "1890s": 6,
+  "1900s": 69,
+  "1910s": 3,
+  "1920s": 5,
+  "1930s": 21,
+  "1940s": 9,
+  "1950s": 30,
+  "1960s": 35,
+  "1970s": 195,
+  "1980s": 18570,
+  "1990s": 395,
+  "unknown": 3
+ },
+ "samples": [
+  {
+   "001": "   88146979 ",
+   "year": "1987",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Barão de Mauá : empresário & político /"
+  },
+  {
+   "001": "   88146980 ",
+   "year": "1986",
+   "pub": "cl",
+   "geo": [],
+   "title": "Televisión y comunidad : cinco falacias /"
+  },
+  {
+   "001": "   88146982 ",
+   "year": "1988",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Sociólogos y sociología en Venezuela /"
+  },
+  {
+   "001": "   88146994 ",
+   "year": "1987",
+   "pub": "ck",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Boyacá /"
+  },
+  {
+   "001": "   88147001 ",
+   "year": "1987",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Enciclopedia de México /"
+  },
+  {
+   "001": "   88147007 ",
+   "year": "1987",
+   "pub": "ck",
+   "geo": [],
+   "title": "Raíces del universo : creencias, mitos y leyendas /"
+  },
+  {
+   "001": "   88147048 ",
+   "year": "1986",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "III Encontro Nacional de Rocha Fosfática : Brasília, 16, 17 e 18 de junho de 1986 : local, auditório do Palácio Itamaraty /"
+  },
+  {
+   "001": "   88147066 ",
+   "year": "1987",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Transformac̜ões na agricultura paulista na década de setenta, ao nível de tamanho de propriedade /"
+  },
+  {
+   "001": "   88147083 ",
+   "year": "1987",
+   "pub": "bl",
+   "geo": [],
+   "title": "Dinheiro na estrada : uma saga de imigrantes /"
+  },
+  {
+   "001": "   88147088 ",
+   "year": "1987",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Com ciência na educação : ideário e prática de uma alternativa brasileira para o ensino da ciência /"
+  },
+  {
+   "001": "   88147091 ",
+   "year": "1986",
+   "pub": "cr",
+   "geo": [],
+   "title": "Arbol criollo /"
+  },
+  {
+   "001": "   88147111 ",
+   "year": "1987",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "El sector externo en la crisis /"
+  },
+  {
+   "001": "   88147122 ",
+   "year": "1987",
+   "pub": "txu",
+   "geo": [],
+   "title": "Palabra nueva."
+  },
+  {
+   "001": "   88147147 ",
+   "year": "1985",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Juventude : trabalho, saúde e educac̜ão /"
+  },
+  {
+   "001": "   88147153 ",
+   "year": "1987",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "O cinema em Santa Catarina /"
+  },
+  {
+   "001": "   88147162 ",
+   "year": "1986",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Cacau, mitos e outras coisas mais /"
+  },
+  {
+   "001": "   88147173 ",
+   "year": "1987",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Rondon : o salto para o desconhecido /"
+  },
+  {
+   "001": "   88147181 ",
+   "year": "1983",
+   "pub": "ck",
+   "geo": [],
+   "title": "María Mercedes Carranza : en un gesto tuyo puedo encontrar el mundo /"
+  },
+  {
+   "001": "   88147187 ",
+   "year": "1984",
+   "pub": "cg",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Les montagnards de la région de Kenscoff (Rép. d'Haïti) : une société Kongo au-delà des mers /"
+  },
+  {
+   "001": "   88147199 ",
+   "year": "1983",
+   "pub": "ck",
+   "geo": [],
+   "title": "Darío Jaramillo : el silencio es música y tuyo es el ritmo /"
+  }
+ ]
+}

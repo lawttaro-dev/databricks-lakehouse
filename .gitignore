@@ -35,3 +35,11 @@ derby.log
 
 # Jupyter notebooks: notebooks are .py files with # %% cells
 *.ipynb
+
+# Exploration: embedding vectors are large and reproducible
+explore/nlp_out/embeddings.json
+explore/nlp_out/projection.json
+
+# Exploration: MDSConnect raw files (~3 GB) and per-part LCCN lists
+explore/mds_raw/
+explore/mds_out/*_latam_lccns.txt

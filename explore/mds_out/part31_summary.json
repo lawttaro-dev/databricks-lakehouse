@@ -1,0 +1,316 @@
+{
+ "part": 31,
+ "file_mb": 74.2,
+ "records": 250000,
+ "latam_any": 17248,
+ "latam_about_geo_043": 11291,
+ "latam_about_subject_words": 10133,
+ "latam_published_008": 14916,
+ "published_by_country": {
+  "AR": 3104,
+  "BR": 2628,
+  "MX": 2589,
+  "CO": 1106,
+  "PE": 843,
+  "VE": 664,
+  "CL": 626,
+  "BO": 519,
+  "CU": 471,
+  "EC": 433,
+  "GT": 382,
+  "PY": 269,
+  "CR": 261,
+  "PA": 186,
+  "NI": 160,
+  "DO": 148,
+  "SV": 144,
+  "UY": 139,
+  "HN": 99,
+  "PR": 80,
+  "HT": 65
+ },
+ "about_by_country_words": {
+  "MX": 2319,
+  "BR": 2258,
+  "AR": 1716,
+  "CO": 822,
+  "PE": 681,
+  "CL": 550,
+  "VE": 491,
+  "BO": 456,
+  "CU": 436,
+  "EC": 319,
+  "PY": 175,
+  "UY": 148
+ },
+ "decades": {
+  "0420s": 1,
+  "1260s": 2,
+  "1470s": 12,
+  "1480s": 13,
+  "1490s": 9,
+  "1500s": 5,
+  "1510s": 6,
+  "1520s": 77,
+  "1530s": 32,
+  "1540s": 28,
+  "1550s": 12,
+  "1560s": 9,
+  "1570s": 8,
+  "1580s": 13,
+  "1590s": 4,
+  "1600s": 16,
+  "1610s": 10,
+  "1620s": 9,
+  "1630s": 17,
+  "1640s": 16,
+  "1650s": 13,
+  "1660s": 13,
+  "1670s": 14,
+  "1680s": 10,
+  "1690s": 10,
+  "1700s": 11,
+  "1710s": 19,
+  "1720s": 17,
+  "1730s": 26,
+  "1740s": 19,
+  "1750s": 24,
+  "1760s": 64,
+  "1770s": 63,
+  "1780s": 50,
+  "1790s": 53,
+  "1800s": 69,
+  "1810s": 36,
+  "1820s": 48,
+  "1830s": 42,
+  "1840s": 63,
+  "1850s": 78,
+  "1860s": 118,
+  "1870s": 133,
+  "1880s": 164,
+  "1890s": 321,
+  "1900s": 361,
+  "1910s": 187,
+  "1920s": 338,
+  "1930s": 303,
+  "1940s": 231,
+  "1950s": 243,
+  "1960s": 376,
+  "1970s": 552,
+  "1980s": 1682,
+  "1990s": 13311,
+  "2000s": 230034,
+  "2010s": 20,
+  "2200s": 1,
+  "9990s": 12,
+  "unknown": 572
+ },
+ "latam_decades": {
+  "1740s": 1,
+  "1780s": 1,
+  "1830s": 1,
+  "1860s": 1,
+  "1880s": 2,
+  "1890s": 2,
+  "1900s": 7,
+  "1910s": 6,
+  "1920s": 8,
+  "1930s": 3,
+  "1940s": 2,
+  "1950s": 13,
+  "1960s": 30,
+  "1970s": 48,
+  "1980s": 104,
+  "1990s": 1361,
+  "2000s": 15619,
+  "2010s": 1,
+  "2200s": 1,
+  "unknown": 37
+ },
+ "samples": [
+  {
+   "001": "  2003361327",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Frida Kahlo, Leo Matiz : un regard sur le Mexique des années 40."
+  },
+  {
+   "001": "  2003361365",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Au temps des isles à sucre : histoire d'une plantation de Saint-Domingue au XVIIIe siècle /"
+  },
+  {
+   "001": "  2003361367",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Histoire des côtes colombiennes : navigation, commerce et guerres civiles à l'époque de Bolivar /"
+  },
+  {
+   "001": "  2003361442",
+   "year": "2002",
+   "pub": "it",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "La scelta della terra : studio di un insediamento rurale del Movimento Sem Terra in Brasile /"
+  },
+  {
+   "001": "  2003361454",
+   "year": "2003",
+   "pub": "it",
+   "geo": [
+    "e-it---"
+   ],
+   "title": "Fontana vivace : la Fontana Maggiore di Perugia /"
+  },
+  {
+   "001": "  2003361497",
+   "year": "2003",
+   "pub": "it",
+   "geo": [
+    "s-ec---"
+   ],
+   "title": "La saggezza dei fiumi : miti, nomi e figure dei corsi d'acqua amazzonici /"
+  },
+  {
+   "001": "  2003361641",
+   "year": "2002",
+   "pub": "it",
+   "geo": [
+    "e-it---"
+   ],
+   "title": "Signora del lago, signora del Chiugi : Perugia e il Trasimeno in epoca comunale (prima metà sec. XII-metà sec. XIV) /"
+  },
+  {
+   "001": "  2003361699",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "Les territoires de la mobilité : migration et communautés transnationales entre le Mexique et les Etats-Unis /"
+  },
+  {
+   "001": "  2003361709",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Yanomami : l'esprit de la forêt /"
+  },
+  {
+   "001": "  2003361710",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "s-bl---",
+    "f------"
+   ],
+   "title": "Le noir et la culture africaine au Brésil /"
+  },
+  {
+   "001": "  2003361711",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "s-bl---",
+    "e------"
+   ],
+   "title": "Intellectuels et politique Brésil-Europe : XIXe-XXe siècles /"
+  },
+  {
+   "001": "  2003361717",
+   "year": "2003",
+   "pub": "fr",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Haïti : économie politique de la corruption /"
+  },
+  {
+   "001": "  2003361917",
+   "year": "2003",
+   "pub": "it",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Lula : storia, idee, speranze /"
+  },
+  {
+   "001": "  2003361932",
+   "year": "2002",
+   "pub": "fr",
+   "geo": [
+    "nwmq---"
+   ],
+   "title": "209 anciennes familles subsistantes de la Martinique : notices généalogiques, acquisitions, ventes, échanges, alliances et descendances antérieurs à 1901 /"
+  },
+  {
+   "001": "  2003362181",
+   "year": "2002",
+   "pub": "gw",
+   "geo": [
+    "s------",
+    "nc-----"
+   ],
+   "title": "South and Central American rivers /"
+  },
+  {
+   "001": "  2003362551",
+   "year": "1921",
+   "pub": "gw",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexiko /"
+  },
+  {
+   "001": "  2003362552",
+   "year": "1921",
+   "pub": "gw",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Geologie von Mexiko : dargestellt nach der literatur und nach eigenen forschungen /"
+  },
+  {
+   "001": "  2003362865",
+   "year": "2002",
+   "pub": "gw",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Die sozialen Auswirkungen des kubanischen Transformationsprozesses /"
+  },
+  {
+   "001": "  2003363067",
+   "year": "2003",
+   "pub": "enk",
+   "geo": [
+    "nwbb---"
+   ],
+   "title": "The empress of the last days /"
+  },
+  {
+   "001": "  2003363081",
+   "year": "2003",
+   "pub": "enk",
+   "geo": [
+    "nwmj---"
+   ],
+   "title": "Volcano in paradise /"
+  }
+ ]
+}

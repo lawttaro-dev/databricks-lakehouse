@@ -1,0 +1,300 @@
+{
+ "part": 4,
+ "file_mb": 59.4,
+ "records": 250000,
+ "latam_any": 19689,
+ "latam_about_geo_043": 4138,
+ "latam_about_subject_words": 9550,
+ "latam_published_008": 16888,
+ "published_by_country": {
+  "AR": 4043,
+  "MX": 3447,
+  "BR": 2471,
+  "CL": 1053,
+  "CU": 829,
+  "PE": 828,
+  "UY": 755,
+  "CO": 657,
+  "VE": 491,
+  "EC": 478,
+  "GT": 327,
+  "BO": 238,
+  "DO": 223,
+  "PR": 215,
+  "CR": 201,
+  "HT": 146,
+  "PA": 124,
+  "PY": 96,
+  "NI": 90,
+  "SV": 88,
+  "HN": 88
+ },
+ "about_by_country_words": {
+  "MX": 2490,
+  "AR": 1749,
+  "BR": 1725,
+  "PE": 745,
+  "CL": 588,
+  "CU": 565,
+  "CO": 563,
+  "VE": 391,
+  "UY": 332,
+  "EC": 311,
+  "BO": 263,
+  "PY": 165
+ },
+ "decades": {
+  "1150s": 1,
+  "1200s": 1,
+  "1410s": 1,
+  "1450s": 3,
+  "1460s": 7,
+  "1470s": 42,
+  "1480s": 50,
+  "1490s": 30,
+  "1500s": 31,
+  "1510s": 35,
+  "1520s": 65,
+  "1530s": 72,
+  "1540s": 42,
+  "1550s": 66,
+  "1560s": 28,
+  "1570s": 41,
+  "1580s": 39,
+  "1590s": 56,
+  "1600s": 50,
+  "1610s": 45,
+  "1620s": 61,
+  "1630s": 51,
+  "1640s": 72,
+  "1650s": 76,
+  "1660s": 69,
+  "1670s": 122,
+  "1680s": 130,
+  "1690s": 94,
+  "1700s": 97,
+  "1710s": 88,
+  "1720s": 102,
+  "1730s": 125,
+  "1740s": 79,
+  "1750s": 138,
+  "1760s": 153,
+  "1770s": 189,
+  "1780s": 280,
+  "1790s": 385,
+  "1800s": 326,
+  "1810s": 373,
+  "1820s": 481,
+  "1830s": 606,
+  "1840s": 763,
+  "1850s": 907,
+  "1860s": 1116,
+  "1870s": 1223,
+  "1880s": 1659,
+  "1890s": 1994,
+  "1900s": 2436,
+  "1910s": 2845,
+  "1920s": 6001,
+  "1930s": 13936,
+  "1940s": 135873,
+  "1950s": 76056,
+  "1960s": 63,
+  "1970s": 34,
+  "1980s": 10,
+  "1990s": 4,
+  "2010s": 1,
+  "5700s": 1,
+  "9140s": 1,
+  "unknown": 275
+ },
+ "latam_decades": {
+  "1530s": 1,
+  "1550s": 1,
+  "1580s": 1,
+  "1590s": 12,
+  "1600s": 3,
+  "1610s": 2,
+  "1620s": 2,
+  "1680s": 2,
+  "1700s": 1,
+  "1710s": 4,
+  "1720s": 1,
+  "1730s": 1,
+  "1740s": 1,
+  "1750s": 1,
+  "1760s": 1,
+  "1770s": 1,
+  "1780s": 5,
+  "1790s": 3,
+  "1800s": 5,
+  "1810s": 1,
+  "1820s": 13,
+  "1830s": 12,
+  "1840s": 23,
+  "1850s": 30,
+  "1860s": 56,
+  "1870s": 58,
+  "1880s": 78,
+  "1890s": 94,
+  "1900s": 179,
+  "1910s": 325,
+  "1920s": 569,
+  "1930s": 2466,
+  "1940s": 12357,
+  "1950s": 3352,
+  "1960s": 3,
+  "1970s": 1,
+  "1980s": 1,
+  "unknown": 23
+ },
+ "samples": [
+  {
+   "001": "   41009532 ",
+   "year": "1939",
+   "pub": "mx",
+   "geo": [],
+   "title": "La plenitud de los tiempos; drama sagrado en tres actos y en verso,"
+  },
+  {
+   "001": "   41009536 ",
+   "year": "1939",
+   "pub": "bl",
+   "geo": [],
+   "title": "A literatura do Brasil colonial (introdução ao estudo da literatura brasileira)"
+  },
+  {
+   "001": "   41009539 ",
+   "year": "1940",
+   "pub": "bl",
+   "geo": [],
+   "title": "... Espumas fluctuantes e Hymnos do Equador,"
+  },
+  {
+   "001": "   41009575 ",
+   "year": "1939",
+   "pub": "cu",
+   "geo": [],
+   "title": "El negro en Cuba, ensayo."
+  },
+  {
+   "001": "   41009576 ",
+   "year": "1939",
+   "pub": "cu",
+   "geo": [],
+   "title": "Hostos, el sembrador."
+  },
+  {
+   "001": "   41009580 ",
+   "year": "1939",
+   "pub": "ag",
+   "geo": [],
+   "title": "Facundo;"
+  },
+  {
+   "001": "   41009581 ",
+   "year": "1937",
+   "pub": "ag",
+   "geo": [],
+   "title": "Necochea, ciudad progresista y poética."
+  },
+  {
+   "001": "   41009583 ",
+   "year": "1940",
+   "pub": "cl",
+   "geo": [],
+   "title": "Tradiciones peruanas escogidas (edición crítica)"
+  },
+  {
+   "001": "   41009595 ",
+   "year": "1939",
+   "pub": "pe",
+   "geo": [],
+   "title": "Las ideas pedagógicas de Alejandro Deustua."
+  },
+  {
+   "001": "   41009596 ",
+   "year": "1940",
+   "pub": "ag",
+   "geo": [],
+   "title": "Política educativa; discursos del ministro de justicia e instrucción pública, 1938-1940."
+  },
+  {
+   "001": "   41009598 ",
+   "year": "1940",
+   "pub": "ve",
+   "geo": [],
+   "title": "Libro primero[-tercero] de moral práctice y educación cívica ..."
+  },
+  {
+   "001": "   41009654 ",
+   "year": "1940",
+   "pub": "ag",
+   "geo": [],
+   "title": "Antologiá de prosistas espanõles."
+  },
+  {
+   "001": "   41009732 ",
+   "year": "1939",
+   "pub": "ht",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Légendes et traditions dans l'histoire de Saint-Domingue; essai de critique."
+  },
+  {
+   "001": "   41009736 ",
+   "year": "1941",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "The forgotten village, with 136 photographs from the film of the same name,"
+  },
+  {
+   "001": "   41009737 ",
+   "year": "1941",
+   "pub": "nyu",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Chile, land of progress /"
+  },
+  {
+   "001": "   41009911 ",
+   "year": "1940",
+   "pub": "dcu",
+   "geo": [],
+   "title": "Who's who on the postage stamps of Bolivia,"
+  },
+  {
+   "001": "   41010027 ",
+   "year": "1938",
+   "pub": "ag",
+   "geo": [],
+   "title": "Campo y cielo,"
+  },
+  {
+   "001": "   41010046 ",
+   "year": "1939",
+   "pub": "bl",
+   "geo": [],
+   "title": "Leis usuaes; collecção das principaes leis vigentes, e de uso no fôro, promulgadas de 1930 a 1939. Complemento da \"Carteira Jacyntho.\""
+  },
+  {
+   "001": "   41010051 ",
+   "year": "1940",
+   "pub": "cr",
+   "geo": [
+    "nccr---"
+   ],
+   "title": "Tratado de los bienes,"
+  },
+  {
+   "001": "   41010052 ",
+   "year": "1940",
+   "pub": "ag",
+   "geo": [],
+   "title": "Eidética y aporética del derecho; prolegómenos a la filosofía del derecho."
+  }
+ ]
+}

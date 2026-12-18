@@ -1,0 +1,305 @@
+{
+ "part": 14,
+ "file_mb": 64.1,
+ "records": 250000,
+ "latam_any": 11578,
+ "latam_about_geo_043": 7844,
+ "latam_about_subject_words": 6601,
+ "latam_published_008": 9188,
+ "published_by_country": {
+  "BR": 3766,
+  "MX": 1119,
+  "AR": 832,
+  "VE": 484,
+  "CL": 455,
+  "CO": 409,
+  "PE": 405,
+  "UY": 239,
+  "DO": 209,
+  "CR": 204,
+  "CU": 203,
+  "BO": 167,
+  "PR": 124,
+  "PA": 105,
+  "GT": 104,
+  "EC": 98,
+  "PY": 61,
+  "HN": 56,
+  "SV": 53,
+  "HT": 48,
+  "NI": 47
+ },
+ "about_by_country_words": {
+  "BR": 2584,
+  "MX": 1444,
+  "AR": 615,
+  "PE": 377,
+  "CO": 340,
+  "CL": 330,
+  "VE": 319,
+  "CU": 211,
+  "UY": 181,
+  "BO": 173,
+  "PY": 79,
+  "EC": 75
+ },
+ "decades": {
+  "1190s": 2,
+  "1270s": 1,
+  "1280s": 1,
+  "1380s": 1,
+  "1390s": 1,
+  "1400s": 6,
+  "1490s": 4,
+  "1520s": 1,
+  "1530s": 1,
+  "1540s": 3,
+  "1550s": 2,
+  "1570s": 3,
+  "1590s": 5,
+  "1600s": 5,
+  "1610s": 5,
+  "1620s": 5,
+  "1640s": 1,
+  "1650s": 3,
+  "1660s": 3,
+  "1670s": 4,
+  "1680s": 4,
+  "1690s": 3,
+  "1700s": 23,
+  "1710s": 7,
+  "1720s": 7,
+  "1730s": 4,
+  "1740s": 14,
+  "1750s": 14,
+  "1760s": 17,
+  "1770s": 17,
+  "1780s": 22,
+  "1790s": 38,
+  "1800s": 41,
+  "1810s": 36,
+  "1820s": 45,
+  "1830s": 57,
+  "1840s": 72,
+  "1850s": 70,
+  "1860s": 85,
+  "1870s": 88,
+  "1880s": 148,
+  "1890s": 181,
+  "1900s": 987,
+  "1910s": 474,
+  "1920s": 671,
+  "1930s": 936,
+  "1940s": 913,
+  "1950s": 1489,
+  "1960s": 4119,
+  "1970s": 28246,
+  "1980s": 209648,
+  "1990s": 420,
+  "2000s": 2,
+  "unknown": 1045
+ },
+ "latam_decades": {
+  "1610s": 3,
+  "1620s": 2,
+  "1680s": 1,
+  "1720s": 1,
+  "1750s": 1,
+  "1760s": 1,
+  "1770s": 1,
+  "1780s": 1,
+  "1800s": 1,
+  "1810s": 3,
+  "1830s": 5,
+  "1840s": 2,
+  "1850s": 2,
+  "1860s": 7,
+  "1870s": 4,
+  "1880s": 4,
+  "1890s": 6,
+  "1900s": 51,
+  "1910s": 8,
+  "1920s": 24,
+  "1930s": 22,
+  "1940s": 49,
+  "1950s": 97,
+  "1960s": 287,
+  "1970s": 2801,
+  "1980s": 8193,
+  "unknown": 1
+ },
+ "samples": [
+  {
+   "001": "   81474453 ",
+   "year": "1974",
+   "pub": "cr",
+   "geo": [
+    "nccr---"
+   ],
+   "title": "Proyectos catastrales para titulación de tierras en la Península de Nicoya ejecutados por el Instituto de Tierras y Colonización y el Instituto Geográfico Nacional /"
+  },
+  {
+   "001": "   81474479 ",
+   "year": "1961",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Estranha recompensa à dedicação e ao sacrifício; episódios autobiográficos."
+  },
+  {
+   "001": "   81474589 ",
+   "year": "1976",
+   "pub": "sw",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Bruce! : Driven av kärlek eller ... /"
+  },
+  {
+   "001": "   81474674 ",
+   "year": "1951",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Conciencia obrera y fracaso peronista /"
+  },
+  {
+   "001": "   81474691 ",
+   "year": "1975",
+   "pub": "mx",
+   "geo": [],
+   "title": "Manuel Crescencio García Rejón, un gran reformador /"
+  },
+  {
+   "001": "   81474695 ",
+   "year": "1976",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Los trabajadores alquilados de Tlaxcala para las haciendas foráneas, siglo XVIII /"
+  },
+  {
+   "001": "   81474698 ",
+   "year": "1975",
+   "pub": "bl",
+   "geo": [],
+   "title": "O \"management\" da pesquisa /"
+  },
+  {
+   "001": "   81474700 ",
+   "year": "1977",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Recursos computacionais brasileiros."
+  },
+  {
+   "001": "   81474708 ",
+   "year": "1976",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Restauración de la Casa de la Libertad, Sucre, Bolivia, 1975 /"
+  },
+  {
+   "001": "   81474713 ",
+   "year": "1977",
+   "pub": "bl",
+   "geo": [
+    "e-po---"
+   ],
+   "title": "A terceira ressurreição /"
+  },
+  {
+   "001": "   81474715 ",
+   "year": "1971",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "A cidade de Frei Carlos."
+  },
+  {
+   "001": "   81474732 ",
+   "year": "1971",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Exposição Villegaignon; comemorações do quarto centenário do falecimento de Nicolau Durand de Villegaignon, Escola Naval, de 29 de outubro a 30 de novembro de 1971."
+  },
+  {
+   "001": "   81474814 ",
+   "year": "1975",
+   "pub": "po",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Suor e alegria : os trabalhadores em Cuba /"
+  },
+  {
+   "001": "   81474817 ",
+   "year": "1975",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Jornal de um homem de marketing /"
+  },
+  {
+   "001": "   81474818 ",
+   "year": "1975",
+   "pub": "ag",
+   "geo": [],
+   "title": "El papel de las funciones de producción generalizadas en la teoría del costo /"
+  },
+  {
+   "001": "   81474819 ",
+   "year": "1976",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "O deslocamento profissional do egresso da Universidade Federal do Rio Grande do Sul nos anos de 1970, 1971 e 1972 /"
+  },
+  {
+   "001": "   81474820 ",
+   "year": "1975",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "O bóia-fria : acumulação e miséria /"
+  },
+  {
+   "001": "   81474824 ",
+   "year": "1975",
+   "pub": "bl",
+   "geo": [],
+   "title": "O modelo matemático dos juros : uma abordagem sistêmica, um tratamento unificado /"
+  },
+  {
+   "001": "   81474825 ",
+   "year": "1974",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Pecuária de corte, trigo, soja, milho e sorgo : produção, comércio e políticas /"
+  },
+  {
+   "001": "   81474829 ",
+   "year": "1977",
+   "pub": "ho",
+   "geo": [
+    "ncho---"
+   ],
+   "title": "El derecho diplomático hondureño : tesis /"
+  }
+ ]
+}

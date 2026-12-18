@@ -1,0 +1,318 @@
+{
+ "part": 13,
+ "file_mb": 67.1,
+ "records": 250000,
+ "latam_any": 10449,
+ "latam_about_geo_043": 7159,
+ "latam_about_subject_words": 5651,
+ "latam_published_008": 8001,
+ "published_by_country": {
+  "BR": 1831,
+  "MX": 1514,
+  "AR": 1036,
+  "CO": 463,
+  "VE": 435,
+  "CL": 393,
+  "PE": 380,
+  "UY": 304,
+  "CR": 247,
+  "BO": 201,
+  "DO": 169,
+  "PR": 163,
+  "CU": 160,
+  "EC": 156,
+  "PA": 100,
+  "GT": 87,
+  "HN": 83,
+  "NI": 78,
+  "SV": 73,
+  "PY": 68,
+  "HT": 60
+ },
+ "about_by_country_words": {
+  "BR": 1383,
+  "MX": 1376,
+  "AR": 714,
+  "PE": 437,
+  "CO": 388,
+  "CL": 371,
+  "VE": 282,
+  "CU": 222,
+  "BO": 215,
+  "UY": 207,
+  "EC": 153,
+  "PY": 78
+ },
+ "decades": {
+  "1000s": 1,
+  "1080s": 1,
+  "1280s": 1,
+  "1290s": 1,
+  "1350s": 1,
+  "1380s": 2,
+  "1390s": 4,
+  "1400s": 1,
+  "1470s": 2,
+  "1480s": 4,
+  "1490s": 9,
+  "1500s": 3,
+  "1510s": 3,
+  "1520s": 5,
+  "1530s": 1,
+  "1540s": 3,
+  "1550s": 4,
+  "1560s": 2,
+  "1580s": 12,
+  "1590s": 8,
+  "1600s": 6,
+  "1610s": 11,
+  "1620s": 11,
+  "1630s": 1,
+  "1640s": 6,
+  "1650s": 3,
+  "1660s": 8,
+  "1670s": 4,
+  "1680s": 3,
+  "1690s": 5,
+  "1700s": 8,
+  "1710s": 8,
+  "1720s": 7,
+  "1730s": 13,
+  "1740s": 15,
+  "1750s": 11,
+  "1760s": 4,
+  "1770s": 10,
+  "1780s": 18,
+  "1790s": 32,
+  "1800s": 43,
+  "1810s": 54,
+  "1820s": 45,
+  "1830s": 58,
+  "1840s": 52,
+  "1850s": 69,
+  "1860s": 80,
+  "1870s": 100,
+  "1880s": 151,
+  "1890s": 249,
+  "1900s": 1040,
+  "1910s": 310,
+  "1920s": 543,
+  "1930s": 822,
+  "1940s": 896,
+  "1950s": 1447,
+  "1960s": 5183,
+  "1970s": 99944,
+  "1980s": 137374,
+  "1990s": 52,
+  "2000s": 1,
+  "2010s": 1,
+  "unknown": 1234
+ },
+ "latam_decades": {
+  "1580s": 3,
+  "1590s": 2,
+  "1600s": 3,
+  "1610s": 3,
+  "1620s": 2,
+  "1630s": 1,
+  "1730s": 1,
+  "1780s": 1,
+  "1790s": 8,
+  "1800s": 2,
+  "1810s": 2,
+  "1820s": 3,
+  "1830s": 4,
+  "1840s": 1,
+  "1850s": 7,
+  "1860s": 6,
+  "1870s": 5,
+  "1880s": 11,
+  "1890s": 15,
+  "1900s": 60,
+  "1910s": 23,
+  "1920s": 33,
+  "1930s": 48,
+  "1940s": 62,
+  "1950s": 141,
+  "1960s": 460,
+  "1970s": 4480,
+  "1980s": 5058,
+  "1990s": 1,
+  "unknown": 3
+ },
+ "samples": [
+  {
+   "001": "   80134933 ",
+   "year": "1975",
+   "pub": "bl",
+   "geo": [],
+   "title": "O remo mágico ou relação de viagem que fez o poeta João de Jesus Paes Loureiro pelas lendas de Cobranorato e das Icamiabas /"
+  },
+  {
+   "001": "   80134978 ",
+   "year": "1974",
+   "pub": "xx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "La República Federal Mexicana : gestación y nacimiento : obra conmemorativa de la fundación de la República Federal y de la creación del Distrito Federal en 1824 /"
+  },
+  {
+   "001": "   80134987 ",
+   "year": "1980",
+   "pub": "quc",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Aux sources du Chili contemporain : économie et société au Chili colonial /"
+  },
+  {
+   "001": "   80135008 ",
+   "year": "1978",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Yurécuaro /"
+  },
+  {
+   "001": "   80135016 ",
+   "year": "1979",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Desarrollo agroindustrial, tecnología y empleo."
+  },
+  {
+   "001": "   80135018 ",
+   "year": "1979",
+   "pub": "po",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Angolan traits in Black music, games and dances of Brazil : a study of African cultural extensions overseas /"
+  },
+  {
+   "001": "   80135022 ",
+   "year": "1980",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Biografías de nicolaítas distinguidos /"
+  },
+  {
+   "001": "   80135029 ",
+   "year": "1978",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Proyecto de desarrollo rural para el área de Challapata (Tacagua) /"
+  },
+  {
+   "001": "   80135031 ",
+   "year": "1980",
+   "pub": "mx",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "Petróleo y estrategia : México y Estados Unidos en el contexto de la política global /"
+  },
+  {
+   "001": "   80135039 ",
+   "year": "1979",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Cuitzeo /"
+  },
+  {
+   "001": "   80135040 ",
+   "year": "1980",
+   "pub": "mx",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Cuba, estilo de desarrollo y políticas sociales /"
+  },
+  {
+   "001": "   80135075 ",
+   "year": "1980",
+   "pub": "bl",
+   "geo": [],
+   "title": "Cem poemas brasileiros /"
+  },
+  {
+   "001": "   80135076 ",
+   "year": "1979",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Uruapan /"
+  },
+  {
+   "001": "   80135078 ",
+   "year": "1979",
+   "pub": "xx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Zacatecanos en la cultura /"
+  },
+  {
+   "001": "   80135081 ",
+   "year": "1973",
+   "pub": "pr",
+   "geo": [],
+   "title": "Los altos del garaje /"
+  },
+  {
+   "001": "   80135082 ",
+   "year": "1979",
+   "pub": "xx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Summa duranguense /"
+  },
+  {
+   "001": "   80135083 ",
+   "year": "1980",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Ciudad Hidalgo /"
+  },
+  {
+   "001": "   80135088 ",
+   "year": "1978",
+   "pub": "bl",
+   "geo": [],
+   "title": "Banana brava /"
+  },
+  {
+   "001": "   80135093 ",
+   "year": "1980",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "La economía mexicana : auge, crisis y perspectivas : hemerografía internacional /"
+  },
+  {
+   "001": "   80135099 ",
+   "year": "1978",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Missões franciscanas no Brasil /"
+  }
+ ]
+}

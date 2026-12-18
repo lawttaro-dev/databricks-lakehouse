@@ -1,0 +1,315 @@
+{
+ "part": 17,
+ "file_mb": 66.9,
+ "records": 250000,
+ "latam_any": 17980,
+ "latam_about_geo_043": 8032,
+ "latam_about_subject_words": 6664,
+ "latam_published_008": 15833,
+ "published_by_country": {
+  "BR": 5335,
+  "MX": 2179,
+  "AR": 1615,
+  "CL": 892,
+  "CO": 888,
+  "PE": 770,
+  "VE": 663,
+  "UY": 614,
+  "CU": 433,
+  "EC": 406,
+  "CR": 347,
+  "DO": 306,
+  "BO": 280,
+  "PR": 208,
+  "PY": 197,
+  "GT": 179,
+  "PA": 126,
+  "NI": 119,
+  "HN": 101,
+  "HT": 90,
+  "SV": 85
+ },
+ "about_by_country_words": {
+  "BR": 1940,
+  "MX": 1453,
+  "AR": 739,
+  "CO": 530,
+  "PE": 459,
+  "CL": 411,
+  "VE": 293,
+  "EC": 229,
+  "CU": 221,
+  "BO": 199,
+  "UY": 199,
+  "PY": 110
+ },
+ "decades": {
+  "1190s": 5,
+  "1360s": 1,
+  "1390s": 1,
+  "1400s": 2,
+  "1470s": 1,
+  "1480s": 6,
+  "1490s": 7,
+  "1500s": 10,
+  "1510s": 11,
+  "1520s": 10,
+  "1530s": 17,
+  "1540s": 16,
+  "1550s": 16,
+  "1560s": 30,
+  "1570s": 18,
+  "1580s": 24,
+  "1590s": 18,
+  "1600s": 28,
+  "1610s": 19,
+  "1620s": 18,
+  "1630s": 15,
+  "1640s": 19,
+  "1650s": 48,
+  "1660s": 48,
+  "1670s": 59,
+  "1680s": 41,
+  "1690s": 53,
+  "1700s": 53,
+  "1710s": 48,
+  "1720s": 48,
+  "1730s": 79,
+  "1740s": 105,
+  "1750s": 125,
+  "1760s": 146,
+  "1770s": 148,
+  "1780s": 148,
+  "1790s": 345,
+  "1800s": 310,
+  "1810s": 174,
+  "1820s": 184,
+  "1830s": 261,
+  "1840s": 233,
+  "1850s": 274,
+  "1860s": 300,
+  "1870s": 418,
+  "1880s": 631,
+  "1890s": 886,
+  "1900s": 1920,
+  "1910s": 1040,
+  "1920s": 1495,
+  "1930s": 2057,
+  "1940s": 2324,
+  "1950s": 3817,
+  "1960s": 7343,
+  "1970s": 11295,
+  "1980s": 212899,
+  "1990s": 247,
+  "2000s": 2,
+  "2530s": 1,
+  "unknown": 103
+ },
+ "latam_decades": {
+  "1630s": 1,
+  "1660s": 1,
+  "1710s": 1,
+  "1730s": 1,
+  "1740s": 2,
+  "1750s": 1,
+  "1760s": 3,
+  "1770s": 2,
+  "1780s": 8,
+  "1790s": 4,
+  "1800s": 9,
+  "1810s": 10,
+  "1820s": 15,
+  "1830s": 17,
+  "1840s": 15,
+  "1850s": 32,
+  "1860s": 37,
+  "1870s": 49,
+  "1880s": 52,
+  "1890s": 63,
+  "1900s": 174,
+  "1910s": 171,
+  "1920s": 256,
+  "1930s": 379,
+  "1940s": 564,
+  "1950s": 1216,
+  "1960s": 627,
+  "1970s": 1407,
+  "1980s": 12853,
+  "1990s": 5,
+  "unknown": 5
+ },
+ "samples": [
+  {
+   "001": "   85244003 ",
+   "year": "1983",
+   "pub": "ec",
+   "geo": [
+    "s-ec---"
+   ],
+   "title": "Integración agroindustrial y cooperativismo /"
+  },
+  {
+   "001": "   85244014 ",
+   "year": "1985",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Una experiencia para la revolución nacional liberadora /"
+  },
+  {
+   "001": "   85244017 ",
+   "year": "1985",
+   "pub": "sp",
+   "geo": [
+    "n------",
+    "s------",
+    "ev-----"
+   ],
+   "title": "El Imperio vikingo de Tiahuanacu : América antes de Colón /"
+  },
+  {
+   "001": "   85244045 ",
+   "year": "1984",
+   "pub": "cu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "En las entrañas del monstruo /"
+  },
+  {
+   "001": "   85244070 ",
+   "year": "1982",
+   "pub": "mx",
+   "geo": [],
+   "title": "La Desigualdad social : teorías de la estratificación y la movilidad sociales /"
+  },
+  {
+   "001": "   85244226 ",
+   "year": "1983",
+   "pub": "xx",
+   "geo": [
+    "ncgt---"
+   ],
+   "title": "Francisco Marroquín y Bartolomé de las Casas : heraldos de Cristo en Guatemala, 3 junio, 1530 a 18 abril, 1563 /"
+  },
+  {
+   "001": "   85244444 ",
+   "year": "1984",
+   "pub": "ec",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Los Estudios históricos en América Latina."
+  },
+  {
+   "001": "   85244447 ",
+   "year": "1985",
+   "pub": "dcu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Dancing faces : Mexican masks in a cultural context /"
+  },
+  {
+   "001": "   85244455 ",
+   "year": "1985",
+   "pub": "uy",
+   "geo": [
+    "s-uy---"
+   ],
+   "title": "Plan nacional de vivienda /"
+  },
+  {
+   "001": "   85244482 ",
+   "year": "1984",
+   "pub": "yu",
+   "geo": [
+    "s-ag---",
+    "cl-----"
+   ],
+   "title": "Joint ventures of public enterprises in Argentina with other developing countries /"
+  },
+  {
+   "001": "   85244529 ",
+   "year": "1985",
+   "pub": "py",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Itaipú : dependencia o desarrollo /"
+  },
+  {
+   "001": "   85244553 ",
+   "year": "1985",
+   "pub": "py",
+   "geo": [
+    "s------",
+    "s-py---"
+   ],
+   "title": "Raíz y proyección de Cerro Corá /"
+  },
+  {
+   "001": "   85244585 ",
+   "year": "1985",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Bridges : New Mexican Black Women, 1900-1950 /"
+  },
+  {
+   "001": "   85244589 ",
+   "year": "1985",
+   "pub": "pe",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "Legislación de la publicidad /"
+  },
+  {
+   "001": "   85291692 ",
+   "year": "1984",
+   "pub": "na",
+   "geo": [
+    "nwna---"
+   ],
+   "title": "Burgerlijk Wetboek van de Nederlandse Antillen en aanverwante landsverordeningen /"
+  },
+  {
+   "001": "   85459004 ",
+   "year": "1952",
+   "pub": "bl",
+   "geo": [],
+   "title": "O fauno de vidro, e Apenso."
+  },
+  {
+   "001": "   85594407 ",
+   "year": "1965",
+   "pub": "bl",
+   "geo": [],
+   "title": "Tendência política da \"cidade cruel\" : um estudo do zoneamento eleitoral do Recife /"
+  },
+  {
+   "001": "   85595000 ",
+   "year": "1983",
+   "pub": "bl",
+   "geo": [],
+   "title": "Diário do mudo : textos /"
+  },
+  {
+   "001": "   85595001 ",
+   "year": "1985",
+   "pub": "bl",
+   "geo": [],
+   "title": "Dama da noite /"
+  },
+  {
+   "001": "   85595002 ",
+   "year": "1985",
+   "pub": "bl",
+   "geo": [],
+   "title": "Edipo é a mãe! /"
+  }
+ ]
+}

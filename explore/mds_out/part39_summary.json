@@ -1,0 +1,306 @@
+{
+ "part": 39,
+ "file_mb": 91.5,
+ "records": 250000,
+ "latam_any": 15018,
+ "latam_about_geo_043": 9838,
+ "latam_about_subject_words": 8769,
+ "latam_published_008": 12987,
+ "published_by_country": {
+  "BR": 3406,
+  "AR": 2013,
+  "MX": 1744,
+  "VE": 938,
+  "CO": 918,
+  "PE": 838,
+  "BO": 496,
+  "UY": 492,
+  "CL": 459,
+  "EC": 339,
+  "PR": 233,
+  "DO": 225,
+  "CU": 209,
+  "CR": 172,
+  "PY": 170,
+  "GT": 114,
+  "SV": 110,
+  "NI": 76,
+  "PA": 19,
+  "HN": 10,
+  "HT": 6
+ },
+ "about_by_country_words": {
+  "BR": 2550,
+  "MX": 1769,
+  "AR": 1127,
+  "CO": 662,
+  "PE": 589,
+  "VE": 511,
+  "BO": 407,
+  "CL": 340,
+  "UY": 336,
+  "CU": 297,
+  "EC": 262,
+  "PY": 131
+ },
+ "decades": {
+  "1010s": 2,
+  "1200s": 1,
+  "1270s": 1,
+  "1400s": 1,
+  "1470s": 12,
+  "1480s": 18,
+  "1490s": 6,
+  "1500s": 4,
+  "1520s": 2,
+  "1530s": 7,
+  "1540s": 1,
+  "1550s": 10,
+  "1560s": 1,
+  "1570s": 1,
+  "1580s": 6,
+  "1590s": 2,
+  "1600s": 3,
+  "1610s": 7,
+  "1620s": 1,
+  "1630s": 1,
+  "1640s": 13,
+  "1650s": 11,
+  "1660s": 7,
+  "1670s": 11,
+  "1680s": 16,
+  "1690s": 11,
+  "1700s": 9,
+  "1710s": 15,
+  "1720s": 8,
+  "1730s": 5,
+  "1740s": 3,
+  "1750s": 10,
+  "1760s": 15,
+  "1770s": 29,
+  "1780s": 30,
+  "1790s": 81,
+  "1800s": 21,
+  "1810s": 19,
+  "1820s": 17,
+  "1830s": 39,
+  "1840s": 231,
+  "1850s": 55,
+  "1860s": 52,
+  "1870s": 93,
+  "1880s": 147,
+  "1890s": 247,
+  "1900s": 450,
+  "1910s": 491,
+  "1920s": 513,
+  "1930s": 439,
+  "1940s": 349,
+  "1950s": 245,
+  "1960s": 424,
+  "1970s": 548,
+  "1980s": 1102,
+  "1990s": 3249,
+  "2000s": 30061,
+  "2010s": 210409,
+  "2100s": 2,
+  "3010s": 1,
+  "9990s": 11,
+  "unknown": 424
+ },
+ "latam_decades": {
+  "1830s": 1,
+  "1840s": 1,
+  "1880s": 6,
+  "1890s": 4,
+  "1910s": 1,
+  "1920s": 5,
+  "1930s": 8,
+  "1940s": 21,
+  "1950s": 51,
+  "1960s": 58,
+  "1970s": 34,
+  "1980s": 32,
+  "1990s": 88,
+  "2000s": 3413,
+  "2010s": 11283,
+  "9990s": 2,
+  "unknown": 10
+ },
+ "samples": [
+  {
+   "001": "  2011384138",
+   "year": "2008",
+   "pub": "bl",
+   "geo": [
+    "a-ir---"
+   ],
+   "title": "Modernité en Iran /"
+  },
+  {
+   "001": "  2011384284",
+   "year": "2006",
+   "pub": "sz",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Bibellektüre und Befreiungsprozesse : eine empirisch-theologische Untersuchung mit Frauen in Brasilien /"
+  },
+  {
+   "001": "  2011385009",
+   "year": "2008",
+   "pub": "ja",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Tōki ni arite tsukuru mono : Nikkei Burajirujin no omoi, kotoba, geinō /"
+  },
+  {
+   "001": "  2011385661",
+   "year": "2010",
+   "pub": "ja",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Application of small-scale afforestation and reforestation CDM methodology to low-income rural communities in Paraguay /"
+  },
+  {
+   "001": "  2011387043",
+   "year": "2010",
+   "pub": "fr",
+   "geo": [
+    "nwst---"
+   ],
+   "title": "Saint-Martin : déstabilisation sociétale dans la Caraïbe française /"
+  },
+  {
+   "001": "  2011387047",
+   "year": "2010",
+   "pub": "fr",
+   "geo": [
+    "s-pe---",
+    "s-bo---"
+   ],
+   "title": "Voyage au Pérou et en Bolivie (1875-1877) /"
+  },
+  {
+   "001": "  2011387070",
+   "year": "2010",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Informe de gestión 2.009 /"
+  },
+  {
+   "001": "  2011387071",
+   "year": "2008",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Índice de desempeño e integridad en contrataciones públicas, 2006-2007 : informe final /"
+  },
+  {
+   "001": "  2011387072",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Dictadura, represión y sociedad en Rosario, 1976-1983 : un estudio sobre la represión y los comportamientos y actitudes sociales en dictadura /"
+  },
+  {
+   "001": "  2011387073",
+   "year": "2010",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "La tutela penal de la función pública /"
+  },
+  {
+   "001": "  2011387074",
+   "year": "2008",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Análisis constitucional : una introducción : cómo hacer cosas con la Constitución /"
+  },
+  {
+   "001": "  2011387076",
+   "year": "2009",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "La contribución del transporte al desarrollo de la Argentina /"
+  },
+  {
+   "001": "  2011387077",
+   "year": "2008",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Introducción a la criminologia /"
+  },
+  {
+   "001": "  2011387078",
+   "year": "2010",
+   "pub": "ag",
+   "geo": [],
+   "title": "Vamos, vamos /"
+  },
+  {
+   "001": "  2011387079",
+   "year": "2010",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Autores y artistas paraguayos."
+  },
+  {
+   "001": "  2011387080",
+   "year": "2009",
+   "pub": "ag",
+   "geo": [],
+   "title": "Palabras pozo : historia de apasionadas /"
+  },
+  {
+   "001": "  2011387082",
+   "year": "2006",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Los días de Marcelo T. de Alvear /"
+  },
+  {
+   "001": "  2011387083",
+   "year": "2010",
+   "pub": "ag",
+   "geo": [],
+   "title": "Martín Fierro /"
+  },
+  {
+   "001": "  2011387084",
+   "year": "2009",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Insolvencia international /"
+  },
+  {
+   "001": "  2011387085",
+   "year": "2008",
+   "pub": "py",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "Legislación tributaria /"
+  }
+ ]
+}

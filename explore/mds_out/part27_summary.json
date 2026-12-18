@@ -1,0 +1,330 @@
+{
+ "part": 27,
+ "file_mb": 70.4,
+ "records": 250000,
+ "latam_any": 14282,
+ "latam_about_geo_043": 9237,
+ "latam_about_subject_words": 7699,
+ "latam_published_008": 11887,
+ "published_by_country": {
+  "MX": 2519,
+  "AR": 1880,
+  "BR": 1809,
+  "CO": 876,
+  "VE": 846,
+  "CU": 433,
+  "GT": 427,
+  "BO": 406,
+  "CL": 391,
+  "EC": 351,
+  "PE": 342,
+  "PR": 305,
+  "DO": 256,
+  "CR": 237,
+  "UY": 193,
+  "PY": 160,
+  "PA": 130,
+  "HN": 90,
+  "HT": 81,
+  "SV": 80,
+  "NI": 75
+ },
+ "about_by_country_words": {
+  "MX": 2374,
+  "BR": 1387,
+  "AR": 1130,
+  "CO": 577,
+  "VE": 513,
+  "CU": 462,
+  "PE": 340,
+  "BO": 332,
+  "CL": 313,
+  "EC": 222,
+  "UY": 131,
+  "PY": 104
+ },
+ "decades": {
+  "1000s": 1,
+  "1060s": 1,
+  "1200s": 1,
+  "1230s": 1,
+  "1280s": 1,
+  "1350s": 4,
+  "1370s": 1,
+  "1380s": 6,
+  "1390s": 1,
+  "1470s": 6,
+  "1500s": 3,
+  "1510s": 17,
+  "1520s": 12,
+  "1530s": 10,
+  "1540s": 19,
+  "1550s": 39,
+  "1560s": 14,
+  "1570s": 10,
+  "1580s": 30,
+  "1590s": 26,
+  "1600s": 12,
+  "1610s": 8,
+  "1620s": 7,
+  "1630s": 7,
+  "1640s": 25,
+  "1650s": 27,
+  "1660s": 15,
+  "1670s": 14,
+  "1680s": 22,
+  "1690s": 24,
+  "1700s": 28,
+  "1710s": 47,
+  "1720s": 23,
+  "1730s": 26,
+  "1740s": 21,
+  "1750s": 42,
+  "1760s": 29,
+  "1770s": 62,
+  "1780s": 195,
+  "1790s": 144,
+  "1800s": 106,
+  "1810s": 89,
+  "1820s": 92,
+  "1830s": 124,
+  "1840s": 137,
+  "1850s": 151,
+  "1860s": 118,
+  "1870s": 117,
+  "1880s": 129,
+  "1890s": 1795,
+  "1900s": 503,
+  "1910s": 553,
+  "1920s": 1106,
+  "1930s": 2492,
+  "1940s": 2611,
+  "1950s": 1934,
+  "1960s": 1436,
+  "1970s": 1830,
+  "1980s": 7609,
+  "1990s": 217768,
+  "2000s": 7056,
+  "2010s": 1,
+  "9990s": 5,
+  "unknown": 1257
+ },
+ "latam_decades": {
+  "1540s": 1,
+  "1710s": 2,
+  "1780s": 1,
+  "1810s": 2,
+  "1820s": 3,
+  "1830s": 1,
+  "1840s": 3,
+  "1850s": 4,
+  "1860s": 10,
+  "1870s": 10,
+  "1880s": 14,
+  "1890s": 25,
+  "1900s": 13,
+  "1910s": 10,
+  "1920s": 14,
+  "1930s": 14,
+  "1940s": 15,
+  "1950s": 33,
+  "1960s": 50,
+  "1970s": 94,
+  "1980s": 353,
+  "1990s": 13401,
+  "2000s": 132,
+  "unknown": 77
+ },
+ "samples": [
+  {
+   "001": "   98002607 ",
+   "year": "1998",
+   "pub": "meu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Man on a red horse : a western story /"
+  },
+  {
+   "001": "   98002612 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "e-sp---",
+    "n------",
+    "s------"
+   ],
+   "title": "Kids during the age of exploration /"
+  },
+  {
+   "001": "   98002801 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Peoples of the Americas."
+  },
+  {
+   "001": "   98002812 ",
+   "year": "1999",
+   "pub": "ctu",
+   "geo": [
+    "ncpn---"
+   ],
+   "title": "Panama /"
+  },
+  {
+   "001": "   98002813 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Argentina /"
+  },
+  {
+   "001": "   98002821 ",
+   "year": "1998",
+   "pub": "azu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "The astonishing story of the Saint of Cabora /"
+  },
+  {
+   "001": "   98002957 ",
+   "year": "1998",
+   "pub": "azu",
+   "geo": [
+    "n-usu--",
+    "n-ust--",
+    "n-mx---"
+   ],
+   "title": "Dune country : a naturalist's look at the plant life of southwestern sand dunes /"
+  },
+  {
+   "001": "   98002968 ",
+   "year": "1998",
+   "pub": "nyu",
+   "geo": [
+    "nwjm---",
+    "n-us---",
+    "n-us-ny"
+   ],
+   "title": "Waiting in vain /"
+  },
+  {
+   "001": "   98003185 ",
+   "year": "1998",
+   "pub": "txu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "The tall Mexican : the life of Hank Aguirre, all-star pitcher, businessman, humanitarian /"
+  },
+  {
+   "001": "   98003217 ",
+   "year": "1998",
+   "pub": "mnu",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "A ticket to Argentina /"
+  },
+  {
+   "001": "   98003282 ",
+   "year": "1999",
+   "pub": "txu",
+   "geo": [
+    "ncnq---",
+    "n-us---"
+   ],
+   "title": "Tropical town and other poems /"
+  },
+  {
+   "001": "   98003418 ",
+   "year": "1998",
+   "pub": "mnu",
+   "geo": [
+    "n-ust--",
+    "n-mx---"
+   ],
+   "title": "Desert awakenings /"
+  },
+  {
+   "001": "   98003458 ",
+   "year": "1998",
+   "pub": "nyu",
+   "geo": [
+    "nwjm---"
+   ],
+   "title": "El hombre de los cangrejos /"
+  },
+  {
+   "001": "   98003483 ",
+   "year": "1998",
+   "pub": "nyu",
+   "geo": [
+    "nwdr---"
+   ],
+   "title": "En el tiempo de las mariposas /"
+  },
+  {
+   "001": "   98003493 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "ncpn---"
+   ],
+   "title": "The Panama Canal /"
+  },
+  {
+   "001": "   98003531 ",
+   "year": "1998",
+   "pub": "nju",
+   "geo": [
+    "ncgt---"
+   ],
+   "title": "Indigenous movements and their critics : Pan-Maya activism in Guatemala /"
+  },
+  {
+   "001": "   98003655 ",
+   "year": "1998",
+   "pub": "nyu",
+   "geo": [
+    "nwdr---",
+    "nwht---"
+   ],
+   "title": "The farming of bones : a novel /"
+  },
+  {
+   "001": "   98003712 ",
+   "year": "1998",
+   "pub": "nyu",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Facundo, or, civilization and barbarism /"
+  },
+  {
+   "001": "   98003839 ",
+   "year": "1998",
+   "pub": "txu",
+   "geo": [
+    "n-ust--"
+   ],
+   "title": "Mexicano resistance in the Southwest /"
+  },
+  {
+   "001": "   98003952 ",
+   "year": "1998",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Fly-fishing in southern New Mexico /"
+  }
+ ]
+}

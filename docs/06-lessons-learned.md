@@ -2,6 +2,16 @@
 
 What surprised us while building, newest first. Each entry: what happened, why, and what we changed. Decisions themselves live in [03-decisions.md](03-decisions.md).
 
+## 2026-12-17 — Exploring NLP and a bulk snapshot
+
+- **A free LLM service for the NLP phase.** UNC Supercómputo serves open models to the UNC community for academic and scientific use (Open WebUI, OpenAI-compatible API, no daily token cap): `qwen4-35b`, `gemma4-26b` for chat, `bge-m3` (multilingual) for embeddings. 600 embeddings took ~40 s. Databricks Free Edition has no outbound internet, so calls must run outside, like the extractor.
+- **Embeddings cross languages.** The nearest neighbor of "Perdón Perón" is "Peronism without Perón".
+- **The country dominates a country sample.** Every record mentions Argentina, so the first clusters mixed magmatism, the Falklands War and Borges. Removing country names and places from the text gave concrete topics (tax law, cinema and politics, Buenos Aires architecture).
+- **Embeddings alone do not deduplicate.** The most similar pairs (0.86–0.92) were different books by the same author and different editions of one legal code. Dedup needs exact keys (ISBN, OCLC, LCCN, normalized title + author) first, embeddings only to find candidates.
+- **The same catalog has two keys.** MDSConnect's 001 is the LCCN; SRU's 001 is an internal id. Any merge of the two goes through the LCCN.
+- **The bulk snapshot multiplies the data by five.** 639k Latin American records in Books All 2016 against 140k in prod silver, 560k of them new.
+- **Download servers fail silently.** Truncated files without errors and a stall of two hours: check size and gzip integrity, and cap the time per file.
+
 ## 2026-12-17 — The Databricks run block follows our own inactivity
 
 - **It is not a permission problem, a quota or an outage.** Job runs were refused (`FEATURE_DISABLED`) from 11-13 to 11-16, from 11-21 to 12-08 and from 12-13 to 12-17, with the same service principal that succeeded on the days in between.

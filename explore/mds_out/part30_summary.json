@@ -1,0 +1,321 @@
+{
+ "part": 30,
+ "file_mb": 72.7,
+ "records": 250000,
+ "latam_any": 17436,
+ "latam_about_geo_043": 11781,
+ "latam_about_subject_words": 10880,
+ "latam_published_008": 15275,
+ "published_by_country": {
+  "BR": 5695,
+  "MX": 2226,
+  "AR": 1929,
+  "CO": 1146,
+  "PE": 663,
+  "VE": 646,
+  "BO": 414,
+  "UY": 400,
+  "CL": 363,
+  "EC": 318,
+  "CU": 284,
+  "CR": 246,
+  "DO": 215,
+  "GT": 204,
+  "PY": 163,
+  "NI": 128,
+  "PR": 90,
+  "HN": 46,
+  "SV": 40,
+  "HT": 38,
+  "PA": 21
+ },
+ "about_by_country_words": {
+  "BR": 4504,
+  "MX": 2042,
+  "AR": 1194,
+  "CO": 775,
+  "PE": 562,
+  "VE": 384,
+  "BO": 355,
+  "CU": 349,
+  "CL": 336,
+  "UY": 276,
+  "EC": 213,
+  "PY": 115
+ },
+ "decades": {
+  "0990s": 1,
+  "1050s": 1,
+  "1400s": 1,
+  "1450s": 1,
+  "1470s": 2,
+  "1480s": 3,
+  "1490s": 26,
+  "1500s": 7,
+  "1510s": 4,
+  "1520s": 8,
+  "1530s": 28,
+  "1540s": 7,
+  "1550s": 19,
+  "1560s": 15,
+  "1570s": 15,
+  "1580s": 24,
+  "1590s": 13,
+  "1600s": 12,
+  "1610s": 20,
+  "1620s": 17,
+  "1630s": 8,
+  "1640s": 26,
+  "1650s": 18,
+  "1660s": 20,
+  "1670s": 22,
+  "1680s": 17,
+  "1690s": 18,
+  "1700s": 29,
+  "1710s": 31,
+  "1720s": 28,
+  "1730s": 38,
+  "1740s": 30,
+  "1750s": 40,
+  "1760s": 29,
+  "1770s": 36,
+  "1780s": 57,
+  "1790s": 103,
+  "1800s": 84,
+  "1810s": 81,
+  "1820s": 118,
+  "1830s": 108,
+  "1840s": 99,
+  "1850s": 154,
+  "1860s": 176,
+  "1870s": 168,
+  "1880s": 152,
+  "1890s": 199,
+  "1900s": 201,
+  "1910s": 149,
+  "1920s": 180,
+  "1930s": 328,
+  "1940s": 273,
+  "1950s": 329,
+  "1960s": 445,
+  "1970s": 1006,
+  "1980s": 1796,
+  "1990s": 23790,
+  "2000s": 218579,
+  "2010s": 7,
+  "9990s": 9,
+  "unknown": 795
+ },
+ "latam_decades": {
+  "1530s": 1,
+  "1550s": 1,
+  "1790s": 2,
+  "1820s": 2,
+  "1840s": 1,
+  "1850s": 6,
+  "1860s": 1,
+  "1870s": 3,
+  "1880s": 1,
+  "1890s": 4,
+  "1900s": 6,
+  "1910s": 2,
+  "1920s": 3,
+  "1930s": 4,
+  "1940s": 6,
+  "1950s": 7,
+  "1960s": 7,
+  "1970s": 17,
+  "1980s": 57,
+  "1990s": 2459,
+  "2000s": 14807,
+  "9990s": 1,
+  "unknown": 38
+ },
+ "samples": [
+  {
+   "001": "  2002320092",
+   "year": "2001",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "s-pe---",
+    "s-ec---"
+   ],
+   "title": "Protection of domestic Department of State occupied facilities; congratulating Alejandro Toledo on his election to the presidency of Peru, etc. ... : markup before the Committee on International Relations, House of Representatives, One Hundred Seventh Congress, first session, on H.R. 2541, H. Res. 181, H. Con. Res. 188, H. Con. Res. 89, H.R. 2581, H.R. 2368, and H.R. 2272, August 1, 2001."
+  },
+  {
+   "001": "  2002320128",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "General management plan for National Park Service, Old Santa Fe Trail Building, National Historic Landmark, Santa Fe, New Mexico /"
+  },
+  {
+   "001": "  2002320141",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "The El Malpais Plan : a stand-alone management plan for El Malpais National Conservation area and adjoining lands /"
+  },
+  {
+   "001": "  2002320195",
+   "year": "2001",
+   "pub": "dcu",
+   "geo": [
+    "s-bl---",
+    "s-ag---"
+   ],
+   "title": "Agriculture in Brazil and Argentina : developments and prospects for major field crops /"
+  },
+  {
+   "001": "  2002320244",
+   "year": "1988",
+   "pub": "wau",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Illustrated key to penaeoid shrimps of commerce in the Americas /"
+  },
+  {
+   "001": "  2002320345",
+   "year": "1987",
+   "pub": "wau",
+   "geo": [],
+   "title": "Stock assessment of the Gulf menhaden, Brevoortia patronus, fishery /"
+  },
+  {
+   "001": "  2002320371",
+   "year": "1999",
+   "pub": "cau",
+   "geo": [
+    "n-us-az",
+    "n-mx---"
+   ],
+   "title": "Ambos Nogales hazardous air pollution and particulate matter air quality study : final report /"
+  },
+  {
+   "001": "  2002320372",
+   "year": "2000",
+   "pub": "azu",
+   "geo": [
+    "n-ust--",
+    "n-mx---"
+   ],
+   "title": "Status of the Sonoran population of the desert tortoise in Arizona : an update /"
+  },
+  {
+   "001": "  2002320624",
+   "year": "2002",
+   "pub": "cou",
+   "geo": [
+    "n-us-az"
+   ],
+   "title": "Using terrestrial ecosystem survey data to identify potential habitat for the Mexican spotted owl on national forest system lands : a pilot study /"
+  },
+  {
+   "001": "  2002320692",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "2000 property tax facts /"
+  },
+  {
+   "001": "  2002320695",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Employment-based health insurance in New Mexico : an analysis of the 2000 Health Policy Commission statewide employer survey of health insurance /"
+  },
+  {
+   "001": "  2002320696",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Atlas of primary care access in New Mexico /"
+  },
+  {
+   "001": "  2002320697",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Water, watersheds, and land use in New Mexico : impacts of population growth on natural resources, Santa Fe region 2001 /"
+  },
+  {
+   "001": "  2002320698",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Investigations at LA 110299, a late Dinetah phase occupation along U.S. 550, north of Cedar Hill, New Mexico /"
+  },
+  {
+   "001": "  2002320699",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Archaeological data recovery at three sites along NM 44, Sandoval and San Juan Counties, New Mexico /"
+  },
+  {
+   "001": "  2002320700",
+   "year": "2000",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Data recovery excavation of LA 66922 at Alamogordo, Otero County, New Mexico /"
+  },
+  {
+   "001": "  2002320702",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "The influence of soil moisture on the surface energy balance in semiarid environments /"
+  },
+  {
+   "001": "  2002320704",
+   "year": "2001",
+   "pub": "nmu",
+   "geo": [
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "Institutional adjustments for coping with prolonged and severe drought in the Rio Grande basin /"
+  },
+  {
+   "001": "  2002320719",
+   "year": "2002",
+   "pub": "dcu",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Drug control : efforts to develop alternatives to cultivating illicit crops in Colombia have made little progress and face serious obstacles : report to congressional requesters /"
+  },
+  {
+   "001": "  2002320781",
+   "year": "2002",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Analysis of the magnitude and frequency of the 4-day annual low flow and regression equations for estimating the 4-day, 3-year low-flow frequency at ungaged sites on unregulated streams in New Mexico /"
+  }
+ ]
+}

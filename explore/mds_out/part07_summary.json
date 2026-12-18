@@ -1,0 +1,276 @@
+{
+ "part": 7,
+ "file_mb": 61.5,
+ "records": 250000,
+ "latam_any": 10961,
+ "latam_about_geo_043": 3466,
+ "latam_about_subject_words": 5915,
+ "latam_published_008": 7632,
+ "published_by_country": {
+  "BR": 2236,
+  "AR": 1806,
+  "MX": 850,
+  "CO": 608,
+  "VE": 395,
+  "CL": 243,
+  "UY": 233,
+  "EC": 207,
+  "PE": 201,
+  "BO": 182,
+  "PR": 133,
+  "CU": 103,
+  "GT": 102,
+  "PY": 71,
+  "CR": 67,
+  "PA": 47,
+  "NI": 41,
+  "DO": 38,
+  "SV": 37,
+  "HN": 17,
+  "HT": 15
+ },
+ "about_by_country_words": {
+  "BR": 1457,
+  "MX": 1246,
+  "AR": 1041,
+  "CO": 575,
+  "VE": 354,
+  "PE": 294,
+  "CL": 270,
+  "BO": 202,
+  "CU": 198,
+  "UY": 167,
+  "EC": 161,
+  "PY": 92
+ },
+ "decades": {
+  "1460s": 1,
+  "1470s": 14,
+  "1480s": 24,
+  "1490s": 20,
+  "1500s": 9,
+  "1510s": 6,
+  "1520s": 5,
+  "1530s": 7,
+  "1540s": 11,
+  "1550s": 9,
+  "1560s": 6,
+  "1570s": 10,
+  "1580s": 5,
+  "1590s": 5,
+  "1600s": 12,
+  "1610s": 6,
+  "1620s": 3,
+  "1630s": 1,
+  "1640s": 3,
+  "1650s": 2,
+  "1660s": 7,
+  "1670s": 2,
+  "1680s": 2,
+  "1690s": 4,
+  "1700s": 5,
+  "1710s": 6,
+  "1720s": 4,
+  "1730s": 6,
+  "1740s": 4,
+  "1750s": 7,
+  "1760s": 6,
+  "1770s": 4,
+  "1780s": 12,
+  "1790s": 20,
+  "1800s": 33,
+  "1810s": 26,
+  "1820s": 26,
+  "1830s": 35,
+  "1840s": 34,
+  "1850s": 60,
+  "1860s": 83,
+  "1870s": 81,
+  "1880s": 87,
+  "1890s": 123,
+  "1900s": 463,
+  "1910s": 187,
+  "1920s": 340,
+  "1930s": 401,
+  "1940s": 515,
+  "1950s": 1874,
+  "1960s": 94737,
+  "1970s": 150441,
+  "1980s": 47,
+  "1990s": 5,
+  "2000s": 1,
+  "unknown": 153
+ },
+ "latam_decades": {
+  "1820s": 1,
+  "1830s": 1,
+  "1840s": 1,
+  "1870s": 1,
+  "1880s": 1,
+  "1890s": 3,
+  "1900s": 21,
+  "1910s": 3,
+  "1920s": 7,
+  "1930s": 7,
+  "1940s": 24,
+  "1950s": 174,
+  "1960s": 5423,
+  "1970s": 5283,
+  "1980s": 1,
+  "unknown": 10
+ },
+ "samples": [
+  {
+   "001": "   68109397 ",
+   "year": "1967",
+   "pub": "uy",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Integracion latinoamericana? De le Alianza para el Progreso a la OLAS; [recopilación y análisis documental,"
+  },
+  {
+   "001": "   68109425 ",
+   "year": "1968",
+   "pub": "enk",
+   "geo": [],
+   "title": "End of the game, and other stories;"
+  },
+  {
+   "001": "   68109430 ",
+   "year": "1968",
+   "pub": "stk",
+   "geo": [
+    "s-sr---"
+   ],
+   "title": "Birds of Surinam"
+  },
+  {
+   "001": "   68109574 ",
+   "year": "1967",
+   "pub": "bl",
+   "geo": [],
+   "title": "Geografia humana do Brasil; para o ensino comercial"
+  },
+  {
+   "001": "   68109575 ",
+   "year": "1966",
+   "pub": "bl",
+   "geo": [],
+   "title": "Contos de aprendiz."
+  },
+  {
+   "001": "   68109581 ",
+   "year": "1968",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Guia prático trabalhista [por] Christovão Piragibe Tostes Malta [e] Fernando Machado Piragibe."
+  },
+  {
+   "001": "   68109583 ",
+   "year": "1968",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Causas de exclusão de crime."
+  },
+  {
+   "001": "   68109586 ",
+   "year": "1968",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Manual de direito de família."
+  },
+  {
+   "001": "   68109588 ",
+   "year": "1967",
+   "pub": "bl",
+   "geo": [],
+   "title": "Do barroco ao modernismo; estudos da poesia brasileira."
+  },
+  {
+   "001": "   68109592 ",
+   "year": "1968",
+   "pub": "bl",
+   "geo": [],
+   "title": "Os artífices da morte, da cinza, da vida"
+  },
+  {
+   "001": "   68109596 ",
+   "year": "1967",
+   "pub": "ck",
+   "geo": [],
+   "title": "Censo de aspirantes a ingreso, 1967."
+  },
+  {
+   "001": "   68109598 ",
+   "year": "1968",
+   "pub": "xx",
+   "geo": [],
+   "title": "El Santuario: su historia, sus genealogías, sus hombres."
+  },
+  {
+   "001": "   68109599 ",
+   "year": "1966",
+   "pub": "uy",
+   "geo": [],
+   "title": "Guía de estudios."
+  },
+  {
+   "001": "   68109601 ",
+   "year": "1967",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "El Tratado de 1904 fue impuesto por la fuerza."
+  },
+  {
+   "001": "   68109603 ",
+   "year": "1966",
+   "pub": "bl",
+   "geo": [],
+   "title": "O mais belo panorama do Rio de Janeiro (1825) por William John  Burchell / Gilberto Ferrez."
+  },
+  {
+   "001": "   68109604 ",
+   "year": "1960",
+   "pub": "ag",
+   "geo": [],
+   "title": "Homenaje a la hija de Júpiter."
+  },
+  {
+   "001": "   68109605 ",
+   "year": "1967",
+   "pub": "pr",
+   "geo": [],
+   "title": "Psicología educativa,"
+  },
+  {
+   "001": "   68109607 ",
+   "year": "1968",
+   "pub": "ag",
+   "geo": [],
+   "title": "Misión en el Congo; dos años con la UN en Kiw"
+  },
+  {
+   "001": "   68109608 ",
+   "year": "1967",
+   "pub": "ag",
+   "geo": [],
+   "title": "Dilthey"
+  },
+  {
+   "001": "   68109610 ",
+   "year": "1967",
+   "pub": "mx",
+   "geo": [],
+   "title": "Veinticinco poemas para declamar"
+  }
+ ]
+}

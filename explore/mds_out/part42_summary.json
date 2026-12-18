@@ -1,0 +1,341 @@
+{
+ "part": 42,
+ "file_mb": 90.8,
+ "records": 250000,
+ "latam_any": 13431,
+ "latam_about_geo_043": 6991,
+ "latam_about_subject_words": 8032,
+ "latam_published_008": 10752,
+ "published_by_country": {
+  "BR": 2566,
+  "MX": 2169,
+  "AR": 1824,
+  "VE": 655,
+  "CU": 481,
+  "CO": 434,
+  "PE": 424,
+  "UY": 345,
+  "CL": 308,
+  "CR": 211,
+  "EC": 202,
+  "BO": 175,
+  "DO": 164,
+  "GT": 161,
+  "PR": 141,
+  "PA": 122,
+  "SV": 107,
+  "HT": 97,
+  "PY": 68,
+  "NI": 65,
+  "HN": 33
+ },
+ "about_by_country_words": {
+  "MX": 2369,
+  "BR": 2269,
+  "AR": 1175,
+  "CU": 475,
+  "PE": 411,
+  "CO": 380,
+  "CL": 299,
+  "VE": 289,
+  "UY": 234,
+  "BO": 191,
+  "EC": 163,
+  "PY": 82
+ },
+ "decades": {
+  "0000s": 1,
+  "1010s": 2,
+  "1460s": 1,
+  "1470s": 45,
+  "1480s": 52,
+  "1490s": 51,
+  "1500s": 7,
+  "1510s": 3,
+  "1520s": 1,
+  "1530s": 1,
+  "1540s": 2,
+  "1550s": 1,
+  "1560s": 7,
+  "1570s": 2,
+  "1580s": 4,
+  "1590s": 8,
+  "1600s": 8,
+  "1610s": 10,
+  "1620s": 10,
+  "1630s": 11,
+  "1640s": 7,
+  "1650s": 20,
+  "1660s": 8,
+  "1670s": 17,
+  "1680s": 21,
+  "1690s": 45,
+  "1700s": 61,
+  "1710s": 36,
+  "1720s": 41,
+  "1730s": 46,
+  "1740s": 51,
+  "1750s": 45,
+  "1760s": 61,
+  "1770s": 70,
+  "1780s": 115,
+  "1790s": 247,
+  "1800s": 217,
+  "1810s": 153,
+  "1820s": 263,
+  "1830s": 334,
+  "1840s": 541,
+  "1850s": 872,
+  "1860s": 1194,
+  "1870s": 1073,
+  "1880s": 1657,
+  "1890s": 2513,
+  "1900s": 2744,
+  "1910s": 5525,
+  "1920s": 5586,
+  "1930s": 10408,
+  "1940s": 27192,
+  "1950s": 22251,
+  "1960s": 15907,
+  "1970s": 407,
+  "1980s": 394,
+  "1990s": 739,
+  "2000s": 2957,
+  "2010s": 138886,
+  "2030s": 1,
+  "2100s": 5,
+  "2200s": 1,
+  "2910s": 1,
+  "9990s": 15,
+  "unknown": 7046
+ },
+ "latam_decades": {
+  "1010s": 1,
+  "1490s": 1,
+  "1610s": 1,
+  "1630s": 1,
+  "1650s": 2,
+  "1710s": 1,
+  "1730s": 1,
+  "1760s": 1,
+  "1770s": 3,
+  "1780s": 8,
+  "1800s": 2,
+  "1810s": 3,
+  "1820s": 5,
+  "1830s": 6,
+  "1840s": 10,
+  "1850s": 10,
+  "1860s": 11,
+  "1870s": 15,
+  "1880s": 28,
+  "1890s": 53,
+  "1900s": 87,
+  "1910s": 211,
+  "1920s": 223,
+  "1930s": 339,
+  "1940s": 1989,
+  "1950s": 717,
+  "1960s": 260,
+  "1970s": 10,
+  "1980s": 12,
+  "1990s": 42,
+  "2000s": 349,
+  "2010s": 8682,
+  "2100s": 1,
+  "unknown": 346
+ },
+ "samples": [
+  {
+   "001": "  2014495153",
+   "year": "2012",
+   "pub": "enk",
+   "geo": [
+    "s-gy---"
+   ],
+   "title": "Guyana national and regional elections : 28 November 2011 : report of the Commonwealth Observer Group."
+  },
+  {
+   "001": "  2014495289",
+   "year": "2013",
+   "pub": "xxk",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "All dogs are blue /"
+  },
+  {
+   "001": "  2014495310",
+   "year": "2014",
+   "pub": "enk",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "The book of Rio : [a city in short fiction] /"
+  },
+  {
+   "001": "  2014495346",
+   "year": "2015",
+   "pub": "enk",
+   "geo": [],
+   "title": "Feast of the innocents /"
+  },
+  {
+   "001": "  2014495511",
+   "year": "2013",
+   "pub": "enk",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Paradises /"
+  },
+  {
+   "001": "  2014495585",
+   "year": "2015",
+   "pub": "stk",
+   "geo": [
+    "nwcu---",
+    "f-mu---",
+    "n-us---"
+   ],
+   "title": "Guantanamo diary /"
+  },
+  {
+   "001": "  2014496001",
+   "year": "2012",
+   "pub": "dcu",
+   "geo": [
+    "nm-----",
+    "n-usu--"
+   ],
+   "title": "Gulf Coast recovery : President Obama's BP compensation fund : how is it working? : oversight hearing before the Committee on Natural Resources, U.S. House of Representatives, One Hundred Twelfth Congress, first session, Thursday, October 27, 2011."
+  },
+  {
+   "001": "  2014496009",
+   "year": "2014",
+   "pub": "dcu",
+   "geo": [
+    "nwcu---",
+    "cl-----",
+    "n-us---"
+   ],
+   "title": "U.S. disengagement from Latin America : compromised security and economic interests : hearing before the Subcommittee on the Western Hemisphere of the Committee on Foreign Affairs, House of Representatives, One Hundred Thirteenth Congress, second session, March 25, 2014."
+  },
+  {
+   "001": "  2014496024",
+   "year": "2012",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "A call to action : narco-terrorism's threat to the southern U.S. border : hearing before the Subcommittee on Oversight, Investigations, and Management of the Committee on Homeland Security, House of Representatives, One Hundred Twelfth Congress, first session, October 14, 2011."
+  },
+  {
+   "001": "  2014496209",
+   "year": "2015",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Environmental assessment for travel management on the Magdalena Ranger District : Cibola National Forest : Catron, Sierra, and Socorro Counties, New Mexico."
+  },
+  {
+   "001": "  2014496341",
+   "year": "2015",
+   "pub": "pr",
+   "geo": [
+    "nwpr---"
+   ],
+   "title": "Lichens in Puerto Rico : an ecosystem approach /"
+  },
+  {
+   "001": "  2014496388",
+   "year": "2012",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Updated watershed based plan for the upper Gallinas River /"
+  },
+  {
+   "001": "  2014496389",
+   "year": "2012",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Nonpoint source program effectiveness assessment, 2008-2011 : final report /"
+  },
+  {
+   "001": "  2014496488",
+   "year": "2015",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "cl-----",
+    "cc-----",
+    "nc-----"
+   ],
+   "title": "Oversight of the State Department and Agency for International Development funding priorities for the Western Hemisphere : hearing before the Subcommittee on the Western Hemisphere of the Committee on Foreign Affairs, House of Representatives, One Hundred Fourteenth Congress, first session, March 24, 2015."
+  },
+  {
+   "001": "  2014496506",
+   "year": "2015",
+   "pub": "dcu",
+   "geo": [
+    "nc-----",
+    "n-us---"
+   ],
+   "title": "Dangerous passage: Central America in crisis and the exodus of unaccompanied minors : hearing before the Committee on Foreign Relations, United States, Senate, One Hundred Thirteenth Congress, second session, July 17, 2014."
+  },
+  {
+   "001": "  2014496514",
+   "year": "2015",
+   "pub": "dcu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Human rights in Cuba : a squandered opportunity : hearing before the Subcommittee on Africa, Global Health, and Global Human Rights, and International Organizations of the Committee on Foreign Affairs, House of Representatives, One Hundred Fourteenth Congress, first session, February 5, 2015."
+  },
+  {
+   "001": "  2014496560",
+   "year": "2015",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "nwcu---"
+   ],
+   "title": "Cuba: assessing the administration's sudden shift : hearing before the Committee on Foreign Affairs, House of Representatives, One Hundred Fourteenth Congress, first session, February 4, 2015."
+  },
+  {
+   "001": "  2014496566",
+   "year": "2015",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "nwcu---"
+   ],
+   "title": "Future of property rights in Cuba : hearing before the Subcommittee on the Western Hemisphere of the Committee on Foreign Affairs, House of Representatives, One Hundred Fourteenth Congress, first session, June 18, 2015."
+  },
+  {
+   "001": "  2014496732",
+   "year": "2015",
+   "pub": "dcu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "The May 31, 2014 transfer of five senior Taliban detainees : Committee on Armed Services, House of Representatives, One Hundred Thirteenth Congress, second session, hearing held June 11, 2014."
+  },
+  {
+   "001": "  2014496779",
+   "year": "2014",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "s-ve---"
+   ],
+   "title": "Supporting the people of Venezuela as they protest peacefully for democratic change and calling to end the violence : markup before the Subcommittee on the Western Hemisphere of the Committee on Foreign Affairs, House of Representatives, One Hundred Thirteenth Congress, second session on H. Res. 488, February 28, 2014."
+  }
+ ]
+}

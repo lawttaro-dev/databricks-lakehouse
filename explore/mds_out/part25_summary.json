@@ -1,0 +1,322 @@
+{
+ "part": 25,
+ "file_mb": 72.2,
+ "records": 250000,
+ "latam_any": 14924,
+ "latam_about_geo_043": 9762,
+ "latam_about_subject_words": 8527,
+ "latam_published_008": 12898,
+ "published_by_country": {
+  "MX": 2888,
+  "AR": 2657,
+  "BR": 2457,
+  "CO": 659,
+  "VE": 583,
+  "PE": 575,
+  "CL": 455,
+  "UY": 443,
+  "CR": 337,
+  "EC": 283,
+  "BO": 235,
+  "PR": 225,
+  "DO": 183,
+  "CU": 174,
+  "NI": 150,
+  "PY": 146,
+  "HT": 113,
+  "GT": 100,
+  "SV": 83,
+  "HN": 77,
+  "PA": 75
+ },
+ "about_by_country_words": {
+  "MX": 2723,
+  "BR": 1882,
+  "AR": 1422,
+  "CO": 480,
+  "PE": 469,
+  "VE": 352,
+  "CL": 327,
+  "UY": 274,
+  "CU": 263,
+  "BO": 229,
+  "EC": 213,
+  "PY": 100
+ },
+ "decades": {
+  "0000s": 1,
+  "1000s": 1,
+  "1040s": 1,
+  "1200s": 1,
+  "1490s": 3,
+  "1500s": 5,
+  "1510s": 2,
+  "1520s": 5,
+  "1530s": 4,
+  "1540s": 5,
+  "1550s": 8,
+  "1560s": 4,
+  "1570s": 10,
+  "1580s": 14,
+  "1590s": 22,
+  "1600s": 15,
+  "1610s": 12,
+  "1620s": 19,
+  "1630s": 6,
+  "1640s": 27,
+  "1650s": 14,
+  "1660s": 12,
+  "1670s": 20,
+  "1680s": 133,
+  "1690s": 53,
+  "1700s": 24,
+  "1710s": 36,
+  "1720s": 47,
+  "1730s": 44,
+  "1740s": 106,
+  "1750s": 138,
+  "1760s": 120,
+  "1770s": 102,
+  "1780s": 123,
+  "1790s": 239,
+  "1800s": 393,
+  "1810s": 478,
+  "1820s": 847,
+  "1830s": 639,
+  "1840s": 579,
+  "1850s": 863,
+  "1860s": 1296,
+  "1870s": 1151,
+  "1880s": 1368,
+  "1890s": 1183,
+  "1900s": 1902,
+  "1910s": 984,
+  "1920s": 1746,
+  "1930s": 3637,
+  "1940s": 3340,
+  "1950s": 1535,
+  "1960s": 1063,
+  "1970s": 1947,
+  "1980s": 6948,
+  "1990s": 215882,
+  "2000s": 140,
+  "2010s": 2,
+  "9990s": 1,
+  "unknown": 700
+ },
+ "latam_decades": {
+  "1580s": 1,
+  "1680s": 1,
+  "1690s": 1,
+  "1700s": 1,
+  "1720s": 1,
+  "1760s": 3,
+  "1770s": 2,
+  "1780s": 1,
+  "1800s": 3,
+  "1810s": 2,
+  "1820s": 9,
+  "1830s": 7,
+  "1840s": 15,
+  "1850s": 8,
+  "1860s": 15,
+  "1870s": 13,
+  "1880s": 21,
+  "1890s": 16,
+  "1900s": 46,
+  "1910s": 13,
+  "1920s": 73,
+  "1930s": 18,
+  "1940s": 22,
+  "1950s": 32,
+  "1960s": 55,
+  "1970s": 83,
+  "1980s": 443,
+  "1990s": 13955,
+  "2000s": 5,
+  "unknown": 59
+ },
+ "samples": [
+  {
+   "001": "   95226229 ",
+   "year": "1995",
+   "pub": "ck",
+   "geo": [
+    "s-ve---",
+    "cl-----"
+   ],
+   "title": "Un ombudsman para la democracia /"
+  },
+  {
+   "001": "   95226240 ",
+   "year": "1994",
+   "pub": "ck",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Administración coactiva : ejecución para el cobro de deudas a favor de la Nación, Dirección de Impuestos y Aduanas Nacionales : aplicable, también, al Distrito Capital de Santafé de Bogotá /"
+  },
+  {
+   "001": "   95226250 ",
+   "year": "1995",
+   "pub": "ck",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "El servicio público : ley de servicios domiciliarios-doctrina-jurisprudencia /"
+  },
+  {
+   "001": "   95226258 ",
+   "year": "1995",
+   "pub": "ck",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "La constitución contra la violencia : memorias del Encuentro de Constituyentes, Febrero 27 de 1995."
+  },
+  {
+   "001": "   95226281 ",
+   "year": "1995",
+   "pub": "ck",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Comunidades negras : territorio, identidad y desarrollo /"
+  },
+  {
+   "001": "   95226292 ",
+   "year": "1995",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Régimen penal y procesal penal aduanero : comentario de los artículos 860 a 1180 de la Ley 22.415 con las modificaciones introducidas por leyes 23.353, 24.415 y Decreto 1684/93 : delitos e infracciones aduaneras, procedimientos, recursos, jurisprudencia, exposición de motivos /"
+  },
+  {
+   "001": "   95226307 ",
+   "year": "uuuu",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Manual legislativo del proceso presupuestario boliviano."
+  },
+  {
+   "001": "   95226316 ",
+   "year": "1993",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "El juicio del siglo : el poder judicial de Bolivia ante la historia."
+  },
+  {
+   "001": "   95226341 ",
+   "year": "1994",
+   "pub": "ne",
+   "geo": [
+    "s-bo---",
+    "s-pe---"
+   ],
+   "title": "Desarrollo rural en los Andes : un estudio sobre los programas de desarrollo de organizaciones no gubernamentales /"
+  },
+  {
+   "001": "   95226396 ",
+   "year": "1995",
+   "pub": "dcu",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "U.S. and international response to the Mexican financial crisis : hearings before the Committee on Banking and Financial Services, House of Representatives, One Hundred Fourth Congress, first session, January 25, 1995; February 9, 10, 1995."
+  },
+  {
+   "001": "   95226425 ",
+   "year": "1995",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "a-cc---",
+    "nwcu---"
+   ],
+   "title": "Country reports on human rights practices for 1994 : hearings before the Subcommittee on International Operations and Human Rights of the Committee on International Relations, House of Representatives, One Hundred Fourth Congress, first session, February 2 and 15, 1995."
+  },
+  {
+   "001": "   95226426 ",
+   "year": "1995",
+   "pub": "dcu",
+   "geo": [
+    "ncgt---",
+    "n-us---"
+   ],
+   "title": "Hearing on Guatemala : hearing before the Select Committee on Intelligence of the United States Senate, One Hundred Fourth Congress, first session ... Wednesday, April 5, 1995."
+  },
+  {
+   "001": "   95226471 ",
+   "year": "1995",
+   "pub": "dcu",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "The Mexican peso crisis : hearings before the Committee on Banking, Housing, and Urban Affairs, United States Senate, One Hundred Fourth Congress, first session ... January 31, March 9, March 10, May 24, and July 14, 1995."
+  },
+  {
+   "001": "   95226537 ",
+   "year": "1995",
+   "pub": "xm",
+   "geo": [
+    "nwxm---"
+   ],
+   "title": "Report on Conference on the Economy : 8th-9th February, 1995, held at the Jaycees Headquarters, Kingstown."
+  },
+  {
+   "001": "   95226538 ",
+   "year": "1995",
+   "pub": "bb",
+   "geo": [
+    "nwjm---"
+   ],
+   "title": "Small farmers and the protection of the watersheds : the experience of Jamaica since the 1950s /"
+  },
+  {
+   "001": "   95226559 ",
+   "year": "1994",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Vistas de conjunto sobre práctica forense penal /"
+  },
+  {
+   "001": "   95226562 ",
+   "year": "1981",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Guía de números postales : República Argentina /"
+  },
+  {
+   "001": "   95226657 ",
+   "year": "1992",
+   "pub": "ck",
+   "geo": [],
+   "title": "Un Dios americano /"
+  },
+  {
+   "001": "   95226667 ",
+   "year": "1994",
+   "pub": "ck",
+   "geo": [],
+   "title": "Cuentos peterburgueses /"
+  },
+  {
+   "001": "   95226681 ",
+   "year": "1994",
+   "pub": "cl",
+   "geo": [],
+   "title": "Buenas y malas palabras : notas de redacción para el buen hablar y escribir /"
+  }
+ ]
+}

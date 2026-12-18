@@ -1,0 +1,314 @@
+{
+ "part": 41,
+ "file_mb": 103.2,
+ "records": 250000,
+ "latam_any": 14864,
+ "latam_about_geo_043": 9028,
+ "latam_about_subject_words": 8204,
+ "latam_published_008": 12755,
+ "published_by_country": {
+  "MX": 3404,
+  "BR": 3238,
+  "AR": 845,
+  "PE": 684,
+  "VE": 666,
+  "CO": 596,
+  "CU": 471,
+  "EC": 383,
+  "BO": 366,
+  "UY": 300,
+  "CL": 243,
+  "CR": 239,
+  "DO": 237,
+  "NI": 223,
+  "PY": 189,
+  "GT": 175,
+  "SV": 162,
+  "PR": 148,
+  "HN": 73,
+  "HT": 59,
+  "PA": 54
+ },
+ "about_by_country_words": {
+  "MX": 2861,
+  "BR": 2327,
+  "PE": 515,
+  "CU": 462,
+  "CO": 422,
+  "AR": 379,
+  "VE": 308,
+  "BO": 283,
+  "EC": 265,
+  "CL": 244,
+  "UY": 174,
+  "PY": 135
+ },
+ "decades": {
+  "0000s": 2,
+  "0200s": 1,
+  "1280s": 1,
+  "1320s": 1,
+  "1430s": 1,
+  "1470s": 26,
+  "1480s": 45,
+  "1490s": 56,
+  "1500s": 12,
+  "1510s": 10,
+  "1520s": 4,
+  "1530s": 2,
+  "1540s": 15,
+  "1550s": 7,
+  "1560s": 12,
+  "1570s": 12,
+  "1580s": 2,
+  "1590s": 12,
+  "1600s": 5,
+  "1610s": 4,
+  "1620s": 3,
+  "1630s": 2,
+  "1640s": 3,
+  "1650s": 3,
+  "1660s": 3,
+  "1670s": 6,
+  "1680s": 5,
+  "1690s": 4,
+  "1700s": 8,
+  "1710s": 6,
+  "1720s": 13,
+  "1730s": 10,
+  "1740s": 14,
+  "1750s": 11,
+  "1760s": 13,
+  "1770s": 13,
+  "1780s": 37,
+  "1790s": 35,
+  "1800s": 51,
+  "1810s": 21,
+  "1820s": 19,
+  "1830s": 40,
+  "1840s": 304,
+  "1850s": 85,
+  "1860s": 139,
+  "1870s": 169,
+  "1880s": 142,
+  "1890s": 206,
+  "1900s": 261,
+  "1910s": 355,
+  "1920s": 388,
+  "1930s": 255,
+  "1940s": 152,
+  "1950s": 198,
+  "1960s": 555,
+  "1970s": 682,
+  "1980s": 810,
+  "1990s": 1719,
+  "2000s": 10099,
+  "2010s": 232627,
+  "2040s": 1,
+  "2070s": 1,
+  "2100s": 1,
+  "2110s": 3,
+  "2550s": 1,
+  "9990s": 11,
+  "unknown": 286
+ },
+ "latam_decades": {
+  "1780s": 1,
+  "1800s": 3,
+  "1850s": 1,
+  "1890s": 1,
+  "1910s": 1,
+  "1920s": 4,
+  "1930s": 5,
+  "1940s": 12,
+  "1950s": 6,
+  "1960s": 8,
+  "1970s": 29,
+  "1980s": 31,
+  "1990s": 66,
+  "2000s": 860,
+  "2010s": 13813,
+  "9990s": 1,
+  "unknown": 22
+ },
+ "samples": [
+  {
+   "001": "  2013382236",
+   "year": "2012",
+   "pub": "gw",
+   "geo": [
+    "ncpn---"
+   ],
+   "title": "Molas : textile Körperbilder der Kuna-Indianer : aus der Sammlung Volkens, Karlsruhe /"
+  },
+  {
+   "001": "  2013384000",
+   "year": "2012",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Sistema tributario Boliviano : versión condensada : conceptualizaciones básicas, Ley no. 843 y sus modificaciones, teoria y aplicaciones practicas de todos los impuestos vigentes normas tributarias de aplicación general sistema de facturación concordado anexos de la información tributaria complementaria regimenes especiales /"
+  },
+  {
+   "001": "  2013384001",
+   "year": "2012",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Regulación laboral y mercado de trabajo : principales desafios para Bolivia /"
+  },
+  {
+   "001": "  2013384002",
+   "year": "2012",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Derecho procesal  /"
+  },
+  {
+   "001": "  2013384003",
+   "year": "2012",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Contratos de exploración y explotación de hidrocarburos /"
+  },
+  {
+   "001": "  2013384004",
+   "year": "2012",
+   "pub": "bo",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Compendio : normativo para promover la participación de las mujeres en el Estado plurinacional."
+  },
+  {
+   "001": "  2013384005",
+   "year": "2011",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Decreto con rango, valor y fuerza de Ley especial de refugios dignos para proteger a la población, en casos de emergencias o desastres : Gaceta oficial no. 39,599, viernes 21 de enero de 2011."
+  },
+  {
+   "001": "  2013384006",
+   "year": "2011",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Decreto con rango, valor y fuerza de Ley orgánica de emergencia para terrenos y vivienda : exposición de motivos, Decreto  con rango, valor y fuerza de Ley orgánica de emergencia para terrenos y vivienda : Gaceta oficial extraordinario no. 6,018, sabado 29 de enero de 2011."
+  },
+  {
+   "001": "  2013384007",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley de los Consejos Estadales de Planificación y Coordinación de Políticas Publicas : Gaceta oficial extraordinario no. 6.017, jueves 30 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384008",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [],
+   "title": "Ley de los consejos locales de planificación pública : Gaceta oficial extraordinario no. 6.017, jueves 30 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384010",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley orgánica de ciencia, tecnologia e innovación : Gaceta oficial no. 39,575, jueves 16 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384011",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley orgánica del poder popular : Ley orgánica de planificación pública y popular : Gaceta oficial extraordinario no. 6,011, martes 21 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384012",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley orgánica del poder público municipal : Ley de reforma parcial de la Ley orgánica del poder público municipal : Gaceta oficial extraordinario no. 6.015, martes 28 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384013",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley orgánica del sistema y servicio eléctrico : Gaceta oficial extraordinario no. 39,573, martes 14 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384014",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley orgánica de las comunas ; Ley orgánica del sistema económico comunal ; Ley orgánica de contraloria social."
+  },
+  {
+   "001": "  2013384015",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Ley de defensa de la soberanía política y autodeterminación nacional : Gaceta oficial no. 6,013 extraordinario de fecha 23 de diciembre de 2010."
+  },
+  {
+   "001": "  2013384016",
+   "year": "2010",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "El principio de indisponibilidad de la obligación tributaria y los convenios de asunción de deudas tributarias /"
+  },
+  {
+   "001": "  2013384017",
+   "year": "2011",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Categorías fundamentales de derecho ambiental /"
+  },
+  {
+   "001": "  2013384018",
+   "year": "2012",
+   "pub": "cl",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Patentes de invención : aspectos jurídicos /"
+  },
+  {
+   "001": "  2013384019",
+   "year": "2012",
+   "pub": "cl",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Corte Interamericana de Derechos Humanos : Caso Atala Riffo y niñas vs. Chile : sentencia de 24 de febrero de 2012 (fondo, reparaciones & costas)."
+  }
+ ]
+}

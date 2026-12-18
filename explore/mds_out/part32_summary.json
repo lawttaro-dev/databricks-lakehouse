@@ -1,0 +1,336 @@
+{
+ "part": 32,
+ "file_mb": 78.5,
+ "records": 250000,
+ "latam_any": 19878,
+ "latam_about_geo_043": 13213,
+ "latam_about_subject_words": 11798,
+ "latam_published_008": 17608,
+ "published_by_country": {
+  "BR": 4225,
+  "MX": 3189,
+  "AR": 2673,
+  "PE": 1052,
+  "CO": 1014,
+  "BO": 716,
+  "VE": 712,
+  "CL": 679,
+  "CU": 503,
+  "UY": 449,
+  "EC": 431,
+  "CR": 359,
+  "DO": 300,
+  "PR": 274,
+  "GT": 247,
+  "PY": 202,
+  "HN": 185,
+  "PA": 157,
+  "SV": 148,
+  "NI": 82,
+  "HT": 11
+ },
+ "about_by_country_words": {
+  "BR": 3433,
+  "MX": 2659,
+  "AR": 1644,
+  "PE": 809,
+  "CO": 691,
+  "BO": 593,
+  "CL": 505,
+  "VE": 492,
+  "CU": 456,
+  "UY": 321,
+  "EC": 319,
+  "PY": 153
+ },
+ "decades": {
+  "1000s": 1,
+  "1210s": 1,
+  "1340s": 1,
+  "1390s": 1,
+  "1410s": 1,
+  "1470s": 12,
+  "1480s": 8,
+  "1490s": 13,
+  "1500s": 2,
+  "1510s": 3,
+  "1520s": 5,
+  "1530s": 13,
+  "1540s": 15,
+  "1550s": 24,
+  "1560s": 24,
+  "1570s": 38,
+  "1580s": 31,
+  "1590s": 30,
+  "1600s": 28,
+  "1610s": 15,
+  "1620s": 14,
+  "1630s": 8,
+  "1640s": 6,
+  "1650s": 18,
+  "1660s": 19,
+  "1670s": 11,
+  "1680s": 20,
+  "1690s": 17,
+  "1700s": 9,
+  "1710s": 25,
+  "1720s": 21,
+  "1730s": 17,
+  "1740s": 25,
+  "1750s": 31,
+  "1760s": 24,
+  "1770s": 22,
+  "1780s": 102,
+  "1790s": 144,
+  "1800s": 66,
+  "1810s": 84,
+  "1820s": 115,
+  "1830s": 84,
+  "1840s": 88,
+  "1850s": 106,
+  "1860s": 151,
+  "1870s": 86,
+  "1880s": 128,
+  "1890s": 110,
+  "1900s": 218,
+  "1910s": 159,
+  "1920s": 754,
+  "1930s": 422,
+  "1940s": 260,
+  "1950s": 337,
+  "1960s": 412,
+  "1970s": 588,
+  "1980s": 1446,
+  "1990s": 7859,
+  "2000s": 235198,
+  "2010s": 17,
+  "2020s": 1,
+  "2200s": 1,
+  "3000s": 1,
+  "9990s": 7,
+  "unknown": 503
+ },
+ "latam_decades": {
+  "1530s": 2,
+  "1600s": 1,
+  "1620s": 3,
+  "1690s": 2,
+  "1730s": 1,
+  "1800s": 3,
+  "1810s": 2,
+  "1820s": 1,
+  "1830s": 3,
+  "1840s": 2,
+  "1850s": 4,
+  "1860s": 5,
+  "1870s": 10,
+  "1880s": 10,
+  "1890s": 11,
+  "1900s": 5,
+  "1910s": 3,
+  "1920s": 15,
+  "1930s": 4,
+  "1940s": 9,
+  "1950s": 14,
+  "1960s": 21,
+  "1970s": 31,
+  "1980s": 116,
+  "1990s": 831,
+  "2000s": 18736,
+  "9990s": 2,
+  "unknown": 31
+ },
+ "samples": [
+  {
+   "001": "  2004365531",
+   "year": "2003",
+   "pub": "ne",
+   "geo": [
+    "e-ne---",
+    "nwna---",
+    "nwaw---"
+   ],
+   "title": "Met vlag en rimpel : Antillianen en Arubanen over Nederland /"
+  },
+  {
+   "001": "  2004365553",
+   "year": "2003",
+   "pub": "sz",
+   "geo": [
+    "s-ag---",
+    "cl-----"
+   ],
+   "title": "Desarme nuclear : regímenes internacional, latinoaméricano y argentino de no proliferación /"
+  },
+  {
+   "001": "  2004365590",
+   "year": "2003",
+   "pub": "sw",
+   "geo": [
+    "ncnq---"
+   ],
+   "title": "School community voices : implementation of the Autonomous School Program in Nicaragua /"
+  },
+  {
+   "001": "  2004365606",
+   "year": "2003",
+   "pub": "gw",
+   "geo": [
+    "e-po---",
+    "s-bl---",
+    "f------"
+   ],
+   "title": "A lingua portuguesa em viagem : actas do Coloquio Comemorativo do Cinquentenario do Leitorado de Portugues da Universidade de Zurique, 20 a 22 de Junho de 1996 /"
+  },
+  {
+   "001": "  2004365621",
+   "year": "2003",
+   "pub": "gw",
+   "geo": [
+    "e-gx---",
+    "s------"
+   ],
+   "title": "Buchhändler zur See : als Schiffsbuchhändler auf Südamerikafahrt /"
+  },
+  {
+   "001": "  2004366049",
+   "year": "2003",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Cuba y sus Constituciones republicanas /"
+  },
+  {
+   "001": "  2004366050",
+   "year": "2003",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Cuba : un siglo de doloroso aprendizaje /"
+  },
+  {
+   "001": "  2004366051",
+   "year": "2003",
+   "pub": "flu",
+   "geo": [
+    "nwcu---",
+    "n-us---"
+   ],
+   "title": "Con todos y para el bien de todos : el pensamiento político y social de José Martí /"
+  },
+  {
+   "001": "  2004366306",
+   "year": "2004",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "The transformation of Mexico and U.S.-Mexico relations : December 4-9, 2003 /"
+  },
+  {
+   "001": "  2004366327",
+   "year": "    ",
+   "pub": "xx",
+   "geo": [
+    "n-us---",
+    "s-ve---"
+   ],
+   "title": "In the matter of claims of the executors of John Donnell, and Hollins and McBlair against the United States of Venezuela : brief of the Counsel for the United States /"
+  },
+  {
+   "001": "  2004366608",
+   "year": "2003",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Holguín-Oriental : Bariay, Bijarú y Banes /"
+  },
+  {
+   "001": "  2004366611",
+   "year": "2002",
+   "pub": "dcu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Jornadas de Derecho Internacional : Ciudad de México, Estados Unidos Mexicanos, 11 al 14 de diciembre de 2001 /"
+  },
+  {
+   "001": "  2004366653",
+   "year": "2002",
+   "pub": "nyu",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "The Manigat family /"
+  },
+  {
+   "001": "  2004366664",
+   "year": "2003",
+   "pub": "cu",
+   "geo": [],
+   "title": "Un solo bosque negro /"
+  },
+  {
+   "001": "  2004366691",
+   "year": "2003",
+   "pub": "cu",
+   "geo": [],
+   "title": "Camila y Camila /"
+  },
+  {
+   "001": "  2004366712",
+   "year": "2003",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "2004, bicentenario de Calixto Bernal /"
+  },
+  {
+   "001": "  2004368030",
+   "year": "2004",
+   "pub": "dcu",
+   "geo": [
+    "s-ck---",
+    "n-us---"
+   ],
+   "title": "U.S. policy regarding narcotics control in Colombia : hearing before the Caucus on International Narcotics Control, United States Senate, One Hundred Eighth Congress, first session, June 3, 2003."
+  },
+  {
+   "001": "  2004368085",
+   "year": "2003",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "n-us-tx",
+    "n-us-nm"
+   ],
+   "title": "Department of Veterans Affairs claims processing : field hearing before the Subcommittee on Benefits of the Committee on Veterans' Affairs, House of Representatives, One Hundred Seventh Congress, second session, April 26, 2002, hearing held in El Paso, TX."
+  },
+  {
+   "001": "  2004368347",
+   "year": "2004",
+   "pub": "dcu",
+   "geo": [
+    "n-usp--"
+   ],
+   "title": "Boundary conflicts in Missouri, Bend Pine Nursery Land Conveyance Act, Rio Grande Outstanding Natural Area, acquisition of property in Utah, and lands in Mendocino National Forest : hearing before the Subcommittee on Public Lands and Forests of the Committee on Energy and Natural Resources, United States Senate, One Hundred Eighth Congress, first session, on S. 1167, S. 1209, S. 1467, S. 1848, H.R. 708, November 18, 2003."
+  },
+  {
+   "001": "  2004368380",
+   "year": "2003",
+   "pub": "dcu",
+   "geo": [
+    "n-us-oh",
+    "n-us-tn",
+    "nwvi---"
+   ],
+   "title": "H.R. 280, H.R. 646, H.R. 1594, H.R. 1618 and H.R. 1862 : legislative hearing before the Subcommittee on National Parks, Recreation, and Public Lands of the Committee on Resources, U.S. House of Representatives, One Hundred Eighth Congress, first session, Tuesday, September 16, 2003."
+  }
+ ]
+}

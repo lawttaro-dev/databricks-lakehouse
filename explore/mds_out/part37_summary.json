@@ -1,0 +1,301 @@
+{
+ "part": 37,
+ "file_mb": 89.3,
+ "records": 250000,
+ "latam_any": 14062,
+ "latam_about_geo_043": 9403,
+ "latam_about_subject_words": 8531,
+ "latam_published_008": 12046,
+ "published_by_country": {
+  "BR": 3667,
+  "MX": 2055,
+  "AR": 1178,
+  "CO": 933,
+  "PE": 649,
+  "VE": 456,
+  "EC": 385,
+  "UY": 352,
+  "BO": 320,
+  "CR": 318,
+  "CU": 274,
+  "CL": 237,
+  "PA": 232,
+  "PY": 225,
+  "NI": 165,
+  "DO": 160,
+  "HN": 142,
+  "PR": 123,
+  "HT": 104,
+  "SV": 63,
+  "GT": 8
+ },
+ "about_by_country_words": {
+  "BR": 2907,
+  "MX": 1962,
+  "AR": 703,
+  "CO": 694,
+  "PE": 546,
+  "CU": 355,
+  "VE": 338,
+  "EC": 308,
+  "BO": 302,
+  "CL": 265,
+  "UY": 194,
+  "PY": 170
+ },
+ "decades": {
+  "1170s": 1,
+  "1460s": 1,
+  "1470s": 11,
+  "1480s": 14,
+  "1490s": 22,
+  "1500s": 1,
+  "1510s": 2,
+  "1520s": 4,
+  "1530s": 3,
+  "1540s": 2,
+  "1550s": 4,
+  "1560s": 3,
+  "1570s": 6,
+  "1580s": 3,
+  "1590s": 5,
+  "1600s": 5,
+  "1610s": 14,
+  "1620s": 4,
+  "1630s": 2,
+  "1640s": 8,
+  "1650s": 4,
+  "1660s": 4,
+  "1670s": 4,
+  "1680s": 5,
+  "1690s": 3,
+  "1700s": 4,
+  "1710s": 6,
+  "1720s": 11,
+  "1730s": 9,
+  "1740s": 4,
+  "1750s": 5,
+  "1760s": 9,
+  "1770s": 7,
+  "1780s": 10,
+  "1790s": 12,
+  "1800s": 18,
+  "1810s": 10,
+  "1820s": 20,
+  "1830s": 203,
+  "1840s": 33,
+  "1850s": 47,
+  "1860s": 67,
+  "1870s": 141,
+  "1880s": 102,
+  "1890s": 177,
+  "1900s": 361,
+  "1910s": 157,
+  "1920s": 258,
+  "1930s": 536,
+  "1940s": 933,
+  "1950s": 1283,
+  "1960s": 1619,
+  "1970s": 1301,
+  "1980s": 2925,
+  "1990s": 3131,
+  "2000s": 153016,
+  "2010s": 82818,
+  "2060s": 1,
+  "3000s": 1,
+  "9990s": 11,
+  "unknown": 619
+ },
+ "latam_decades": {
+  "1830s": 1,
+  "1840s": 1,
+  "1900s": 4,
+  "1910s": 2,
+  "1930s": 2,
+  "1940s": 4,
+  "1950s": 5,
+  "1960s": 5,
+  "1970s": 10,
+  "1980s": 29,
+  "1990s": 74,
+  "2000s": 12077,
+  "2010s": 1839,
+  "unknown": 9
+ },
+ "samples": [
+  {
+   "001": "  2009434405",
+   "year": "1944",
+   "pub": "cl",
+   "geo": [],
+   "title": "Der seder : die Feier des juedischen Freiheitsfestes /"
+  },
+  {
+   "001": "  2009436070",
+   "year": "2008",
+   "pub": "bl",
+   "geo": [
+    "a-ir---"
+   ],
+   "title": "Iṣlāḥāt va tajaddud dar ʻaṣr-i Qājār /"
+  },
+  {
+   "001": "  2009436397",
+   "year": "2007",
+   "pub": "jm",
+   "geo": [
+    "nwbb---"
+   ],
+   "title": "Gaining productivity /"
+  },
+  {
+   "001": "  2009436398",
+   "year": "2008",
+   "pub": "bb",
+   "geo": [
+    "nwbb---"
+   ],
+   "title": "Pathways to progress : manifesto of the Democratic Labour Party 2008 /"
+  },
+  {
+   "001": "  2009436400",
+   "year": "2004",
+   "pub": "jm",
+   "geo": [
+    "nwjm---"
+   ],
+   "title": "The citizen and the law : perspectives old and new /"
+  },
+  {
+   "001": "  2009436402",
+   "year": "2007",
+   "pub": "ht",
+   "geo": [],
+   "title": "Le temps paroles à dire /"
+  },
+  {
+   "001": "  2009436403",
+   "year": "2008",
+   "pub": "xm",
+   "geo": [
+    "nwxm---"
+   ],
+   "title": "Sydney and Fanny : the price of freedom /"
+  },
+  {
+   "001": "  2009436404",
+   "year": "2007",
+   "pub": "tr",
+   "geo": [
+    "nwtr---"
+   ],
+   "title": "De distance is here : the El Tucuche poems 1984-2007 /"
+  },
+  {
+   "001": "  2009436405",
+   "year": "2007",
+   "pub": "xm",
+   "geo": [
+    "nwxm---"
+   ],
+   "title": "St. Vincent in the history of the Carib Nation, 1625-1797 /"
+  },
+  {
+   "001": "  2009436406",
+   "year": "2006",
+   "pub": "xk",
+   "geo": [
+    "nwxk---"
+   ],
+   "title": "Grass Street and later memories : a biographical sketch /"
+  },
+  {
+   "001": "  2009436407",
+   "year": "2008",
+   "pub": "tr",
+   "geo": [
+    "nwtr---"
+   ],
+   "title": "Trinival : carnival of the gods /"
+  },
+  {
+   "001": "  2009436408",
+   "year": "2009",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Delitos contra la salud y el medio ambiente /"
+  },
+  {
+   "001": "  2009436409",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Escasez e igualdad : los derechos sociales en la Constitución /"
+  },
+  {
+   "001": "  2009436412",
+   "year": "2009",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Derecho constitucional argentino /"
+  },
+  {
+   "001": "  2009436413",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Riesgos del trabajo /"
+  },
+  {
+   "001": "  2009436414",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Régimen de jornada y descansos en América Latina : panorama de Argentina, Uruguay, Brasil, Paraguay, Chile, Perú, Venezuela, Costa Rica, Guatemala y México /"
+  },
+  {
+   "001": "  2009436415",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [],
+   "title": "El funcionamiento de las causas de justificación : sobre lo objetivo y lo subjetivo de las normas permisivas /"
+  },
+  {
+   "001": "  2009436416",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Medidas de seguridad : pronósticos de peligrosidad en derecho penal /"
+  },
+  {
+   "001": "  2009436417",
+   "year": "2008",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Los límites de la Ley penal en función del principio constitucional de acto : una investigación acerca de los alcances del Art. 19 de la Constitución Nacional /"
+  },
+  {
+   "001": "  2009436418",
+   "year": "2005",
+   "pub": "jm",
+   "geo": [
+    "nwjm---"
+   ],
+   "title": "Daylight come /"
+  }
+ ]
+}

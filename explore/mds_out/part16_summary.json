@@ -1,0 +1,327 @@
+{
+ "part": 16,
+ "file_mb": 73.6,
+ "records": 250000,
+ "latam_any": 15094,
+ "latam_about_geo_043": 11574,
+ "latam_about_subject_words": 9493,
+ "latam_published_008": 12610,
+ "published_by_country": {
+  "BR": 3560,
+  "MX": 1601,
+  "AR": 1462,
+  "VE": 1089,
+  "CO": 894,
+  "CL": 732,
+  "PE": 632,
+  "EC": 426,
+  "UY": 361,
+  "CR": 267,
+  "CU": 256,
+  "DO": 242,
+  "BO": 227,
+  "GT": 157,
+  "PR": 151,
+  "PY": 149,
+  "NI": 101,
+  "HN": 99,
+  "SV": 78,
+  "PA": 75,
+  "HT": 51
+ },
+ "about_by_country_words": {
+  "BR": 3059,
+  "MX": 1559,
+  "AR": 1041,
+  "VE": 857,
+  "CO": 736,
+  "PE": 611,
+  "CL": 554,
+  "EC": 366,
+  "UY": 309,
+  "CU": 255,
+  "BO": 240,
+  "PY": 143
+ },
+ "decades": {
+  "1090s": 1,
+  "1180s": 1,
+  "1190s": 2,
+  "1350s": 1,
+  "1360s": 2,
+  "1390s": 1,
+  "1400s": 2,
+  "1490s": 3,
+  "1500s": 2,
+  "1510s": 5,
+  "1520s": 4,
+  "1530s": 2,
+  "1540s": 4,
+  "1550s": 10,
+  "1560s": 9,
+  "1570s": 9,
+  "1580s": 5,
+  "1590s": 4,
+  "1600s": 20,
+  "1610s": 10,
+  "1620s": 21,
+  "1630s": 16,
+  "1640s": 17,
+  "1650s": 10,
+  "1660s": 14,
+  "1670s": 14,
+  "1680s": 30,
+  "1690s": 14,
+  "1700s": 12,
+  "1710s": 15,
+  "1720s": 16,
+  "1730s": 17,
+  "1740s": 28,
+  "1750s": 25,
+  "1760s": 23,
+  "1770s": 38,
+  "1780s": 43,
+  "1790s": 43,
+  "1800s": 84,
+  "1810s": 61,
+  "1820s": 82,
+  "1830s": 102,
+  "1840s": 154,
+  "1850s": 173,
+  "1860s": 245,
+  "1870s": 529,
+  "1880s": 1033,
+  "1890s": 1524,
+  "1900s": 2198,
+  "1910s": 837,
+  "1920s": 1134,
+  "1930s": 1322,
+  "1940s": 1256,
+  "1950s": 1781,
+  "1960s": 4016,
+  "1970s": 15749,
+  "1980s": 216935,
+  "1990s": 89,
+  "2000s": 2,
+  "unknown": 201
+ },
+ "latam_decades": {
+  "1570s": 1,
+  "1580s": 1,
+  "1620s": 1,
+  "1640s": 1,
+  "1660s": 1,
+  "1690s": 1,
+  "1710s": 1,
+  "1720s": 3,
+  "1740s": 2,
+  "1750s": 2,
+  "1760s": 1,
+  "1790s": 2,
+  "1810s": 5,
+  "1820s": 6,
+  "1830s": 8,
+  "1840s": 13,
+  "1850s": 9,
+  "1860s": 7,
+  "1870s": 13,
+  "1880s": 12,
+  "1890s": 18,
+  "1900s": 163,
+  "1910s": 35,
+  "1920s": 64,
+  "1930s": 71,
+  "1940s": 177,
+  "1950s": 277,
+  "1960s": 604,
+  "1970s": 1379,
+  "1980s": 12206,
+  "1990s": 2,
+  "2000s": 1,
+  "unknown": 7
+ },
+ "samples": [
+  {
+   "001": "   84180167 ",
+   "year": "1983",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Lei orgânica dos partidos políticos : comentários, notas e jurisprudência /"
+  },
+  {
+   "001": "   84180168 ",
+   "year": "1984",
+   "pub": "quc",
+   "geo": [
+    "n-us---",
+    "nwht---"
+   ],
+   "title": "Regards sur la minorité ethnique haïtienne aux Etats-Unis /"
+  },
+  {
+   "001": "   84180236 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Manual do salário /"
+  },
+  {
+   "001": "   84180240 ",
+   "year": "1983",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Política de incentivos fiscais : Lei no. 1,605 - 25-07-83, Decreto no. 7,353 - 26-07-83, regulamento, legislação complementar."
+  },
+  {
+   "001": "   84180243 ",
+   "year": "1983",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Regulamento do ICM do Estado de São Paulo, anotado : Decreto no. 17,727, de 25.09.81, atualizado até 20.09.83 /"
+  },
+  {
+   "001": "   84180269 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Curso de direito constitucional positivo /"
+  },
+  {
+   "001": "   84180270 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Código tributário nacional e legislação complementar /"
+  },
+  {
+   "001": "   84180280 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Contratos e obrigações comerciais /"
+  },
+  {
+   "001": "   84180282 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Constituição da República Federativa do Brasil : a Emenda constitucional no. 1, de 17 de outubro de 1969, atualizada nos termos das emendas subseqüentes, inclusive a Emenda constitucional no. 22, de 29 de junho de 1982 (DOU de 5-7-1982), acompanhada de notas remissivas à legislação, do texto original das emendas constitucionais citadas e de completo índice alfabético-remissivo /"
+  },
+  {
+   "001": "   84180288 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Curso de direito sindical /"
+  },
+  {
+   "001": "   84180295 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---",
+    "e------"
+   ],
+   "title": "Regimes aduaneiros especiais /"
+  },
+  {
+   "001": "   84180300 ",
+   "year": "1974",
+   "pub": "cu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Creto Gangá /"
+  },
+  {
+   "001": "   84180307 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Denunciação da lide /"
+  },
+  {
+   "001": "   84180311 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Metodologia do ensino jurídico /"
+  },
+  {
+   "001": "   84180321 ",
+   "year": "1978",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Os incentivos fiscais como instrumento de desenvolvimento /"
+  },
+  {
+   "001": "   84180328 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "O IPI, limites constitucionais /"
+  },
+  {
+   "001": "   84180330 ",
+   "year": "1979",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Implantação física da UFRGS : da fundação ao Campus do Vale /"
+  },
+  {
+   "001": "   84180337 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Da irretroatividade da condição suspensiva no direito civil brasileiro /"
+  },
+  {
+   "001": "   84180341 ",
+   "year": "1984",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Do processo legislativo /"
+  },
+  {
+   "001": "   84180342 ",
+   "year": "1983",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Suavização do impacto dos cortes de dispêndios governamentais sobre o nível geral de emprego /"
+  }
+ ]
+}

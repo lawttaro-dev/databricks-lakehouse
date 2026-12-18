@@ -1,0 +1,312 @@
+{
+ "part": 10,
+ "file_mb": 63.7,
+ "records": 250000,
+ "latam_any": 13332,
+ "latam_about_geo_043": 7308,
+ "latam_about_subject_words": 6919,
+ "latam_published_008": 10704,
+ "published_by_country": {
+  "BR": 3478,
+  "AR": 2035,
+  "MX": 1051,
+  "CO": 795,
+  "VE": 627,
+  "PE": 564,
+  "CL": 459,
+  "UY": 255,
+  "BO": 213,
+  "PR": 200,
+  "CU": 187,
+  "EC": 182,
+  "CR": 152,
+  "PA": 105,
+  "DO": 86,
+  "PY": 79,
+  "SV": 73,
+  "GT": 64,
+  "NI": 44,
+  "HN": 40,
+  "HT": 15
+ },
+ "about_by_country_words": {
+  "BR": 2104,
+  "MX": 1211,
+  "AR": 942,
+  "CO": 605,
+  "PE": 559,
+  "CL": 443,
+  "VE": 394,
+  "CU": 232,
+  "BO": 201,
+  "UY": 166,
+  "EC": 123,
+  "PY": 98
+ },
+ "decades": {
+  "1190s": 1,
+  "1460s": 1,
+  "1470s": 20,
+  "1480s": 19,
+  "1490s": 51,
+  "1500s": 14,
+  "1510s": 10,
+  "1520s": 1,
+  "1530s": 3,
+  "1540s": 9,
+  "1550s": 6,
+  "1560s": 13,
+  "1570s": 14,
+  "1580s": 14,
+  "1590s": 5,
+  "1600s": 7,
+  "1610s": 6,
+  "1620s": 8,
+  "1630s": 16,
+  "1640s": 14,
+  "1650s": 8,
+  "1660s": 15,
+  "1670s": 5,
+  "1680s": 11,
+  "1690s": 9,
+  "1700s": 11,
+  "1710s": 8,
+  "1720s": 16,
+  "1730s": 17,
+  "1740s": 19,
+  "1750s": 15,
+  "1760s": 23,
+  "1770s": 32,
+  "1780s": 30,
+  "1790s": 43,
+  "1800s": 77,
+  "1810s": 79,
+  "1820s": 85,
+  "1830s": 103,
+  "1840s": 99,
+  "1850s": 157,
+  "1860s": 139,
+  "1870s": 192,
+  "1880s": 169,
+  "1890s": 209,
+  "1900s": 697,
+  "1910s": 248,
+  "1920s": 452,
+  "1930s": 692,
+  "1940s": 964,
+  "1950s": 1942,
+  "1960s": 32403,
+  "1970s": 210176,
+  "1980s": 520,
+  "1990s": 12,
+  "unknown": 91
+ },
+ "latam_decades": {
+  "1630s": 1,
+  "1770s": 3,
+  "1790s": 1,
+  "1800s": 9,
+  "1810s": 4,
+  "1830s": 1,
+  "1840s": 2,
+  "1850s": 2,
+  "1860s": 2,
+  "1870s": 3,
+  "1880s": 5,
+  "1890s": 2,
+  "1900s": 46,
+  "1910s": 5,
+  "1920s": 15,
+  "1930s": 21,
+  "1940s": 33,
+  "1950s": 159,
+  "1960s": 2080,
+  "1970s": 10913,
+  "1980s": 18,
+  "unknown": 7
+ },
+ "samples": [
+  {
+   "001": "   76056094 ",
+   "year": "1979",
+   "pub": "pau",
+   "geo": [
+    "n-us-ca",
+    "s-cl---"
+   ],
+   "title": "Chile-California mediterranean scrub atlas : a comparative analysis /"
+  },
+  {
+   "001": "   76056114 ",
+   "year": "1977",
+   "pub": "nyu",
+   "geo": [
+    "nw-----"
+   ],
+   "title": "Colbert's West India policy /"
+  },
+  {
+   "001": "   76056140 ",
+   "year": "1977",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Last reveille : a novel /"
+  },
+  {
+   "001": "   76056205 ",
+   "year": "1977",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Tzeltal folk zoology : the classification of discontinuities in nature /"
+  },
+  {
+   "001": "   76056251 ",
+   "year": "1977",
+   "pub": "mau",
+   "geo": [],
+   "title": "The Kobra manifesto /"
+  },
+  {
+   "001": "   76056261 ",
+   "year": "1977",
+   "pub": "pau",
+   "geo": [
+    "s-ag---",
+    "n-ust--"
+   ],
+   "title": "Convergent evolution in warm deserts : an examination of strategies and patterns in deserts of Argentina and the United States /"
+  },
+  {
+   "001": "   76056379 ",
+   "year": "1977",
+   "pub": "pr",
+   "geo": [
+    "cc-----"
+   ],
+   "title": "Environmental planning and development in the Caribbean /"
+  },
+  {
+   "001": "   76056437 ",
+   "year": "1977",
+   "pub": "pr",
+   "geo": [],
+   "title": "Soñar y hacer /"
+  },
+  {
+   "001": "   76056471 ",
+   "year": "1977",
+   "pub": "cau",
+   "geo": [
+    "n-us-ny",
+    "nwpr---"
+   ],
+   "title": "A cross cultural encounter : a non-traditional approach to social work education /"
+  },
+  {
+   "001": "   76056554 ",
+   "year": "1977",
+   "pub": "cau",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "Anglo over bracero : a history of the Mexican worker in the United States from Roosevelt to Nixon /"
+  },
+  {
+   "001": "   76056558 ",
+   "year": "1977",
+   "pub": "cau",
+   "geo": [
+    "n-usc--"
+   ],
+   "title": "Five Mexican-American women in transition : a case study of migrants in the Midwest /"
+  },
+  {
+   "001": "   76056616 ",
+   "year": "1977",
+   "pub": "mau",
+   "geo": [
+    "s------"
+   ],
+   "title": "Bolívar /"
+  },
+  {
+   "001": "   76056698 ",
+   "year": "1980",
+   "pub": "nyu",
+   "geo": [
+    "nw-----",
+    "nwjm---"
+   ],
+   "title": "The catalogue of the West India Reference Library."
+  },
+  {
+   "001": "   76056739 ",
+   "year": "1977",
+   "pub": "ctu",
+   "geo": [
+    "n-us---",
+    "s-cl---"
+   ],
+   "title": "Chile through embassy windows, 1939-1953 /"
+  },
+  {
+   "001": "   76056884 ",
+   "year": "1977",
+   "pub": "nyu",
+   "geo": [
+    "nwbb---",
+    "nwwi---"
+   ],
+   "title": "The Colthurst journal : journal of a special magistrate in the islands of Barbados and St. Vincent, July 1835-September 1838 /"
+  },
+  {
+   "001": "   76056886 ",
+   "year": "1977",
+   "pub": "nyu",
+   "geo": [
+    "nwbb---"
+   ],
+   "title": "The \"Redlegs\" of Barbados, their origins and history /"
+  },
+  {
+   "001": "   76056911 ",
+   "year": "1978",
+   "pub": "nyu",
+   "geo": [
+    "nwjm---"
+   ],
+   "title": "Women in Jamaica : patterns of reproduction and family /"
+  },
+  {
+   "001": "   76057185 ",
+   "year": "1977",
+   "pub": "mau",
+   "geo": [
+    "n-us-fl"
+   ],
+   "title": "Bilingual schools for a bicultural community : Miami's adaptation to the Cuban refugees /"
+  },
+  {
+   "001": "   76057523 ",
+   "year": "1977",
+   "pub": "azu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "White Sands : wind, sand, and time /"
+  },
+  {
+   "001": "   76057533 ",
+   "year": "1978",
+   "pub": "nmu",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "Views across the border : the United States and Mexico /"
+  }
+ ]
+}
