@@ -15,6 +15,7 @@ Build a world bibliographic catalog (what was written about each country, per ye
 | Free Edition restricts outbound internet | Extraction runs outside Databricks (ADR-005) |
 | Zero budget | GitHub Actions for CI and scheduling; small, incremental loads |
 | Learning project | Plain PySpark on Lakeflow Jobs instead of declarative pipelines (ADR-007) |
+| Free Edition pauses job runs after a few days without human activity | Bronze/silver refresh only while the workspace is in use; extraction never stops. Paid workspace for qa/prod once the catalog has consumers (ADR-016) |
 
 ## 2. System overview
 
@@ -54,7 +55,7 @@ flowchart LR
     GO --> DOCS
 
     classDef planned stroke-dasharray: 5 5
-    class SI,GO,SQL,DOCS planned
+    class GO,SQL,DOCS planned
 ```
 
 ## 3. Environments and deployment
@@ -233,13 +234,13 @@ flowchart LR
 |---|---|
 | Local toolchain (uv, Java 17, Databricks CLI, gh) | Done ([01-local-setup.md](01-local-setup.md)) |
 | Repo, uv project, local Spark + Delta tests | Done |
-| Asset Bundle with `dev` / `qa` / `prod` targets | Done, job `loc-sru` deployed to dev (by hand) and qa (by CI) |
+| Asset Bundle with `dev` / `qa` / `prod` targets | Done, job `loc-sru` deployed to dev (by hand), qa (on merge) and prod (`v0.1.0`) |
 | Unity Catalog layout in all three catalogs | Done |
-| SRU extractor (backfill + window, resumable) | Done, first data landed in `dev` |
-| Bronze: Auto Loader + XML source | Done, deployed and run in `dev` (701 rows, 2026 window) |
-| Silver: flatten + MERGE | Code and tests done; not deployed yet |
+| SRU extractor (backfill + window, resumable) | Done, running daily in qa and prod |
+| Bronze: Auto Loader + XML source | Done, running in dev, qa and prod (prod: 239,187 rows on 2026-12-17) |
+| Silver: flatten + MERGE | Done, running in dev, qa and prod (prod: 140,669 records on 2026-12-17) |
 | Gold | Planned |
 | CI/CD (GitHub Actions, service principal) | Done: PR checks, qa deploy on merge, prod deploy on tag with approval (ADR-013) |
-| Scheduled extraction in GitHub Actions | Running daily (ADR-014); job runs need a human login every few days on Free Edition (ADR-015) |
+| Scheduled extraction in GitHub Actions | Running daily (ADR-014); bronze/silver runs pause while the Free Edition workspace is idle (ADR-016) |
 | Generated documentation, Obsidian vault | Planned |
 | Claude tooling (skills, hooks, PR review) | Planned |
