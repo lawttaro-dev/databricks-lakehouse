@@ -27,6 +27,7 @@ What surprised us while building, newest first. Each entry: what happened, why, 
 - **No usage is recorded while it lasts**, not even storage, which made billing look like the place to search.
 - **A workaround can fight the goal.** The first fix (ADR-015) made the owner log in every 3 days, which turned a person into a pipeline component in a project meant to run unattended. Replaced the same day by ADR-016: on Free Edition the block is a limit of the lab, reported as a warning; the real fix is a paid workspace once the catalog has consumers.
 - **Changes:** the extract workflow runs jobs through `.github/scripts/run-job.sh`, which reports the block as a warning and fails on any other error.
+- **Confirmed 2026-12-18:** the scheduled extract run the morning after the login ran `loc-sru` in both environments without `FEATURE_DISABLED` (qa: 12:06–12:08 UTC, prod: 12:55–12:56 UTC, both `TERMINATED SUCCESS`).
 
 ## 2026-11-16 — Nine red scheduled runs
 
