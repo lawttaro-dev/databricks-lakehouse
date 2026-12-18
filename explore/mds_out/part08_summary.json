@@ -1,0 +1,306 @@
+{
+ "part": 8,
+ "file_mb": 61.7,
+ "records": 250000,
+ "latam_any": 9381,
+ "latam_about_geo_043": 3550,
+ "latam_about_subject_words": 5345,
+ "latam_published_008": 5727,
+ "published_by_country": {
+  "BR": 1917,
+  "AR": 1205,
+  "MX": 543,
+  "CO": 432,
+  "VE": 270,
+  "PE": 195,
+  "CL": 193,
+  "UY": 166,
+  "PR": 131,
+  "CU": 130,
+  "BO": 94,
+  "EC": 93,
+  "CR": 67,
+  "GT": 65,
+  "PA": 49,
+  "PY": 49,
+  "DO": 46,
+  "HT": 31,
+  "SV": 25,
+  "NI": 18,
+  "HN": 8
+ },
+ "about_by_country_words": {
+  "BR": 1531,
+  "MX": 1091,
+  "AR": 806,
+  "CO": 423,
+  "PE": 338,
+  "CL": 322,
+  "VE": 261,
+  "CU": 227,
+  "UY": 148,
+  "BO": 139,
+  "EC": 102,
+  "PY": 75
+ },
+ "decades": {
+  "1460s": 2,
+  "1470s": 13,
+  "1480s": 12,
+  "1490s": 22,
+  "1500s": 10,
+  "1510s": 4,
+  "1520s": 5,
+  "1530s": 6,
+  "1540s": 3,
+  "1550s": 5,
+  "1560s": 4,
+  "1570s": 5,
+  "1580s": 7,
+  "1590s": 6,
+  "1600s": 13,
+  "1610s": 4,
+  "1620s": 6,
+  "1630s": 8,
+  "1640s": 11,
+  "1650s": 6,
+  "1660s": 8,
+  "1670s": 5,
+  "1680s": 12,
+  "1690s": 9,
+  "1700s": 9,
+  "1710s": 9,
+  "1720s": 5,
+  "1730s": 12,
+  "1740s": 6,
+  "1750s": 8,
+  "1760s": 14,
+  "1770s": 19,
+  "1780s": 27,
+  "1790s": 41,
+  "1800s": 35,
+  "1810s": 35,
+  "1820s": 54,
+  "1830s": 58,
+  "1840s": 74,
+  "1850s": 109,
+  "1860s": 100,
+  "1870s": 126,
+  "1880s": 161,
+  "1890s": 255,
+  "1900s": 604,
+  "1910s": 280,
+  "1920s": 608,
+  "1930s": 878,
+  "1940s": 977,
+  "1950s": 2178,
+  "1960s": 33250,
+  "1970s": 209605,
+  "1980s": 136,
+  "1990s": 4,
+  "2010s": 1,
+  "9170s": 1,
+  "unknown": 135
+ },
+ "latam_decades": {
+  "1820s": 4,
+  "1850s": 2,
+  "1860s": 1,
+  "1870s": 2,
+  "1880s": 1,
+  "1890s": 1,
+  "1900s": 12,
+  "1910s": 7,
+  "1920s": 8,
+  "1930s": 8,
+  "1940s": 21,
+  "1950s": 89,
+  "1960s": 1848,
+  "1970s": 7373,
+  "unknown": 4
+ },
+ "samples": [
+  {
+   "001": "   73000359 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "Mexico and the United States."
+  },
+  {
+   "001": "   73000447 ",
+   "year": "1973",
+   "pub": "pau",
+   "geo": [
+    "e-sp---",
+    "n------",
+    "s------"
+   ],
+   "title": "The Spanish theory of empire in the sixteenth century,"
+  },
+  {
+   "001": "   73000629 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexican business organizations; history and analysis."
+  },
+  {
+   "001": "   73000852 ",
+   "year": "1973",
+   "pub": "ctu",
+   "geo": [],
+   "title": "Murder in Mexico; the assassination of Leon Trotsky,"
+  },
+  {
+   "001": "   73001050 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "A question of survival for the Indians of Brazil."
+  },
+  {
+   "001": "   73001072 ",
+   "year": "1974",
+   "pub": "bl",
+   "geo": [],
+   "title": "Embargos infringentes /"
+  },
+  {
+   "001": "   73001234 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---",
+    "n-us---"
+   ],
+   "title": "Viva la raza; readings on Mexican Americans."
+  },
+  {
+   "001": "   73001245 ",
+   "year": "1968",
+   "pub": "dcu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Coronado's friars."
+  },
+  {
+   "001": "   73001325 ",
+   "year": "1974",
+   "pub": "nyu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Cuba: from Columbus to Castro."
+  },
+  {
+   "001": "   73001328 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Brazil, from colony to world power"
+  },
+  {
+   "001": "   73001341 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "nwbf---"
+   ],
+   "title": "Bahama Islands : a boatman's guide to the land and the water /"
+  },
+  {
+   "001": "   73001345 ",
+   "year": "1974",
+   "pub": "ohu",
+   "geo": [
+    "s-sr---"
+   ],
+   "title": "Historical essay on the colony of Surinam, 1788."
+  },
+  {
+   "001": "   73001357 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "nwpr---",
+    "nwvi---"
+   ],
+   "title": "Abby Rand's guide to Puerto Rico and the U.S. Virgin Islands."
+  },
+  {
+   "001": "   73001362 ",
+   "year": "1975",
+   "pub": "nyu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Revolution in Cuba : an essay in understanding /"
+  },
+  {
+   "001": "   73001366 ",
+   "year": "1974",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---",
+    "nc-----"
+   ],
+   "title": "Not forever on earth; prehistory of Mexico."
+  },
+  {
+   "001": "   73001371 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "The people of America"
+  },
+  {
+   "001": "   73001377 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [],
+   "title": "The nicest gift."
+  },
+  {
+   "001": "   73001500 ",
+   "year": "1973",
+   "pub": "ilu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "The Little Lion of the Southwest; a life of Manuel Antonio Chaves."
+  },
+  {
+   "001": "   73001761 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Benito Juárez,"
+  },
+  {
+   "001": "   73001764 ",
+   "year": "1973",
+   "pub": "nyu",
+   "geo": [
+    "s-gy---",
+    "s-sr---"
+   ],
+   "title": "Safari, South America."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "part": 35,
+ "file_mb": 81.6,
+ "records": 250000,
+ "latam_any": 15735,
+ "latam_about_geo_043": 9924,
+ "latam_about_subject_words": 9446,
+ "latam_published_008": 13446,
+ "published_by_country": {
+  "MX": 2895,
+  "BR": 2757,
+  "AR": 2078,
+  "PE": 779,
+  "CO": 741,
+  "VE": 711,
+  "CL": 527,
+  "BO": 460,
+  "EC": 447,
+  "CU": 323,
+  "CR": 293,
+  "UY": 244,
+  "GT": 222,
+  "DO": 195,
+  "SV": 179,
+  "NI": 166,
+  "PY": 153,
+  "PR": 140,
+  "PA": 89,
+  "HT": 42,
+  "HN": 5
+ },
+ "about_by_country_words": {
+  "MX": 2660,
+  "BR": 2226,
+  "AR": 1257,
+  "PE": 583,
+  "CO": 560,
+  "VE": 472,
+  "CL": 464,
+  "BO": 420,
+  "CU": 385,
+  "EC": 316,
+  "PY": 145,
+  "UY": 140
+ },
+ "decades": {
+  "0000s": 1,
+  "0610s": 1,
+  "0950s": 1,
+  "0960s": 15,
+  "1120s": 2,
+  "1130s": 8,
+  "1140s": 1,
+  "1150s": 1,
+  "1160s": 1,
+  "1190s": 5,
+  "1200s": 2,
+  "1210s": 1,
+  "1220s": 3,
+  "1250s": 1,
+  "1260s": 21,
+  "1270s": 6,
+  "1280s": 2,
+  "1290s": 3,
+  "1300s": 3,
+  "1310s": 4,
+  "1320s": 8,
+  "1330s": 7,
+  "1340s": 2,
+  "1350s": 2,
+  "1360s": 26,
+  "1380s": 1,
+  "1400s": 1,
+  "1410s": 1,
+  "1420s": 1,
+  "1430s": 1,
+  "1450s": 2,
+  "1460s": 2,
+  "1470s": 6,
+  "1480s": 8,
+  "1490s": 15,
+  "1500s": 9,
+  "1510s": 10,
+  "1520s": 21,
+  "1530s": 20,
+  "1540s": 36,
+  "1550s": 25,
+  "1560s": 25,
+  "1570s": 42,
+  "1580s": 16,
+  "1590s": 20,
+  "1600s": 21,
+  "1610s": 15,
+  "1620s": 33,
+  "1630s": 16,
+  "1640s": 77,
+  "1650s": 11,
+  "1660s": 15,
+  "1670s": 13,
+  "1680s": 13,
+  "1690s": 14,
+  "1700s": 8,
+  "1710s": 13,
+  "1720s": 16,
+  "1730s": 14,
+  "1740s": 13,
+  "1750s": 16,
+  "1760s": 24,
+  "1770s": 21,
+  "1780s": 24,
+  "1790s": 39,
+  "1800s": 87,
+  "1810s": 153,
+  "1820s": 185,
+  "1830s": 68,
+  "1840s": 89,
+  "1850s": 165,
+  "1860s": 134,
+  "1870s": 166,
+  "1880s": 219,
+  "1890s": 460,
+  "1900s": 385,
+  "1910s": 310,
+  "1920s": 336,
+  "1930s": 373,
+  "1940s": 389,
+  "1950s": 1055,
+  "1960s": 932,
+  "1970s": 987,
+  "1980s": 2282,
+  "1990s": 3559,
+  "2000s": 233491,
+  "2010s": 2766,
+  "3000s": 1,
+  "9990s": 14,
+  "unknown": 589
+ },
+ "latam_decades": {
+  "1510s": 1,
+  "1520s": 1,
+  "1530s": 1,
+  "1540s": 1,
+  "1550s": 1,
+  "1560s": 1,
+  "1570s": 3,
+  "1590s": 1,
+  "1620s": 1,
+  "1630s": 1,
+  "1650s": 1,
+  "1670s": 1,
+  "1680s": 2,
+  "1690s": 2,
+  "1700s": 1,
+  "1710s": 1,
+  "1720s": 1,
+  "1730s": 1,
+  "1740s": 2,
+  "1750s": 1,
+  "1760s": 1,
+  "1770s": 1,
+  "1780s": 1,
+  "1790s": 2,
+  "1800s": 1,
+  "1810s": 3,
+  "1820s": 2,
+  "1830s": 5,
+  "1840s": 3,
+  "1850s": 7,
+  "1860s": 10,
+  "1870s": 10,
+  "1880s": 8,
+  "1890s": 15,
+  "1900s": 16,
+  "1910s": 11,
+  "1920s": 9,
+  "1930s": 23,
+  "1940s": 19,
+  "1950s": 32,
+  "1960s": 25,
+  "1970s": 16,
+  "1980s": 44,
+  "1990s": 198,
+  "2000s": 15182,
+  "2010s": 43,
+  "9990s": 1,
+  "unknown": 22
+ },
+ "samples": [
+  {
+   "001": "  2007426703",
+   "year": "2005",
+   "pub": "sz",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Miroirs migratoires : entre le Brésil et la Suisse, vécus de femmes brésiliennes /"
+  },
+  {
+   "001": "  2007426840",
+   "year": "2005",
+   "pub": "fr",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "La Sierra Madre Occidentale : un château d'eau menacé /"
+  },
+  {
+   "001": "  2007427048",
+   "year": "2004",
+   "pub": "bl",
+   "geo": [],
+   "title": "Mimese na cultura : agir social, rituais e jogos, produções estéticas /"
+  },
+  {
+   "001": "  2007427065",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Die politische Ökonomie von Arbeitsmarktreformen in Argentinien /"
+  },
+  {
+   "001": "  2007427103",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexiko-Stadt im 18. Jahrhundert : das Bild einer kolonialen Metropole aus zeitgenössischer Perspektive /"
+  },
+  {
+   "001": "  2007427108",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "w------",
+    "n-mx---"
+   ],
+   "title": "Vermarktungsmöglichkeiten von zertifiziertem Tropenholz : Fallstudie kommunaler Forstbetriebe in Mexiko /"
+  },
+  {
+   "001": "  2007427149",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Soziale Sicherung im Kontext von Stabilisierung und Strukturanpassung : die Reform der Rentenversicherung in Argentinien /"
+  },
+  {
+   "001": "  2007427184",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Die Konstitution interkultureller Texte : eine Interpretation einiger Schriften von Anna Seghers und B. Traven /"
+  },
+  {
+   "001": "  2007427188",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "e-gx---",
+    "s-bl---"
+   ],
+   "title": "Aussenpolitik und Wirtschaftsinteresse in den Beziehungen zwischen Brasilien und der Bundesrepublik Deutschland 1949-1966 /"
+  },
+  {
+   "001": "  2007427487",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [],
+   "title": "Biopiraterie und indigener Widerstand : mit Beispielen aus Mexiko /"
+  },
+  {
+   "001": "  2007427642",
+   "year": "2005",
+   "pub": "sz",
+   "geo": [],
+   "title": "Delmira Agustini : dandismo, género y reescritura del imaginario modernista /"
+  },
+  {
+   "001": "  2007427661",
+   "year": "2005",
+   "pub": "sz",
+   "geo": [
+    "e-po---",
+    "s-bl---",
+    "cl-----",
+    "e-sp---"
+   ],
+   "title": "Memoire(s) de la ville dans les mondes hispaniques et luso-bresilien = Memoria(s) de la ciudad en el mundo hispanico y luso-brasileno /"
+  },
+  {
+   "001": "  2007427670",
+   "year": "2006",
+   "pub": "gw",
+   "geo": [],
+   "title": "Kuba : eine Insel zwischen ökonomischen Zwängen und ideologischen Träumen /"
+  },
+  {
+   "001": "  2007427770",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Deutsch als Fremdsprache in Brasilien : eine Studie über kontextabhängige unterschiedliche Lernsprachen und muttersprachliche Interferenzen /"
+  },
+  {
+   "001": "  2007427856",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Rentenreform, Kapitalmarkt und Wirtschaftsentwicklung in Chile /"
+  },
+  {
+   "001": "  2007427964",
+   "year": "2006",
+   "pub": "gw",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Zwischen Faszination und Gewalt : Kolumbien--unser gemeinsamer Nenner :  Reflexionen über das Verhältnis zwischen kultureller Identität, Kommunikation und Medien anhand der diskursanalytischen Untersuchung einer kolumbianischen Werbekampagne /"
+  },
+  {
+   "001": "  2007427973",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [],
+   "title": "Die andere Seite der Demokratisierung : die Veränderungen politischer Kultur aus der Perspektive der sozialen Bewegung der Siedlerinnen von Santo Domingo, Mexiko-Stadt /"
+  },
+  {
+   "001": "  2007429101",
+   "year": "2006",
+   "pub": "fr",
+   "geo": [],
+   "title": "Sergio de Castro : 60 ans de création, 1944-2004 /"
+  },
+  {
+   "001": "  2007429179",
+   "year": "2007",
+   "pub": "it",
+   "geo": [
+    "e-it---"
+   ],
+   "title": "San Pietro, Casalina e Sant'Apollinare-- : da monasteri a fortezze /"
+  },
+  {
+   "001": "  2007429278",
+   "year": "2006",
+   "pub": "fr",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Frida Kahlo, les ailes froissées /"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "part": 18,
+ "file_mb": 71.0,
+ "records": 250000,
+ "latam_any": 9182,
+ "latam_about_geo_043": 7142,
+ "latam_about_subject_words": 5770,
+ "latam_published_008": 6727,
+ "published_by_country": {
+  "BR": 1730,
+  "MX": 1143,
+  "AR": 630,
+  "CO": 470,
+  "VE": 460,
+  "CL": 441,
+  "PE": 308,
+  "EC": 257,
+  "CR": 206,
+  "CU": 180,
+  "UY": 158,
+  "BO": 139,
+  "PR": 126,
+  "DO": 107,
+  "PY": 88,
+  "PA": 57,
+  "GT": 51,
+  "HT": 48,
+  "NI": 47,
+  "HN": 46,
+  "SV": 35
+ },
+ "about_by_country_words": {
+  "BR": 1528,
+  "MX": 1433,
+  "AR": 503,
+  "CO": 419,
+  "CL": 404,
+  "PE": 379,
+  "VE": 339,
+  "CU": 265,
+  "EC": 229,
+  "BO": 171,
+  "UY": 134,
+  "PY": 102
+ },
+ "decades": {
+  "1070s": 1,
+  "1090s": 1,
+  "1180s": 1,
+  "1190s": 7,
+  "1390s": 1,
+  "1460s": 1,
+  "1470s": 22,
+  "1480s": 8,
+  "1490s": 3,
+  "1500s": 10,
+  "1510s": 14,
+  "1520s": 17,
+  "1530s": 44,
+  "1540s": 67,
+  "1550s": 32,
+  "1560s": 7,
+  "1570s": 8,
+  "1580s": 9,
+  "1590s": 7,
+  "1600s": 7,
+  "1610s": 9,
+  "1620s": 4,
+  "1630s": 9,
+  "1640s": 11,
+  "1650s": 9,
+  "1660s": 3,
+  "1670s": 8,
+  "1680s": 6,
+  "1690s": 3,
+  "1700s": 12,
+  "1710s": 20,
+  "1720s": 21,
+  "1730s": 13,
+  "1740s": 12,
+  "1750s": 26,
+  "1760s": 26,
+  "1770s": 41,
+  "1780s": 84,
+  "1790s": 160,
+  "1800s": 100,
+  "1810s": 45,
+  "1820s": 63,
+  "1830s": 108,
+  "1840s": 105,
+  "1850s": 117,
+  "1860s": 178,
+  "1870s": 210,
+  "1880s": 326,
+  "1890s": 432,
+  "1900s": 1557,
+  "1910s": 513,
+  "1920s": 1054,
+  "1930s": 1757,
+  "1940s": 1643,
+  "1950s": 2223,
+  "1960s": 4364,
+  "1970s": 4378,
+  "1980s": 228091,
+  "1990s": 1917,
+  "2000s": 2,
+  "2010s": 1,
+  "unknown": 72
+ },
+ "latam_decades": {
+  "1600s": 2,
+  "1620s": 3,
+  "1630s": 1,
+  "1640s": 2,
+  "1650s": 5,
+  "1680s": 1,
+  "1690s": 1,
+  "1710s": 3,
+  "1720s": 4,
+  "1730s": 1,
+  "1740s": 2,
+  "1750s": 2,
+  "1760s": 2,
+  "1770s": 3,
+  "1780s": 4,
+  "1800s": 1,
+  "1810s": 7,
+  "1820s": 6,
+  "1840s": 2,
+  "1860s": 2,
+  "1870s": 2,
+  "1880s": 2,
+  "1890s": 8,
+  "1900s": 65,
+  "1910s": 3,
+  "1920s": 13,
+  "1930s": 18,
+  "1940s": 13,
+  "1950s": 15,
+  "1960s": 58,
+  "1970s": 193,
+  "1980s": 8705,
+  "1990s": 30,
+  "unknown": 3
+ },
+ "samples": [
+  {
+   "001": "   87011578 ",
+   "year": "1987",
+   "pub": "dcu",
+   "geo": [
+    "nwdr---",
+    "n-us---"
+   ],
+   "title": "Dominican Republic : a study of the educational system of the Dominican Republic and a guide to the academic placement of students in educational institutions of the United States /"
+  },
+  {
+   "001": "   87011610 ",
+   "year": "1988",
+   "pub": "nyu",
+   "geo": [
+    "nwxk---"
+   ],
+   "title": "Saint Lucia /"
+  },
+  {
+   "001": "   87011638 ",
+   "year": "1987",
+   "pub": "enk",
+   "geo": [
+    "n-us---",
+    "nwcu---"
+   ],
+   "title": "Imperial state and revolution : the United States and Cuba, 1952-1986 /"
+  },
+  {
+   "001": "   87011662 ",
+   "year": "1988",
+   "pub": "enk",
+   "geo": [
+    "nwjm---",
+    "s-gy---"
+   ],
+   "title": "Kinship and class in the West Indies : a genealogical study of Jamaica and Guyana /"
+  },
+  {
+   "001": "   87011664 ",
+   "year": "1988",
+   "pub": "nyu",
+   "geo": [
+    "nwbf---"
+   ],
+   "title": "Bahamas /"
+  },
+  {
+   "001": "   87011779 ",
+   "year": "1987",
+   "pub": "enk",
+   "geo": [
+    "nc-----"
+   ],
+   "title": "The political economy of Central America since 1920 /"
+  },
+  {
+   "001": "   87011833 ",
+   "year": "1987",
+   "pub": "nyu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Agricultural marketing and economic development : a Brazilian case study, 1930/1964 /"
+  },
+  {
+   "001": "   87011904 ",
+   "year": "1988",
+   "pub": "nyu",
+   "geo": [],
+   "title": "White Horse Cafe /"
+  },
+  {
+   "001": "   87012025 ",
+   "year": "1988",
+   "pub": "nyu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "Mexican American biographies : a historical dictionary, 1836-1987 /"
+  },
+  {
+   "001": "   87012148 ",
+   "year": "1988",
+   "pub": "enk",
+   "geo": [
+    "nwht---"
+   ],
+   "title": "Papa Doc, Baby Doc : Haiti and the Duvaliers /"
+  },
+  {
+   "001": "   87012201 ",
+   "year": "1987",
+   "pub": "nyu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Brazilian palms : notes on their uses and vernacular names compiled and translated from Pio Corrêa's \"Dicionário das plantas úteis do Brazil e das exóticas cultivadas\" with updated nomenclature and added illustrations /"
+  },
+  {
+   "001": "   87012416 ",
+   "year": "1987",
+   "pub": "enk",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Gender and work in the Third World : sexual divisions in Brazilian industry /"
+  },
+  {
+   "001": "   87012466 ",
+   "year": "1987",
+   "pub": "nbu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "The best novels and stories of Eugene Manlove Rhodes /"
+  },
+  {
+   "001": "   87012488 ",
+   "year": "1988",
+   "pub": "lau",
+   "geo": [
+    "n-us---",
+    "nwht---"
+   ],
+   "title": "Haiti's influence on antebellum America : slumbering volcano in the Caribbean /"
+  },
+  {
+   "001": "   87012506 ",
+   "year": "1988",
+   "pub": "nyu",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Crisis in Allende's Chile : new perspectives /"
+  },
+  {
+   "001": "   87012509 ",
+   "year": "1988",
+   "pub": "cou",
+   "geo": [
+    "aw-----",
+    "nwcu---"
+   ],
+   "title": "Cuba's foreign policy in the Middle East /"
+  },
+  {
+   "001": "   87012555 ",
+   "year": "1987",
+   "pub": "nju",
+   "geo": [
+    "s------"
+   ],
+   "title": "South America /"
+  },
+  {
+   "001": "   87012623 ",
+   "year": "1987",
+   "pub": "mau",
+   "geo": [
+    "ncnq---"
+   ],
+   "title": "People in power : forging a grassroots democracy in Nicaragua /"
+  },
+  {
+   "001": "   87012715 ",
+   "year": "1987",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Villages of Hispanic New Mexico /"
+  },
+  {
+   "001": "   87012809 ",
+   "year": "1988",
+   "pub": "nju",
+   "geo": [
+    "n-us---",
+    "nwcu---"
+   ],
+   "title": "With open arms : Cuban migration to the United States /"
+  }
+ ]
+}

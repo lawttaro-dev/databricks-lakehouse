@@ -1,0 +1,302 @@
+{
+ "part": 24,
+ "file_mb": 71.6,
+ "records": 250000,
+ "latam_any": 17520,
+ "latam_about_geo_043": 11600,
+ "latam_about_subject_words": 10006,
+ "latam_published_008": 15159,
+ "published_by_country": {
+  "MX": 3346,
+  "BR": 2838,
+  "AR": 2507,
+  "CO": 909,
+  "VE": 866,
+  "CL": 654,
+  "PE": 634,
+  "CR": 447,
+  "BO": 444,
+  "UY": 441,
+  "EC": 397,
+  "DO": 286,
+  "GT": 280,
+  "PY": 216,
+  "PR": 187,
+  "CU": 184,
+  "NI": 175,
+  "PA": 123,
+  "HN": 103,
+  "SV": 79,
+  "HT": 43
+ },
+ "about_by_country_words": {
+  "MX": 3020,
+  "BR": 2112,
+  "AR": 1556,
+  "CO": 682,
+  "PE": 549,
+  "VE": 477,
+  "CL": 474,
+  "BO": 377,
+  "UY": 326,
+  "EC": 261,
+  "CU": 253,
+  "PY": 142
+ },
+ "decades": {
+  "1000s": 1,
+  "1260s": 1,
+  "1300s": 1,
+  "1400s": 1,
+  "1450s": 2,
+  "1460s": 1,
+  "1480s": 4,
+  "1490s": 1,
+  "1500s": 6,
+  "1510s": 6,
+  "1520s": 9,
+  "1530s": 10,
+  "1540s": 24,
+  "1550s": 24,
+  "1560s": 32,
+  "1570s": 31,
+  "1580s": 28,
+  "1590s": 22,
+  "1600s": 18,
+  "1610s": 12,
+  "1620s": 12,
+  "1630s": 8,
+  "1640s": 26,
+  "1650s": 36,
+  "1660s": 67,
+  "1670s": 13,
+  "1680s": 53,
+  "1690s": 81,
+  "1700s": 26,
+  "1710s": 147,
+  "1720s": 38,
+  "1730s": 96,
+  "1740s": 113,
+  "1750s": 121,
+  "1760s": 79,
+  "1770s": 98,
+  "1780s": 197,
+  "1790s": 277,
+  "1800s": 262,
+  "1810s": 251,
+  "1820s": 283,
+  "1830s": 362,
+  "1840s": 146,
+  "1850s": 139,
+  "1860s": 491,
+  "1870s": 157,
+  "1880s": 216,
+  "1890s": 328,
+  "1900s": 1045,
+  "1910s": 402,
+  "1920s": 651,
+  "1930s": 1003,
+  "1940s": 1864,
+  "1950s": 1602,
+  "1960s": 1498,
+  "1970s": 2986,
+  "1980s": 8653,
+  "1990s": 225632,
+  "2000s": 82,
+  "2010s": 1,
+  "unknown": 224
+ },
+ "latam_decades": {
+  "1500s": 1,
+  "1520s": 1,
+  "1530s": 1,
+  "1620s": 1,
+  "1650s": 1,
+  "1660s": 1,
+  "1700s": 1,
+  "1760s": 1,
+  "1780s": 3,
+  "1790s": 4,
+  "1820s": 5,
+  "1830s": 1,
+  "1840s": 7,
+  "1850s": 5,
+  "1860s": 16,
+  "1870s": 3,
+  "1880s": 3,
+  "1890s": 7,
+  "1900s": 52,
+  "1910s": 17,
+  "1920s": 24,
+  "1930s": 31,
+  "1940s": 41,
+  "1950s": 42,
+  "1960s": 79,
+  "1970s": 134,
+  "1980s": 800,
+  "1990s": 16227,
+  "unknown": 11
+ },
+ "samples": [
+  {
+   "001": "   94189820 ",
+   "year": "1993",
+   "pub": "mx",
+   "geo": [],
+   "title": "Juan Soriano : el perpetuo rebelde /"
+  },
+  {
+   "001": "   94189823 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Los intelectuales colombianos en los años veinte : el caso de José Eustasio Rivera /"
+  },
+  {
+   "001": "   94189829 ",
+   "year": "1993",
+   "pub": "cr",
+   "geo": [
+    "ncpn---"
+   ],
+   "title": "Cooperativismo de Panamá en cifras /"
+  },
+  {
+   "001": "   94189830 ",
+   "year": "1994",
+   "pub": "pe",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "Para conocer la Constitución de 1993 /"
+  },
+  {
+   "001": "   94189831 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [],
+   "title": "Jinetes de la muerte : novela /"
+  },
+  {
+   "001": "   94189840 ",
+   "year": "1993",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Más allá de aquel espacio cautivo : fotos estereoscópicas de la República Mexicana de 1921 a 1935 /"
+  },
+  {
+   "001": "   94189841 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [],
+   "title": "La saga de El Cañaguate /"
+  },
+  {
+   "001": "   94189843 ",
+   "year": "1992",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Los otros adelantados : cuatro precursores de las buenas letras y las bellas artes argentinas : Santiago del Estero, siglos XVI y XVII /"
+  },
+  {
+   "001": "   94189844 ",
+   "year": "1994",
+   "pub": "cr",
+   "geo": [],
+   "title": "Por Dios, contra Dios /"
+  },
+  {
+   "001": "   94189845 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [],
+   "title": "La carga de la nostalgia : poemas /"
+  },
+  {
+   "001": "   94189847 ",
+   "year": "1993",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Tierra que anda, Atahualpa Yupanqui : historia de un trovador /"
+  },
+  {
+   "001": "   94189849 ",
+   "year": "1994",
+   "pub": "ck",
+   "geo": [],
+   "title": "El arroz del padre Francisco /"
+  },
+  {
+   "001": "   94189852 ",
+   "year": "1993",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Los dueños del país : sociología de la clase alta argentina /"
+  },
+  {
+   "001": "   94189855 ",
+   "year": "1993",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Petróleo y poder /"
+  },
+  {
+   "001": "   94189856 ",
+   "year": "1993",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Leopoldo Lugones, el enigmático /"
+  },
+  {
+   "001": "   94189857 ",
+   "year": "1994",
+   "pub": "ck",
+   "geo": [],
+   "title": "Hacia una teoría urbana /"
+  },
+  {
+   "001": "   94189864 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Fallas de mercado y motores de crecimiento económico /"
+  },
+  {
+   "001": "   94189869 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [],
+   "title": "El cadaver del diablo /"
+  },
+  {
+   "001": "   94189877 ",
+   "year": "1993",
+   "pub": "ck",
+   "geo": [],
+   "title": "Perfiles /"
+  },
+  {
+   "001": "   94189884 ",
+   "year": "1993",
+   "pub": "mx",
+   "geo": [],
+   "title": "Miguel Covarrubias : artista y explorador /"
+  }
+ ]
+}

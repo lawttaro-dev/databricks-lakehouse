@@ -1,0 +1,283 @@
+{
+ "part": 5,
+ "file_mb": 54.4,
+ "records": 250000,
+ "latam_any": 16209,
+ "latam_about_geo_043": 3778,
+ "latam_about_subject_words": 8019,
+ "latam_published_008": 13296,
+ "published_by_country": {
+  "AR": 2857,
+  "MX": 2346,
+  "BR": 2288,
+  "CL": 766,
+  "VE": 765,
+  "CO": 643,
+  "PE": 542,
+  "CU": 523,
+  "UY": 508,
+  "EC": 399,
+  "BO": 265,
+  "GT": 265,
+  "PA": 197,
+  "PR": 187,
+  "CR": 170,
+  "SV": 168,
+  "DO": 147,
+  "HT": 76,
+  "HN": 63,
+  "NI": 61,
+  "PY": 60
+ },
+ "about_by_country_words": {
+  "MX": 2024,
+  "BR": 1639,
+  "AR": 1226,
+  "CO": 542,
+  "VE": 530,
+  "CU": 485,
+  "PE": 468,
+  "CL": 435,
+  "BO": 268,
+  "EC": 265,
+  "UY": 228,
+  "PY": 119
+ },
+ "decades": {
+  "1400s": 1,
+  "1450s": 2,
+  "1460s": 1,
+  "1480s": 3,
+  "1490s": 8,
+  "1500s": 4,
+  "1510s": 4,
+  "1520s": 7,
+  "1530s": 7,
+  "1540s": 10,
+  "1550s": 9,
+  "1560s": 8,
+  "1570s": 4,
+  "1580s": 10,
+  "1590s": 6,
+  "1600s": 9,
+  "1610s": 6,
+  "1620s": 10,
+  "1630s": 9,
+  "1640s": 17,
+  "1650s": 12,
+  "1660s": 15,
+  "1670s": 12,
+  "1680s": 24,
+  "1690s": 11,
+  "1700s": 15,
+  "1710s": 30,
+  "1720s": 18,
+  "1730s": 18,
+  "1740s": 27,
+  "1750s": 34,
+  "1760s": 39,
+  "1770s": 64,
+  "1780s": 99,
+  "1790s": 137,
+  "1800s": 87,
+  "1810s": 74,
+  "1820s": 85,
+  "1830s": 93,
+  "1840s": 111,
+  "1850s": 180,
+  "1860s": 264,
+  "1870s": 258,
+  "1880s": 330,
+  "1890s": 525,
+  "1900s": 934,
+  "1910s": 781,
+  "1920s": 1751,
+  "1930s": 2257,
+  "1940s": 4446,
+  "1950s": 130596,
+  "1960s": 106187,
+  "1970s": 79,
+  "1980s": 14,
+  "1990s": 5,
+  "2010s": 1,
+  "unknown": 252
+ },
+ "latam_decades": {
+  "1530s": 1,
+  "1600s": 1,
+  "1620s": 1,
+  "1740s": 1,
+  "1770s": 1,
+  "1810s": 3,
+  "1830s": 2,
+  "1840s": 2,
+  "1850s": 4,
+  "1860s": 7,
+  "1870s": 3,
+  "1880s": 6,
+  "1890s": 8,
+  "1900s": 37,
+  "1910s": 25,
+  "1920s": 52,
+  "1930s": 82,
+  "1940s": 374,
+  "1950s": 10314,
+  "1960s": 5267,
+  "1970s": 4,
+  "1980s": 2,
+  "unknown": 12
+ },
+ "samples": [
+  {
+   "001": "   54032315 ",
+   "year": "1952",
+   "pub": "mx",
+   "geo": [],
+   "title": "El Paraguay: aspecto político, recursos humanos, recursos económicos, hechos e ideas."
+  },
+  {
+   "001": "   54032330 ",
+   "year": "1953",
+   "pub": "bl",
+   "geo": [],
+   "title": "Nordeste brasileiro : estudos e impressões de viagem /"
+  },
+  {
+   "001": "   54032345 ",
+   "year": "1953",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Problemas de direito positivo; estudos e pareceres."
+  },
+  {
+   "001": "   54032354 ",
+   "year": "1953",
+   "pub": "xx",
+   "geo": [],
+   "title": "Geografía moderna de México, ajustado a los programas vigentes de segunda enseñanza."
+  },
+  {
+   "001": "   54032358 ",
+   "year": "1953",
+   "pub": "sp",
+   "geo": [],
+   "title": "Dimensión y urgencia de la idea nacionalista : pequeño discurso sobre venezolanidad y americanidad /"
+  },
+  {
+   "001": "   54032478 ",
+   "year": "1953",
+   "pub": "mx",
+   "geo": [],
+   "title": "La librería de Arana; historia y fantasía."
+  },
+  {
+   "001": "   54032485 ",
+   "year": "1953",
+   "pub": "it",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Diccionario geográfico de Colombia."
+  },
+  {
+   "001": "   54032486 ",
+   "year": "1953",
+   "pub": "cu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Reflexiones:  histórico físico naturales, médico, quirúrgicas; prácticos y especulativos entretenimientos acerca de la vida, usos, costumbres, alimentos, bestidos, color y enfermedades a que propenden los negros de Africa, venidos a las Américas."
+  },
+  {
+   "001": "   54032487 ",
+   "year": "1954",
+   "pub": "mx",
+   "geo": [],
+   "title": "La filosofía del México antiguo."
+  },
+  {
+   "001": "   54032503 ",
+   "year": "1953",
+   "pub": "sp",
+   "geo": [],
+   "title": "España y sus misioneros en los países del Plata."
+  },
+  {
+   "001": "   54032505 ",
+   "year": "1954",
+   "pub": "xx",
+   "geo": [],
+   "title": "La formación de la mentalidad mexicana; panorama actual de la filosofía en México, 1910-1950."
+  },
+  {
+   "001": "   54032539 ",
+   "year": "1953",
+   "pub": "bl",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Repertório da previdéncia social. Noticia histórica, legislação, jurisprudencia."
+  },
+  {
+   "001": "   54032540 ",
+   "year": "1954",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Income tax law & regulations. In English and Spanish. Law published in \"Diario oficial\" of Dec. 31, 1953. Regulations published in \"Diario oficial\" of Feb. 10, 1954."
+  },
+  {
+   "001": "   54032599 ",
+   "year": "1949",
+   "pub": "mx",
+   "geo": [],
+   "title": "San Juan de la Vega, Apaseo, Chamucuero y Celaya."
+  },
+  {
+   "001": "   54032600 ",
+   "year": "1948",
+   "pub": "mx",
+   "geo": [],
+   "title": "Marfil, Santana, Silao, Irapuato."
+  },
+  {
+   "001": "   54032601 ",
+   "year": "1948",
+   "pub": "mx",
+   "geo": [],
+   "title": "San Pedro, Pénxamo, Cuitseo, San Miguel de Allende."
+  },
+  {
+   "001": "   54032626 ",
+   "year": "1953",
+   "pub": "mx",
+   "geo": [],
+   "title": "Juan Pablos, primer impresor que a esta tierra vino,"
+  },
+  {
+   "001": "   54032641 ",
+   "year": "1953",
+   "pub": "xx",
+   "geo": [],
+   "title": "Historia de la literatura mexicana."
+  },
+  {
+   "001": "   54032642 ",
+   "year": "1953",
+   "pub": "bl",
+   "geo": [],
+   "title": "Lampião; drama em cinco quadros."
+  },
+  {
+   "001": "   54032743 ",
+   "year": "1951",
+   "pub": "cu",
+   "geo": [],
+   "title": "Tres ensayos : Alejandro Serguéievich Pushkin. Los pintores impresionistas franceses. Las rebeldías negras."
+  }
+ ]
+}

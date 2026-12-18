@@ -1,0 +1,315 @@
+{
+ "part": 33,
+ "file_mb": 80.5,
+ "records": 250000,
+ "latam_any": 16506,
+ "latam_about_geo_043": 11295,
+ "latam_about_subject_words": 10616,
+ "latam_published_008": 14431,
+ "published_by_country": {
+  "BR": 6289,
+  "AR": 1771,
+  "MX": 1042,
+  "PE": 871,
+  "CO": 763,
+  "VE": 616,
+  "CL": 421,
+  "BO": 332,
+  "EC": 296,
+  "CU": 290,
+  "UY": 253,
+  "GT": 243,
+  "DO": 214,
+  "CR": 201,
+  "PR": 198,
+  "PY": 186,
+  "SV": 109,
+  "HN": 105,
+  "NI": 103,
+  "PA": 72,
+  "HT": 56
+ },
+ "about_by_country_words": {
+  "BR": 5064,
+  "MX": 1318,
+  "AR": 1157,
+  "PE": 727,
+  "CO": 598,
+  "VE": 397,
+  "CL": 392,
+  "BO": 325,
+  "CU": 316,
+  "EC": 217,
+  "UY": 199,
+  "PY": 140
+ },
+ "decades": {
+  "1080s": 1,
+  "1470s": 3,
+  "1480s": 12,
+  "1490s": 28,
+  "1500s": 11,
+  "1510s": 4,
+  "1520s": 4,
+  "1530s": 4,
+  "1540s": 4,
+  "1550s": 4,
+  "1560s": 4,
+  "1570s": 9,
+  "1580s": 9,
+  "1590s": 5,
+  "1600s": 30,
+  "1610s": 40,
+  "1620s": 60,
+  "1630s": 91,
+  "1640s": 22,
+  "1650s": 11,
+  "1660s": 19,
+  "1670s": 13,
+  "1680s": 13,
+  "1690s": 13,
+  "1700s": 11,
+  "1710s": 18,
+  "1720s": 23,
+  "1730s": 33,
+  "1740s": 25,
+  "1750s": 50,
+  "1760s": 44,
+  "1770s": 85,
+  "1780s": 49,
+  "1790s": 47,
+  "1800s": 55,
+  "1810s": 68,
+  "1820s": 76,
+  "1830s": 85,
+  "1840s": 141,
+  "1850s": 189,
+  "1860s": 183,
+  "1870s": 79,
+  "1880s": 87,
+  "1890s": 109,
+  "1900s": 147,
+  "1910s": 146,
+  "1920s": 160,
+  "1930s": 335,
+  "1940s": 222,
+  "1950s": 211,
+  "1960s": 327,
+  "1970s": 426,
+  "1980s": 968,
+  "1990s": 5367,
+  "2000s": 239407,
+  "2010s": 56,
+  "2990s": 1,
+  "9990s": 10,
+  "unknown": 346
+ },
+ "latam_decades": {
+  "1500s": 1,
+  "1540s": 2,
+  "1620s": 2,
+  "1710s": 1,
+  "1740s": 2,
+  "1750s": 1,
+  "1760s": 1,
+  "1770s": 4,
+  "1780s": 1,
+  "1820s": 1,
+  "1840s": 4,
+  "1850s": 3,
+  "1890s": 4,
+  "1900s": 2,
+  "1910s": 1,
+  "1920s": 3,
+  "1930s": 11,
+  "1940s": 6,
+  "1950s": 5,
+  "1960s": 3,
+  "1970s": 11,
+  "1980s": 36,
+  "1990s": 571,
+  "2000s": 15812,
+  "9990s": 1,
+  "unknown": 17
+ },
+ "samples": [
+  {
+   "001": "  2005421110",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "nwpr---",
+    "nwcu---"
+   ],
+   "title": "Die Bacardis : der Kuba-Clan zwischen Rum und Revolution /"
+  },
+  {
+   "001": "  2005421146",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Roble (Nothofagus obliqua [Mirb.] Oerst.)-Sekundärwälder in Zentral- und Südchile : Bestimmung der für die Bestandesproduktivität wichtigen Standortsfaktoren /"
+  },
+  {
+   "001": "  2005421294",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Venezuela unter Chávez--Aufbruch oder Niedergang? /"
+  },
+  {
+   "001": "  2005421446",
+   "year": "2002",
+   "pub": "sw",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Unification and conflict : the church politics of Alonso de Montúfar OP, Archbishop of Mexico, 1554-1572 /"
+  },
+  {
+   "001": "  2005421506",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Und unter der Maske ... das Volk : Lucha Libre, ein mexikanisches Volksspektakel zwischen Tradition und Moderne /"
+  },
+  {
+   "001": "  2005421519",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Chile heute : Politik, Wirtschaft, Kultur /"
+  },
+  {
+   "001": "  2005421555",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "Die Wahrheits- und Versöhnungskommission in Peru und ihr Beitrag zur Demokratisierung des Landes : eine kritische Untersuchung /"
+  },
+  {
+   "001": "  2005421565",
+   "year": "2004",
+   "pub": "ne",
+   "geo": [
+    "nwna---",
+    "e-ne---"
+   ],
+   "title": "De Antillen bestaan niet : de nadagen van een fictief land /"
+  },
+  {
+   "001": "  2005421602",
+   "year": "2005",
+   "pub": "gw",
+   "geo": [
+    "n-us---",
+    "s------"
+   ],
+   "title": "\"Mahnen, Prahlen, Drohen- \" : Rhetorik und politische Organisation amerikanischer Indianer /"
+  },
+  {
+   "001": "  2005421791",
+   "year": "2005",
+   "pub": "ne",
+   "geo": [
+    "nwna---"
+   ],
+   "title": "De toekomst van de Nederlandse Antillen in staatsrechtelijke verhouding : een verkenning voor de constitutionele agenda van de 21ste eeuw /"
+  },
+  {
+   "001": "  2005421792",
+   "year": "2005",
+   "pub": "ne",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Continuity and change in text and image at Chichén Itzá, Yucatán, Mexico : a study of the inscriptions, iconography, and architecture at a Late Classic to Early Postclassic Maya site /"
+  },
+  {
+   "001": "  2005421855",
+   "year": "2004",
+   "pub": "gw",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "At the other side of the Atlantic : ensayo sobre la esclavitud del negro : razón, violencia estructural y racismo institucional en el discurso de los intelectuales colombianos del siglo XVI al siglo XIX /"
+  },
+  {
+   "001": "  2005422047",
+   "year": "2004",
+   "pub": "bl",
+   "geo": [],
+   "title": "Catalogação de recursos bibliográficos : pelo AACR2R 2002, Anglo-American cataloguing rules, 2nd edition, 2002 revision /"
+  },
+  {
+   "001": "  2005422050",
+   "year": "2004",
+   "pub": "tr",
+   "geo": [
+    "nwtr---"
+   ],
+   "title": "Carnival through the years : downtown mas 1903 to 2003 /"
+  },
+  {
+   "001": "  2005422051",
+   "year": "2004",
+   "pub": "ag",
+   "geo": [],
+   "title": "Flores y- - Rocas /"
+  },
+  {
+   "001": "  2005422054",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Elecciones en la ciudad, 1864-2003 /"
+  },
+  {
+   "001": "  2005422055",
+   "year": "2004",
+   "pub": "ag",
+   "geo": [],
+   "title": "El cielo de Jeremías /"
+  },
+  {
+   "001": "  2005422056",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Pueblos indígenas, estado y democracia /"
+  },
+  {
+   "001": "  2005422057",
+   "year": "2003",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Formación e información sindical /"
+  },
+  {
+   "001": "  2005422058",
+   "year": "2004",
+   "pub": "ag",
+   "geo": [
+    "e-it---",
+    "s-ag---"
+   ],
+   "title": "Il vino si fa così : transferencias en las ciencias de la enología y la viticultura entre Italia y Mendoza /"
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "part": 34,
+ "file_mb": 81.5,
+ "records": 250000,
+ "latam_any": 18845,
+ "latam_about_geo_043": 13209,
+ "latam_about_subject_words": 12451,
+ "latam_published_008": 16579,
+ "published_by_country": {
+  "BR": 6697,
+  "AR": 2069,
+  "MX": 2043,
+  "CO": 848,
+  "BO": 697,
+  "PE": 622,
+  "CL": 552,
+  "VE": 499,
+  "CU": 453,
+  "UY": 428,
+  "EC": 339,
+  "PY": 326,
+  "PR": 259,
+  "DO": 171,
+  "PA": 160,
+  "NI": 130,
+  "SV": 95,
+  "HN": 90,
+  "GT": 67,
+  "CR": 26,
+  "HT": 8
+ },
+ "about_by_country_words": {
+  "BR": 5598,
+  "MX": 2125,
+  "AR": 1267,
+  "BO": 634,
+  "CO": 617,
+  "PE": 508,
+  "CL": 470,
+  "CU": 403,
+  "UY": 290,
+  "VE": 286,
+  "EC": 254,
+  "PY": 231
+ },
+ "decades": {
+  "0000s": 2,
+  "0610s": 1,
+  "0800s": 1,
+  "0960s": 10,
+  "1000s": 1,
+  "1130s": 3,
+  "1160s": 1,
+  "1190s": 2,
+  "1200s": 4,
+  "1210s": 2,
+  "1220s": 2,
+  "1250s": 3,
+  "1260s": 8,
+  "1270s": 4,
+  "1280s": 1,
+  "1290s": 1,
+  "1300s": 1,
+  "1330s": 1,
+  "1340s": 2,
+  "1360s": 23,
+  "1400s": 1,
+  "1440s": 1,
+  "1450s": 1,
+  "1460s": 2,
+  "1470s": 4,
+  "1480s": 6,
+  "1490s": 11,
+  "1500s": 5,
+  "1510s": 8,
+  "1520s": 23,
+  "1530s": 19,
+  "1540s": 25,
+  "1550s": 35,
+  "1560s": 20,
+  "1570s": 34,
+  "1580s": 25,
+  "1590s": 33,
+  "1600s": 16,
+  "1610s": 9,
+  "1620s": 20,
+  "1630s": 11,
+  "1640s": 35,
+  "1650s": 10,
+  "1660s": 19,
+  "1670s": 11,
+  "1680s": 10,
+  "1690s": 24,
+  "1700s": 26,
+  "1710s": 40,
+  "1720s": 27,
+  "1730s": 31,
+  "1740s": 24,
+  "1750s": 30,
+  "1760s": 30,
+  "1770s": 60,
+  "1780s": 53,
+  "1790s": 94,
+  "1800s": 186,
+  "1810s": 238,
+  "1820s": 159,
+  "1830s": 187,
+  "1840s": 198,
+  "1850s": 296,
+  "1860s": 184,
+  "1870s": 345,
+  "1880s": 282,
+  "1890s": 250,
+  "1900s": 179,
+  "1910s": 197,
+  "1920s": 191,
+  "1930s": 372,
+  "1940s": 287,
+  "1950s": 593,
+  "1960s": 729,
+  "1970s": 1069,
+  "1980s": 2879,
+  "1990s": 6542,
+  "2000s": 233063,
+  "2010s": 105,
+  "2040s": 1,
+  "9990s": 11,
+  "unknown": 551
+ },
+ "latam_decades": {
+  "1530s": 1,
+  "1580s": 2,
+  "1590s": 1,
+  "1600s": 1,
+  "1630s": 2,
+  "1640s": 1,
+  "1650s": 1,
+  "1690s": 3,
+  "1700s": 2,
+  "1710s": 1,
+  "1720s": 4,
+  "1730s": 1,
+  "1740s": 2,
+  "1750s": 2,
+  "1760s": 2,
+  "1770s": 4,
+  "1790s": 1,
+  "1800s": 3,
+  "1810s": 3,
+  "1820s": 6,
+  "1830s": 8,
+  "1840s": 6,
+  "1850s": 5,
+  "1860s": 2,
+  "1870s": 3,
+  "1880s": 4,
+  "1890s": 10,
+  "1900s": 8,
+  "1910s": 13,
+  "1920s": 6,
+  "1930s": 11,
+  "1940s": 10,
+  "1950s": 12,
+  "1960s": 17,
+  "1970s": 21,
+  "1980s": 129,
+  "1990s": 563,
+  "2000s": 17956,
+  "2010s": 2,
+  "unknown": 16
+ },
+ "samples": [
+  {
+   "001": "  2006429044",
+   "year": "2003",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "La adolescencia en Argentina : sexualidad y pobreza /"
+  },
+  {
+   "001": "  2006429046",
+   "year": "2005",
+   "pub": "ck",
+   "geo": [],
+   "title": "Raúl Alvarez modulaciones."
+  },
+  {
+   "001": "  2006429047",
+   "year": "2003",
+   "pub": "ag",
+   "geo": [],
+   "title": "El pensamiento vivo de Arturo Jauretche /"
+  },
+  {
+   "001": "  2006429054",
+   "year": "2005",
+   "pub": "sp",
+   "geo": [
+    "s-ve---",
+    "e-sp---"
+   ],
+   "title": "América Latina a través del espejo mediático español : el caso de Venezuela (2002-2004) /"
+  },
+  {
+   "001": "  2006429057",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "s-ag---",
+    "s-cl---"
+   ],
+   "title": "Memorias de una sociedad criolla : el diario de Ramón Gil Navarro, 1845-1856 /"
+  },
+  {
+   "001": "  2006429058",
+   "year": "2006",
+   "pub": "ag",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "Globalización, región y liberación : filosofía y pensamiento latinoamericano /"
+  },
+  {
+   "001": "  2006429059",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Documentos aprobados por el PCR a partir de su 2o congreso, abril de 1972, hasta su 3o congreso, marzo de 1974."
+  },
+  {
+   "001": "  2006429060",
+   "year": "2004",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Músicos inmigrantes : la familia Colecchia en la actividad musical de San Juan, 1880-1910 /"
+  },
+  {
+   "001": "  2006429061",
+   "year": "2006",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Estigmas de nacimiento : peronismo y orden familiar, 1946-1955 /"
+  },
+  {
+   "001": "  2006429062",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "El síndrome de la revolución libertadora : la Iglesia contra el justicialismo /"
+  },
+  {
+   "001": "  2006429064",
+   "year": "2006",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Breve historia de la literatura Argentina /"
+  },
+  {
+   "001": "  2006429065",
+   "year": "2006",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Historia de la moda Argentina : del miriñaque al diseño de autor /"
+  },
+  {
+   "001": "  2006429066",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Presencia de la cultura alemana en Córdoba : proyecto de investigación del Instituto Goethe Córdoba /"
+  },
+  {
+   "001": "  2006429067",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [],
+   "title": "La inocencia en el patíbulo /"
+  },
+  {
+   "001": "  2006429068",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [],
+   "title": "Desenmascarados /"
+  },
+  {
+   "001": "  2006429069",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [],
+   "title": "No te enamores de Oscar Wilde /"
+  },
+  {
+   "001": "  2006429070",
+   "year": "2006",
+   "pub": "ag",
+   "geo": [],
+   "title": "Rostros de amor /"
+  },
+  {
+   "001": "  2006429071",
+   "year": "2001",
+   "pub": "ag",
+   "geo": [
+    "cl-----"
+   ],
+   "title": "El lenguaje que somos : Carlos Fuentes y el pensamiento de lo hispanoamericano /"
+  },
+  {
+   "001": "  2006429072",
+   "year": "2004",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "El papel de la sociabilidad en la construcción del territorio de la costa de la provincia de Buenos Aires, un enfoque geográfico : Mar del Plata, fines del siglo XIX /"
+  },
+  {
+   "001": "  2006429074",
+   "year": "2005",
+   "pub": "ag",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Las primeras damas de la historia argentina : de 1826 a 1952 /"
+  }
+ ]
+}

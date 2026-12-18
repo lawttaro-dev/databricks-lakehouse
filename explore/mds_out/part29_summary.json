@@ -1,0 +1,315 @@
+{
+ "part": 29,
+ "file_mb": 72.6,
+ "records": 250000,
+ "latam_any": 16055,
+ "latam_about_geo_043": 10497,
+ "latam_about_subject_words": 8993,
+ "latam_published_008": 13654,
+ "published_by_country": {
+  "BR": 2772,
+  "MX": 2353,
+  "AR": 2115,
+  "CO": 1118,
+  "PE": 887,
+  "VE": 565,
+  "BO": 559,
+  "CU": 556,
+  "CL": 412,
+  "UY": 330,
+  "EC": 301,
+  "CR": 300,
+  "GT": 299,
+  "NI": 244,
+  "PR": 168,
+  "PY": 165,
+  "DO": 159,
+  "PA": 140,
+  "HN": 115,
+  "SV": 56,
+  "HT": 40
+ },
+ "about_by_country_words": {
+  "BR": 2211,
+  "MX": 2200,
+  "AR": 1213,
+  "PE": 720,
+  "CO": 700,
+  "BO": 442,
+  "CU": 431,
+  "CL": 361,
+  "VE": 347,
+  "UY": 233,
+  "EC": 216,
+  "PY": 124
+ },
+ "decades": {
+  "0900s": 1,
+  "1080s": 1,
+  "1370s": 1,
+  "1470s": 10,
+  "1480s": 6,
+  "1490s": 22,
+  "1500s": 8,
+  "1510s": 6,
+  "1520s": 38,
+  "1530s": 25,
+  "1540s": 50,
+  "1550s": 57,
+  "1560s": 29,
+  "1570s": 47,
+  "1580s": 42,
+  "1590s": 41,
+  "1600s": 17,
+  "1610s": 17,
+  "1620s": 18,
+  "1630s": 19,
+  "1640s": 47,
+  "1650s": 44,
+  "1660s": 45,
+  "1670s": 23,
+  "1680s": 38,
+  "1690s": 30,
+  "1700s": 31,
+  "1710s": 42,
+  "1720s": 43,
+  "1730s": 59,
+  "1740s": 69,
+  "1750s": 82,
+  "1760s": 102,
+  "1770s": 84,
+  "1780s": 94,
+  "1790s": 86,
+  "1800s": 77,
+  "1810s": 78,
+  "1820s": 141,
+  "1830s": 148,
+  "1840s": 195,
+  "1850s": 196,
+  "1860s": 329,
+  "1870s": 222,
+  "1880s": 238,
+  "1890s": 203,
+  "1900s": 296,
+  "1910s": 198,
+  "1920s": 365,
+  "1930s": 1051,
+  "1940s": 770,
+  "1950s": 340,
+  "1960s": 504,
+  "1970s": 714,
+  "1980s": 2568,
+  "1990s": 42000,
+  "2000s": 196849,
+  "2010s": 11,
+  "9990s": 7,
+  "unknown": 1126
+ },
+ "latam_decades": {
+  "1650s": 1,
+  "1710s": 1,
+  "1810s": 1,
+  "1820s": 2,
+  "1830s": 1,
+  "1840s": 2,
+  "1850s": 4,
+  "1860s": 3,
+  "1880s": 4,
+  "1890s": 1,
+  "1900s": 6,
+  "1910s": 3,
+  "1920s": 3,
+  "1930s": 5,
+  "1940s": 7,
+  "1950s": 9,
+  "1960s": 17,
+  "1970s": 26,
+  "1980s": 82,
+  "1990s": 3968,
+  "2000s": 11837,
+  "unknown": 72
+ },
+ "samples": [
+  {
+   "001": "  2001099856",
+   "year": "2002",
+   "pub": "nyu",
+   "geo": [
+    "nwcu---",
+    "f-cg---"
+   ],
+   "title": "De la Sierra del Escambray al Congo : en la vorágine de la Revolución Cubana : entrevista con Víctor Dreke /"
+  },
+  {
+   "001": "  2001099857",
+   "year": "2002",
+   "pub": "nyu",
+   "geo": [
+    "nwcu---",
+    "f-cg---"
+   ],
+   "title": "From the Escambray to the Congo : in the whirlwind of the Cuban Revolution : interview with Víctor Dreke /"
+  },
+  {
+   "001": "  2001099961",
+   "year": "2002",
+   "pub": "enk",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Communal land ownership in Chile : the agricultural communities in the commune of Canela, Norte Chico (1600-1998) /"
+  },
+  {
+   "001": "  2001116176",
+   "year": "2001",
+   "pub": "cau",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexico boating guide /"
+  },
+  {
+   "001": "  2001116269",
+   "year": "2002",
+   "pub": "nmu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Casas Grandes pre-Columbian pottery decoded : of gods and myths /"
+  },
+  {
+   "001": "  2001116272",
+   "year": "2001",
+   "pub": "ncu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "For which he stands : the true tale of the CIA, Castro, and a Catholic /"
+  },
+  {
+   "001": "  2001116371",
+   "year": "2001",
+   "pub": "xxu",
+   "geo": [
+    "n-us-ca",
+    "n-us-dc",
+    "n-us-va"
+   ],
+   "title": "Littleton Washington's journal : life in Antebellum, Washington, vigilante San Francisco & Confederate Richmond /"
+  },
+  {
+   "001": "  2001116603",
+   "year": "2001",
+   "pub": "nju",
+   "geo": [
+    "nwjm---"
+   ],
+   "title": "My redemption : a collection of poems /"
+  },
+  {
+   "001": "  2001117082",
+   "year": "2001",
+   "pub": "xxu",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Venezuelan insurgency, 1960-1968 : a successful failure /"
+  },
+  {
+   "001": "  2001117085",
+   "year": "2001",
+   "pub": "pau",
+   "geo": [
+    "ncpn---"
+   ],
+   "title": "Isthmian crossings : from the collections of Ruth C. Stuhl and George M. Chevalier."
+  },
+  {
+   "001": "  2001117635",
+   "year": "2001",
+   "pub": "flu",
+   "geo": [
+    "nwbf---"
+   ],
+   "title": "Bahamian seashells : a thousand species from Abaco, Bahamas /"
+  },
+  {
+   "001": "  2001117720",
+   "year": "2001",
+   "pub": "inu",
+   "geo": [],
+   "title": "The mourning of angels /"
+  },
+  {
+   "001": "  2001118287",
+   "year": "2001",
+   "pub": "ht",
+   "geo": [],
+   "title": "Les entrailles du soleil : roman /"
+  },
+  {
+   "001": "  2001118366",
+   "year": "2002",
+   "pub": "nyu",
+   "geo": [
+    "nwtc---"
+   ],
+   "title": "Beauty and the beach : South Caicos, 1963-1982 : paradise, then big money changed the flow of tourist tide to Providenciales /"
+  },
+  {
+   "001": "  2001118406",
+   "year": "2001",
+   "pub": "cau",
+   "geo": [
+    "a-tu---",
+    "nwcu---"
+   ],
+   "title": "Brittle glory : the face of change /"
+  },
+  {
+   "001": "  2001119603",
+   "year": "2001",
+   "pub": "cau",
+   "geo": [
+    "s-ec---"
+   ],
+   "title": "Herbs of southern Ecuador : a field guide to the medicinial plants of Vilcabamba = Hierbas del sur ecuatoriano : una guía de las plantas medicinales de Vilcabamba /"
+  },
+  {
+   "001": "  2001121692",
+   "year": "2000",
+   "pub": "pr",
+   "geo": [
+    "nwpr---"
+   ],
+   "title": "Reflexiones en torno a la cultura política de los puertorriqueños : entre consideraciones teóricas y la evidencia empírica /"
+  },
+  {
+   "001": "  2001126051",
+   "year": "2001",
+   "pub": "vi",
+   "geo": [
+    "nwvi---"
+   ],
+   "title": "Maufé, quelbé, and t'ing : a calabash of stories /"
+  },
+  {
+   "001": "  2001126197",
+   "year": "2002",
+   "pub": "cau",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Day of the Dead in Mexico."
+  },
+  {
+   "001": "  2001126198",
+   "year": "2001",
+   "pub": "cau",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "The Vigil of the Little Angels : Day of the Dead in Mexico /"
+  }
+ ]
+}

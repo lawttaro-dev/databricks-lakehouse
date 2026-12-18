@@ -1,0 +1,281 @@
+{
+ "part": 6,
+ "file_mb": 58.0,
+ "records": 250000,
+ "latam_any": 15983,
+ "latam_about_geo_043": 3940,
+ "latam_about_subject_words": 7431,
+ "latam_published_008": 12807,
+ "published_by_country": {
+  "BR": 3094,
+  "AR": 2813,
+  "MX": 1847,
+  "CL": 820,
+  "CO": 678,
+  "VE": 652,
+  "UY": 502,
+  "PE": 436,
+  "CU": 364,
+  "GT": 269,
+  "BO": 262,
+  "EC": 251,
+  "PA": 166,
+  "PR": 156,
+  "CR": 119,
+  "PY": 99,
+  "HT": 74,
+  "SV": 64,
+  "DO": 48,
+  "NI": 47,
+  "HN": 46
+ },
+ "about_by_country_words": {
+  "MX": 1853,
+  "BR": 1628,
+  "AR": 1138,
+  "VE": 512,
+  "CO": 506,
+  "CL": 492,
+  "PE": 416,
+  "CU": 350,
+  "BO": 256,
+  "UY": 209,
+  "EC": 147,
+  "PY": 100
+ },
+ "decades": {
+  "1470s": 5,
+  "1480s": 9,
+  "1490s": 5,
+  "1500s": 12,
+  "1510s": 6,
+  "1520s": 8,
+  "1530s": 3,
+  "1540s": 13,
+  "1550s": 10,
+  "1560s": 7,
+  "1570s": 10,
+  "1580s": 7,
+  "1590s": 8,
+  "1600s": 7,
+  "1610s": 8,
+  "1620s": 6,
+  "1630s": 6,
+  "1640s": 10,
+  "1650s": 11,
+  "1660s": 6,
+  "1670s": 6,
+  "1680s": 15,
+  "1690s": 5,
+  "1700s": 6,
+  "1710s": 9,
+  "1720s": 7,
+  "1730s": 5,
+  "1740s": 5,
+  "1750s": 8,
+  "1760s": 21,
+  "1770s": 18,
+  "1780s": 15,
+  "1790s": 60,
+  "1800s": 33,
+  "1810s": 19,
+  "1820s": 24,
+  "1830s": 23,
+  "1840s": 36,
+  "1850s": 47,
+  "1860s": 81,
+  "1870s": 57,
+  "1880s": 70,
+  "1890s": 128,
+  "1900s": 282,
+  "1910s": 249,
+  "1920s": 324,
+  "1930s": 383,
+  "1940s": 608,
+  "1950s": 3635,
+  "1960s": 242490,
+  "1970s": 1027,
+  "1980s": 15,
+  "1990s": 3,
+  "2000s": 1,
+  "unknown": 128
+ },
+ "latam_decades": {
+  "1500s": 1,
+  "1520s": 1,
+  "1710s": 1,
+  "1790s": 1,
+  "1850s": 1,
+  "1880s": 1,
+  "1890s": 1,
+  "1900s": 11,
+  "1910s": 3,
+  "1920s": 10,
+  "1930s": 22,
+  "1940s": 57,
+  "1950s": 677,
+  "1960s": 15162,
+  "1970s": 16,
+  "1980s": 1,
+  "unknown": 17
+ },
+ "samples": [
+  {
+   "001": "   64014555 ",
+   "year": "1964",
+   "pub": "cau",
+   "geo": [],
+   "title": "The Papaloapan project; agricultural development in the Mexican tropics."
+  },
+  {
+   "001": "   64014826 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [
+    "e-uk-en",
+    "s-bl---"
+   ],
+   "title": "A handful of dust."
+  },
+  {
+   "001": "   64015088 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Veraneo en México."
+  },
+  {
+   "001": "   64015125 ",
+   "year": "1964",
+   "pub": "ilu",
+   "geo": [
+    "n-us---"
+   ],
+   "title": "A concise history of the Mormon Battalion in the Mexican War, 1846-1847."
+  },
+  {
+   "001": "   64015126 ",
+   "year": "1964",
+   "pub": "ilu",
+   "geo": [],
+   "title": "The conquest of New Mexico and California in 1846-1848."
+  },
+  {
+   "001": "   64015200 ",
+   "year": "1964",
+   "pub": "ilu",
+   "geo": [],
+   "title": "Owner-cultivatorship in Middle Chile."
+  },
+  {
+   "001": "   64015626 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [
+    "s-ck---"
+   ],
+   "title": "Getting to know Colombia."
+  },
+  {
+   "001": "   64015965 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Latin American actuality."
+  },
+  {
+   "001": "   64016081 ",
+   "year": "1964",
+   "pub": "cau",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "A history of ideas in Brazil; the development of philosophy in Brazil and the evolution of national history."
+  },
+  {
+   "001": "   64016111 ",
+   "year": "1964",
+   "pub": "cou",
+   "geo": [],
+   "title": "New Mexico, a short illustrated history"
+  },
+  {
+   "001": "   64016139 ",
+   "year": "1964",
+   "pub": "xx",
+   "geo": [],
+   "title": "A southwestern Utopia."
+  },
+  {
+   "001": "   64016202 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [
+    "nw-----"
+   ],
+   "title": "A family of islands;"
+  },
+  {
+   "001": "   64016239 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Temple of the sun, a boy fights for Montezuma."
+  },
+  {
+   "001": "   64016366 ",
+   "year": "1964",
+   "pub": "ilu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "One good deed deserves another."
+  },
+  {
+   "001": "   64016465 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Ecuador: constitutions and caudillos."
+  },
+  {
+   "001": "   64016466 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Cuba and the United States, 1900-1935."
+  },
+  {
+   "001": "   64016467 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "A history of Chile."
+  },
+  {
+   "001": "   64016580 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [],
+   "title": "The timeless serpent, a novel."
+  },
+  {
+   "001": "   64016598 ",
+   "year": "1965",
+   "pub": "ilu",
+   "geo": [],
+   "title": "Personal narrative of explorations and incidents in Texas, New Mexico, California, Sonora, and Chihuahua, connected with the United States and Mexican Boundary Commission during the years 1850, '51, '52, and '53."
+  },
+  {
+   "001": "   64016683 ",
+   "year": "1964",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Carlos Raul Villanueva and the architecture of Venezuela"
+  }
+ ]
+}

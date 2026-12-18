@@ -1,0 +1,319 @@
+{
+ "part": 28,
+ "file_mb": 70.4,
+ "records": 250000,
+ "latam_any": 14112,
+ "latam_about_geo_043": 9183,
+ "latam_about_subject_words": 8214,
+ "latam_published_008": 11658,
+ "published_by_country": {
+  "BR": 2822,
+  "MX": 2179,
+  "AR": 1985,
+  "CO": 838,
+  "VE": 637,
+  "PE": 602,
+  "BO": 410,
+  "CL": 317,
+  "DO": 280,
+  "CU": 270,
+  "EC": 267,
+  "NI": 213,
+  "UY": 207,
+  "CR": 195,
+  "GT": 142,
+  "PY": 90,
+  "PR": 73,
+  "SV": 68,
+  "HT": 29,
+  "HN": 26,
+  "PA": 8
+ },
+ "about_by_country_words": {
+  "MX": 2246,
+  "BR": 2197,
+  "AR": 1170,
+  "CO": 561,
+  "PE": 490,
+  "VE": 405,
+  "CU": 381,
+  "BO": 318,
+  "CL": 264,
+  "EC": 170,
+  "UY": 141,
+  "PY": 75
+ },
+ "decades": {
+  "0000s": 1,
+  "0100s": 1,
+  "1190s": 1,
+  "1340s": 1,
+  "1370s": 1,
+  "1470s": 7,
+  "1480s": 12,
+  "1490s": 6,
+  "1500s": 4,
+  "1510s": 1,
+  "1520s": 4,
+  "1530s": 16,
+  "1540s": 19,
+  "1550s": 11,
+  "1560s": 21,
+  "1570s": 19,
+  "1580s": 12,
+  "1590s": 11,
+  "1600s": 8,
+  "1610s": 13,
+  "1620s": 5,
+  "1630s": 11,
+  "1640s": 26,
+  "1650s": 13,
+  "1660s": 24,
+  "1670s": 40,
+  "1680s": 26,
+  "1690s": 15,
+  "1700s": 22,
+  "1710s": 77,
+  "1720s": 34,
+  "1730s": 21,
+  "1740s": 20,
+  "1750s": 22,
+  "1760s": 22,
+  "1770s": 31,
+  "1780s": 41,
+  "1790s": 151,
+  "1800s": 70,
+  "1810s": 51,
+  "1820s": 72,
+  "1830s": 72,
+  "1840s": 77,
+  "1850s": 91,
+  "1860s": 84,
+  "1870s": 85,
+  "1880s": 142,
+  "1890s": 168,
+  "1900s": 453,
+  "1910s": 443,
+  "1920s": 875,
+  "1930s": 1663,
+  "1940s": 1655,
+  "1950s": 976,
+  "1960s": 747,
+  "1970s": 1165,
+  "1980s": 2840,
+  "1990s": 149592,
+  "2000s": 85959,
+  "2010s": 7,
+  "9570s": 1,
+  "9990s": 8,
+  "unknown": 1934
+ },
+ "latam_decades": {
+  "1790s": 2,
+  "1820s": 1,
+  "1830s": 4,
+  "1840s": 1,
+  "1850s": 9,
+  "1860s": 6,
+  "1870s": 4,
+  "1880s": 15,
+  "1890s": 6,
+  "1900s": 14,
+  "1910s": 13,
+  "1920s": 9,
+  "1930s": 10,
+  "1940s": 25,
+  "1950s": 28,
+  "1960s": 27,
+  "1970s": 48,
+  "1980s": 158,
+  "1990s": 12070,
+  "2000s": 1586,
+  "9990s": 1,
+  "unknown": 75
+ },
+ "samples": [
+  {
+   "001": "   99030290 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "e-uk---",
+    "s-cl---"
+   ],
+   "title": "Sharpe's devil : Richard Sharpe and the Emperor, 1820-1821 /"
+  },
+  {
+   "001": "   99030353 ",
+   "year": "1999",
+   "pub": "nmu",
+   "geo": [],
+   "title": "Circle of wonder : a Native American Christmas story /"
+  },
+  {
+   "001": "   99030583 ",
+   "year": "1999",
+   "pub": "nmu",
+   "geo": [
+    "n-us-az",
+    "n-mx---"
+   ],
+   "title": "Capirotada : a Nogales memoir /"
+  },
+  {
+   "001": "   99030871 ",
+   "year": "2000",
+   "pub": "txu",
+   "geo": [
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "Barrio-logos : space and place in urban Chicano literature and culture /"
+  },
+  {
+   "001": "   99030944 ",
+   "year": "1999",
+   "pub": "vau",
+   "geo": [
+    "nc-----"
+   ],
+   "title": "Open skies aerial photography of selected areas in Central America affected by Hurricane Mitch /"
+  },
+  {
+   "001": "   99030981 ",
+   "year": "1999",
+   "pub": "cau",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Los cuatro acuerdos : una guía práctica para la libertad personal /"
+  },
+  {
+   "001": "   99030984 ",
+   "year": "1999",
+   "pub": "mau",
+   "geo": [
+    "n-us-az"
+   ],
+   "title": "The great Arizona orphan abduction /"
+  },
+  {
+   "001": "   99030986 ",
+   "year": "1999",
+   "pub": "azu",
+   "geo": [
+    "n-us-tx"
+   ],
+   "title": "Memory fever : a journey beyond El Paso del Norte /"
+  },
+  {
+   "001": "   99031048 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Seasons of my heart : a culinary journey through Oaxaca, Mexico /"
+  },
+  {
+   "001": "   99031089 ",
+   "year": "2000",
+   "pub": "nyu",
+   "geo": [
+    "nwtr---"
+   ],
+   "title": "Between father and son : family letters /"
+  },
+  {
+   "001": "   99031287 ",
+   "year": "1999",
+   "pub": "cau",
+   "geo": [
+    "n-us-ca",
+    "n-mx---"
+   ],
+   "title": "Chronicles of air and dreams : a novel of Mexico /"
+  },
+  {
+   "001": "   99031301 ",
+   "year": "1999",
+   "pub": "cau",
+   "geo": [
+    "nccr---"
+   ],
+   "title": "Peasants against globalization : rural social movements in Costa Rica /"
+  },
+  {
+   "001": "   99031351 ",
+   "year": "2000",
+   "pub": "mnu",
+   "geo": [
+    "nwpr---"
+   ],
+   "title": "Coquí y sus amigos : los animales de Puerto Rico = Coquí & his friends : the animals of Puerto Rico /"
+  },
+  {
+   "001": "   99031449 ",
+   "year": "2000",
+   "pub": "cau",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Brazil : a land of the future /"
+  },
+  {
+   "001": "   99031621 ",
+   "year": "1999",
+   "pub": "dcu",
+   "geo": [
+    "n-us---",
+    "n-mx---",
+    "n-us-dc"
+   ],
+   "title": "Life of the people : realist prints and drawings from the Ben and Beatrice Goldstein collection, 1912-1948 /"
+  },
+  {
+   "001": "   99031795 ",
+   "year": "2000",
+   "pub": "nyu",
+   "geo": [
+    "s-ag---"
+   ],
+   "title": "Le grand tango : the life and music of Astor Piazzolla /"
+  },
+  {
+   "001": "   99031829 ",
+   "year": "2000",
+   "pub": "mnu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "New Mexico facts and symbols /"
+  },
+  {
+   "001": "   99032161 ",
+   "year": "1999",
+   "pub": "inu",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Global responses to AIDS : science in emergency /"
+  },
+  {
+   "001": "   99032209 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [],
+   "title": "A miracle in paradise : a Lupe Solano mystery /"
+  },
+  {
+   "001": "   99032701 ",
+   "year": "1999",
+   "pub": "nyu",
+   "geo": [
+    "ncgt---"
+   ],
+   "title": "Guatemala, never again! /"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "part": 43,
+ "file_mb": 7.5,
+ "records": 43015,
+ "latam_any": 257,
+ "latam_about_geo_043": 132,
+ "latam_about_subject_words": 161,
+ "latam_published_008": 77,
+ "published_by_country": {
+  "MX": 17,
+  "BR": 10,
+  "CO": 10,
+  "CU": 8,
+  "AR": 7,
+  "VE": 4,
+  "UY": 4,
+  "PR": 3,
+  "PE": 3,
+  "EC": 2,
+  "BO": 2,
+  "CL": 2,
+  "PY": 1,
+  "CR": 1,
+  "GT": 1,
+  "DO": 1,
+  "SV": 1
+ },
+ "about_by_country_words": {
+  "MX": 57,
+  "BR": 20,
+  "CU": 18,
+  "AR": 12,
+  "PE": 11,
+  "VE": 11,
+  "CL": 11,
+  "BO": 9,
+  "UY": 8,
+  "CO": 6,
+  "PY": 3,
+  "EC": 3
+ },
+ "decades": {
+  "1470s": 1,
+  "1490s": 4,
+  "1560s": 1,
+  "1600s": 1,
+  "1610s": 2,
+  "1620s": 3,
+  "1650s": 3,
+  "1680s": 1,
+  "1690s": 2,
+  "1700s": 2,
+  "1710s": 2,
+  "1720s": 1,
+  "1730s": 3,
+  "1740s": 1,
+  "1750s": 3,
+  "1760s": 1,
+  "1770s": 3,
+  "1780s": 6,
+  "1790s": 17,
+  "1800s": 24,
+  "1810s": 23,
+  "1820s": 33,
+  "1830s": 49,
+  "1840s": 109,
+  "1850s": 199,
+  "1860s": 127,
+  "1870s": 248,
+  "1880s": 288,
+  "1890s": 307,
+  "1900s": 482,
+  "1910s": 466,
+  "1920s": 261,
+  "1930s": 401,
+  "1940s": 1054,
+  "1950s": 1948,
+  "1960s": 36542,
+  "1970s": 100,
+  "1980s": 5,
+  "1990s": 2,
+  "2000s": 1,
+  "unknown": 289
+ },
+ "latam_decades": {
+  "1750s": 1,
+  "1780s": 1,
+  "1790s": 1,
+  "1810s": 3,
+  "1830s": 2,
+  "1840s": 5,
+  "1850s": 10,
+  "1860s": 7,
+  "1870s": 6,
+  "1880s": 4,
+  "1890s": 7,
+  "1900s": 2,
+  "1910s": 10,
+  "1920s": 6,
+  "1930s": 32,
+  "1940s": 27,
+  "1950s": 53,
+  "1960s": 77,
+  "1970s": 3
+ },
+ "samples": [
+  {
+   "001": "ne 68000293 ",
+   "year": "1941",
+   "pub": "bl",
+   "geo": [],
+   "title": "Muḥādathāt tilifūnīyah bayna al-Barāzīl wa-Lubnan /"
+  },
+  {
+   "001": "ne 68001576 ",
+   "year": "1922",
+   "pub": "ua",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Mā warāʼa al-biḥār, aw, al-Nubūgh al-ʻArabī fī al-ʻĀlam al-Jadīd /"
+  },
+  {
+   "001": "pa 32000001 ",
+   "year": "1932",
+   "pub": "py",
+   "geo": [],
+   "title": "Aspectos de la cuestión del Chaco,"
+  },
+  {
+   "001": "pa 32000002 ",
+   "year": "1931",
+   "pub": "ag",
+   "geo": [],
+   "title": "Introducción a la física matemática."
+  },
+  {
+   "001": "pa 33000003 ",
+   "year": "1932",
+   "pub": "nyu",
+   "geo": [
+    "s-ck---",
+    "s-pe---"
+   ],
+   "title": "Los tratados de límites y la paz internacional americana, el tratado secreto de 1922 entre Colombia y el Perú"
+  },
+  {
+   "001": "pa 34000001 ",
+   "year": "1931",
+   "pub": "cu",
+   "geo": [],
+   "title": "Trabajos en Europa de Orestes Ferrara."
+  },
+  {
+   "001": "pa 41000013 ",
+   "year": "1940",
+   "pub": "dcu",
+   "geo": [
+    "s------"
+   ],
+   "title": "A half century of economic progress, 1890-1940,"
+  },
+  {
+   "001": "pa 54000005 ",
+   "year": "1953",
+   "pub": "xx",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Catálogo das publicaçoes periódicas das instituições anexas e complementares da Universidade de São Paulo."
+  },
+  {
+   "001": "pa 54000013 ",
+   "year": "1954",
+   "pub": "ec",
+   "geo": [],
+   "title": "San Miguel de Unamuno; ensayos."
+  },
+  {
+   "001": "pa 54000014 ",
+   "year": "1954",
+   "pub": "mx",
+   "geo": [],
+   "title": "El mercado del algodón en la Comarca Lagunera /"
+  },
+  {
+   "001": "pa 54000025 ",
+   "year": "1953",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "La situación jurídica de la mujer mexicana."
+  },
+  {
+   "001": "pa 54000028 ",
+   "year": "1953",
+   "pub": "sp",
+   "geo": [],
+   "title": "Diccionario biográfico de Venezuela."
+  },
+  {
+   "001": "pa 54000051 ",
+   "year": "1954",
+   "pub": "dcu",
+   "geo": [
+    "s-cl---"
+   ],
+   "title": "Chile."
+  },
+  {
+   "001": "pa 54000055 ",
+   "year": "1954",
+   "pub": "dcu",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Constitution of the Republic of Venezuela, 1953."
+  },
+  {
+   "001": "pa 54000059 ",
+   "year": "1954",
+   "pub": "dcu",
+   "geo": [
+    "nccr---"
+   ],
+   "title": "Visit Costa Rica."
+  },
+  {
+   "001": "pa 54000117 ",
+   "year": "1954",
+   "pub": "ve",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Acta final."
+  },
+  {
+   "001": "pa 54000119 ",
+   "year": "1954",
+   "pub": "xx",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "Comparative study of the Bustamante code, the Montevideo treaties, and the Restatement of the law of conflict of laws."
+  },
+  {
+   "001": "pa 55000051 ",
+   "year": "1954",
+   "pub": "dcu",
+   "geo": [
+    "s------",
+    "n------",
+    "cl-----"
+   ],
+   "title": "Desarrollo del movimiento cooperativo en América."
+  },
+  {
+   "001": "pa 55000205 ",
+   "year": "1954",
+   "pub": "xx",
+   "geo": [
+    "ncgt---",
+    "ncbh---",
+    "ncnq---"
+   ],
+   "title": "Rapport sur le différend entre le Guatemala, le Honduras et le Nicaragua."
+  },
+  {
+   "001": "pa 55000207 ",
+   "year": "1954",
+   "pub": "dcu",
+   "geo": [
+    "s-ve---"
+   ],
+   "title": "Visit Venezuela."
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "part": 26,
+ "file_mb": 70.1,
+ "records": 250000,
+ "latam_any": 15753,
+ "latam_about_geo_043": 9956,
+ "latam_about_subject_words": 8836,
+ "latam_published_008": 13750,
+ "published_by_country": {
+  "MX": 2821,
+  "AR": 2709,
+  "BR": 2534,
+  "CO": 919,
+  "VE": 575,
+  "CL": 496,
+  "BO": 455,
+  "EC": 452,
+  "PE": 450,
+  "PR": 351,
+  "DO": 334,
+  "UY": 333,
+  "CU": 320,
+  "CR": 227,
+  "NI": 198,
+  "GT": 162,
+  "PA": 107,
+  "PY": 104,
+  "HN": 83,
+  "HT": 67,
+  "SV": 53
+ },
+ "about_by_country_words": {
+  "MX": 2527,
+  "BR": 1994,
+  "AR": 1484,
+  "CO": 640,
+  "PE": 394,
+  "BO": 367,
+  "CL": 365,
+  "VE": 354,
+  "CU": 340,
+  "EC": 300,
+  "UY": 229,
+  "PY": 87
+ },
+ "decades": {
+  "1000s": 2,
+  "1050s": 1,
+  "1490s": 1,
+  "1500s": 4,
+  "1510s": 17,
+  "1520s": 3,
+  "1530s": 7,
+  "1540s": 11,
+  "1550s": 9,
+  "1560s": 9,
+  "1570s": 27,
+  "1580s": 21,
+  "1590s": 10,
+  "1600s": 4,
+  "1610s": 7,
+  "1620s": 2,
+  "1630s": 3,
+  "1640s": 1,
+  "1650s": 1,
+  "1660s": 26,
+  "1670s": 26,
+  "1680s": 23,
+  "1690s": 30,
+  "1700s": 69,
+  "1710s": 75,
+  "1720s": 80,
+  "1730s": 85,
+  "1740s": 172,
+  "1750s": 96,
+  "1760s": 120,
+  "1770s": 110,
+  "1780s": 71,
+  "1790s": 112,
+  "1800s": 97,
+  "1810s": 135,
+  "1820s": 189,
+  "1830s": 152,
+  "1840s": 159,
+  "1850s": 173,
+  "1860s": 211,
+  "1870s": 229,
+  "1880s": 245,
+  "1890s": 987,
+  "1900s": 815,
+  "1910s": 864,
+  "1920s": 1716,
+  "1930s": 2748,
+  "1940s": 3862,
+  "1950s": 3123,
+  "1960s": 1663,
+  "1970s": 2778,
+  "1980s": 8991,
+  "1990s": 218174,
+  "2000s": 313,
+  "9990s": 3,
+  "unknown": 1138
+ },
+ "latam_decades": {
+  "1580s": 1,
+  "1640s": 1,
+  "1660s": 1,
+  "1700s": 1,
+  "1760s": 1,
+  "1770s": 1,
+  "1780s": 3,
+  "1800s": 1,
+  "1810s": 1,
+  "1820s": 2,
+  "1840s": 6,
+  "1850s": 1,
+  "1860s": 4,
+  "1870s": 11,
+  "1880s": 11,
+  "1890s": 15,
+  "1900s": 18,
+  "1910s": 24,
+  "1920s": 41,
+  "1930s": 17,
+  "1940s": 37,
+  "1950s": 41,
+  "1960s": 62,
+  "1970s": 96,
+  "1980s": 658,
+  "1990s": 14622,
+  "2000s": 6,
+  "unknown": 70
+ },
+ "samples": [
+  {
+   "001": "   96620853 ",
+   "year": "1996",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "A trip through space and time : Las Cruces to Cloudcroft /"
+  },
+  {
+   "001": "   96620854 ",
+   "year": "1995",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Supplement to the Desert project guidebook, with emphasis on soil micromorphology /"
+  },
+  {
+   "001": "   96621129 ",
+   "year": "1996",
+   "pub": "ctu",
+   "geo": [
+    "nwcu---",
+    "n-us---"
+   ],
+   "title": "The limits of hegemony : the United States and the Cuban revolution /"
+  },
+  {
+   "001": "   96621222 ",
+   "year": "1994",
+   "pub": "cou",
+   "geo": [
+    "n-us-co"
+   ],
+   "title": "Colorado River cutthroat trout conservation strategy for southwest Colorado to reestablish Colorado River cutthroat /"
+  },
+  {
+   "001": "   96621287 ",
+   "year": "1996",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "State railroad plan update : 1996 New Mexico State Highway and Transportation Department /"
+  },
+  {
+   "001": "   96621322 ",
+   "year": "1995",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Inventory of the rare and endangered plants of New Mexico /"
+  },
+  {
+   "001": "   96621368 ",
+   "year": "1995",
+   "pub": "azu",
+   "geo": [
+    "n-ust--",
+    "n-mx---"
+   ],
+   "title": "Copper bell trade patterns in the prehispanic U.S. Southwest and northwest Mexico /"
+  },
+  {
+   "001": "   96621548 ",
+   "year": "1965",
+   "pub": "utu",
+   "geo": [
+    "n-us-ut"
+   ],
+   "title": "Selected legal references for the use of the Upper Colorado River Commission."
+  },
+  {
+   "001": "   96621554 ",
+   "year": "1995",
+   "pub": "txu",
+   "geo": [
+    "n-us-tx",
+    "n-mx---"
+   ],
+   "title": "Texas' role as a U.S.-Mexico trade gateway /"
+  },
+  {
+   "001": "   96621557 ",
+   "year": "1996",
+   "pub": "scu",
+   "geo": [
+    "n-us-sc"
+   ],
+   "title": "South Carolina in the Mexican War : a history of the Palmetto Regiment of volunteers, 1846-1917 /"
+  },
+  {
+   "001": "   96621606 ",
+   "year": "1995",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "On fertile ground : assessing and cultivating New Mexico's cultural resources /"
+  },
+  {
+   "001": "   96621760 ",
+   "year": "1995",
+   "pub": "pr",
+   "geo": [
+    "nwpr---"
+   ],
+   "title": "Compendio estadístico del ingreso bruto agrícola, 1950/51-1994/95 y (serie especial 1935 al 1949) /"
+  },
+  {
+   "001": "   96621849 ",
+   "year": "1994",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "The Cuban citrus industry : historical development through 1990 /"
+  },
+  {
+   "001": "   96621851 ",
+   "year": "1995",
+   "pub": "flu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "A free trade area of the Americas : challenge and opportunity for U.S. and Florida agribusiness /"
+  },
+  {
+   "001": "   96621852 ",
+   "year": "1995",
+   "pub": "flu",
+   "geo": [
+    "n-us-fl",
+    "nwcu---"
+   ],
+   "title": "Preliminary study of the sugar industries in Cuba and Florida within the context of the world sugar market /"
+  },
+  {
+   "001": "   96621853 ",
+   "year": "1995",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "Bibliography on Cuban agriculture /"
+  },
+  {
+   "001": "   96621854 ",
+   "year": "1995",
+   "pub": "flu",
+   "geo": [
+    "nwcu---"
+   ],
+   "title": "An overview of the Cuban livestock sector /"
+  },
+  {
+   "001": "   96622029 ",
+   "year": "1993",
+   "pub": "mau",
+   "geo": [],
+   "title": "Business opportunities in Mexico for Massachusetts companies : report on the 1992 Trade Mission to Mexico /"
+  },
+  {
+   "001": "   96622040 ",
+   "year": "1996",
+   "pub": "nmu",
+   "geo": [
+    "n-us---",
+    "n-mx---"
+   ],
+   "title": "Proceedings of the 31st Forum on the Geology of Industrial Minerals : the Borderland Forum /"
+  },
+  {
+   "001": "   96622042 ",
+   "year": "1996",
+   "pub": "nmu",
+   "geo": [
+    "n-us-nm"
+   ],
+   "title": "Field excursions to the Jemez Mountains, New Mexico /"
+  }
+ ]
+}

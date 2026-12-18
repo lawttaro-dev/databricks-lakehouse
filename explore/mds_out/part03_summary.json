@@ -1,0 +1,296 @@
+{
+ "part": 3,
+ "file_mb": 65.4,
+ "records": 250000,
+ "latam_any": 12151,
+ "latam_about_geo_043": 2573,
+ "latam_about_subject_words": 6677,
+ "latam_published_008": 9640,
+ "published_by_country": {
+  "AR": 2300,
+  "MX": 1842,
+  "BR": 1301,
+  "CL": 631,
+  "UY": 614,
+  "CO": 525,
+  "CU": 516,
+  "EC": 423,
+  "PE": 312,
+  "VE": 281,
+  "GT": 201,
+  "BO": 132,
+  "CR": 112,
+  "PR": 107,
+  "HN": 81,
+  "PA": 67,
+  "DO": 47,
+  "PY": 41,
+  "SV": 41,
+  "NI": 37,
+  "HT": 29
+ },
+ "about_by_country_words": {
+  "MX": 2175,
+  "AR": 1101,
+  "BR": 1030,
+  "PE": 444,
+  "CO": 440,
+  "CU": 393,
+  "CL": 350,
+  "UY": 312,
+  "BO": 249,
+  "EC": 219,
+  "VE": 205,
+  "PY": 201
+ },
+ "decades": {
+  "1480s": 1,
+  "1500s": 7,
+  "1510s": 13,
+  "1520s": 30,
+  "1530s": 22,
+  "1540s": 24,
+  "1550s": 38,
+  "1560s": 27,
+  "1570s": 45,
+  "1580s": 51,
+  "1590s": 41,
+  "1600s": 56,
+  "1610s": 68,
+  "1620s": 69,
+  "1630s": 127,
+  "1640s": 103,
+  "1650s": 126,
+  "1660s": 129,
+  "1670s": 194,
+  "1680s": 186,
+  "1690s": 179,
+  "1700s": 179,
+  "1710s": 198,
+  "1720s": 244,
+  "1730s": 242,
+  "1740s": 241,
+  "1750s": 289,
+  "1760s": 320,
+  "1770s": 402,
+  "1780s": 519,
+  "1790s": 824,
+  "1800s": 790,
+  "1810s": 862,
+  "1820s": 1180,
+  "1830s": 1503,
+  "1840s": 1858,
+  "1850s": 2560,
+  "1860s": 2868,
+  "1870s": 2970,
+  "1880s": 3824,
+  "1890s": 3922,
+  "1900s": 3298,
+  "1910s": 4868,
+  "1920s": 69991,
+  "1930s": 133194,
+  "1940s": 11038,
+  "1950s": 36,
+  "1960s": 35,
+  "1970s": 44,
+  "1980s": 11,
+  "1990s": 4,
+  "unknown": 150
+ },
+ "latam_decades": {
+  "1500s": 1,
+  "1550s": 2,
+  "1590s": 1,
+  "1600s": 1,
+  "1610s": 1,
+  "1620s": 1,
+  "1650s": 1,
+  "1670s": 1,
+  "1680s": 1,
+  "1700s": 2,
+  "1710s": 1,
+  "1730s": 1,
+  "1740s": 1,
+  "1750s": 3,
+  "1760s": 5,
+  "1770s": 6,
+  "1780s": 3,
+  "1790s": 2,
+  "1800s": 6,
+  "1810s": 4,
+  "1820s": 25,
+  "1830s": 28,
+  "1840s": 44,
+  "1850s": 77,
+  "1860s": 67,
+  "1870s": 106,
+  "1880s": 134,
+  "1890s": 189,
+  "1900s": 258,
+  "1910s": 526,
+  "1920s": 3504,
+  "1930s": 6885,
+  "1940s": 246,
+  "1950s": 4,
+  "1960s": 3,
+  "1970s": 3,
+  "1980s": 2,
+  "1990s": 1,
+  "unknown": 5
+ },
+ "samples": [
+  {
+   "001": "   24029535 ",
+   "year": "1924",
+   "pub": "nyu",
+   "geo": [],
+   "title": "Cuentos de acero."
+  },
+  {
+   "001": "   24029595 ",
+   "year": "1897",
+   "pub": "mx",
+   "geo": [],
+   "title": "Las coplas del Peregrino de Puey Monçón, viaje á la Meca en el siglo XVI,"
+  },
+  {
+   "001": "   24029600 ",
+   "year": "1924",
+   "pub": "nyu",
+   "geo": [
+    "nces---"
+   ],
+   "title": "La Republica de El Salvador. (Synopsis)"
+  },
+  {
+   "001": "   24030056 ",
+   "year": "1923",
+   "pub": "cl",
+   "geo": [
+    "n-us---",
+    "cl-----"
+   ],
+   "title": "Actas de las sesiones plenarias de la quinta Conferencia Internacional Americana = Verbatim record of the plenary sessions of the fifth International Conference of American States."
+  },
+  {
+   "001": "   24030203 ",
+   "year": "1916",
+   "pub": "xx",
+   "geo": [],
+   "title": "El Veintiuno; hombres de la revolución y sus hechos. Apuntes sobre el general de división Jesús Agustín Castro, jefe de la división \"Veintiuno\", 1a. del cuerpo de Ejército del Sureste, y demás ciudadanos que lo han acompañado desde 1910."
+  },
+  {
+   "001": "   24030204 ",
+   "year": "1920",
+   "pub": "fr",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "La evolución histórica de México,"
+  },
+  {
+   "001": "   24030209 ",
+   "year": "1910",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Documentos para la historia, defección del Gral. José Isabel Robles en la Sierra de Ixtlán, Oaxaca."
+  },
+  {
+   "001": "   24030211 ",
+   "year": "1919",
+   "pub": "sp",
+   "geo": [],
+   "title": "México en España,"
+  },
+  {
+   "001": "   24030212 ",
+   "year": "1911",
+   "pub": "cu",
+   "geo": [],
+   "title": "Recuerdos de Méjico, 1910."
+  },
+  {
+   "001": "   24030220 ",
+   "year": "1923",
+   "pub": "mx",
+   "geo": [],
+   "title": "Album centenario de Tampico, 1823, 12 de abril. 1923."
+  },
+  {
+   "001": "   24030221 ",
+   "year": "1920",
+   "pub": "mx",
+   "geo": [],
+   "title": "El verdadero Diaz y la revolucion."
+  },
+  {
+   "001": "   24030222 ",
+   "year": "1913",
+   "pub": "cu",
+   "geo": [],
+   "title": "El maderismo en cueros; apuntes íntimos escritos en el año de 1912,"
+  },
+  {
+   "001": "   24030225 ",
+   "year": "1919",
+   "pub": "mx",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "De Mexico a Necaxa,"
+  },
+  {
+   "001": "   24030695 ",
+   "year": "1897",
+   "pub": "sp",
+   "geo": [
+    "s-py---"
+   ],
+   "title": "El comunismo de las misiones de la Compañía de Jesús en el Paraguay;"
+  },
+  {
+   "001": "   24030819 ",
+   "year": "1912",
+   "pub": "mx",
+   "geo": [],
+   "title": "La revolución actual. Sus causas y tendencias.  Sus triunfos y fracasos."
+  },
+  {
+   "001": "   24030820 ",
+   "year": "1912",
+   "pub": "mx",
+   "geo": [],
+   "title": "Pascual Orozco y la revuelta de Chihuahua."
+  },
+  {
+   "001": "   24030821 ",
+   "year": "1910",
+   "pub": "mx",
+   "geo": [],
+   "title": "La Republica Mexicana y su regeneración"
+  },
+  {
+   "001": "   24030834 ",
+   "year": "1921",
+   "pub": "nyu",
+   "geo": [],
+   "title": "With the camera through San Paulo, \"Empire state\" of Brazil, and heart of coffee land."
+  },
+  {
+   "001": "   24030852 ",
+   "year": "1918",
+   "pub": "bo",
+   "geo": [],
+   "title": "Génesis de la Revolución Mexicana, 1918."
+  },
+  {
+   "001": "   24031366 ",
+   "year": "1924",
+   "pub": "cu",
+   "geo": [],
+   "title": "El panamericanismo y su evolución;"
+  }
+ ]
+}

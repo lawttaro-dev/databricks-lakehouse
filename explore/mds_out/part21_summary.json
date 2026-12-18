@@ -1,0 +1,319 @@
+{
+ "part": 21,
+ "file_mb": 71.5,
+ "records": 250000,
+ "latam_any": 15263,
+ "latam_about_geo_043": 9602,
+ "latam_about_subject_words": 7920,
+ "latam_published_008": 12414,
+ "published_by_country": {
+  "MX": 3283,
+  "AR": 1484,
+  "BR": 1178,
+  "CO": 1150,
+  "CL": 969,
+  "VE": 766,
+  "PE": 659,
+  "EC": 446,
+  "CR": 415,
+  "BO": 381,
+  "CU": 331,
+  "GT": 220,
+  "PY": 203,
+  "UY": 195,
+  "DO": 191,
+  "PR": 155,
+  "PA": 105,
+  "HN": 94,
+  "SV": 80,
+  "NI": 71,
+  "HT": 38
+ },
+ "about_by_country_words": {
+  "MX": 2841,
+  "CO": 831,
+  "BR": 812,
+  "AR": 752,
+  "PE": 615,
+  "CL": 527,
+  "VE": 424,
+  "CU": 367,
+  "BO": 317,
+  "EC": 293,
+  "PY": 168,
+  "UY": 144
+ },
+ "decades": {
+  "1050s": 1,
+  "1070s": 1,
+  "1190s": 2,
+  "1320s": 1,
+  "1400s": 9,
+  "1420s": 1,
+  "1470s": 9,
+  "1480s": 7,
+  "1490s": 35,
+  "1500s": 12,
+  "1510s": 2,
+  "1520s": 7,
+  "1530s": 10,
+  "1540s": 16,
+  "1550s": 14,
+  "1560s": 22,
+  "1570s": 48,
+  "1580s": 46,
+  "1590s": 41,
+  "1600s": 70,
+  "1610s": 58,
+  "1620s": 33,
+  "1630s": 22,
+  "1640s": 115,
+  "1650s": 42,
+  "1660s": 63,
+  "1670s": 52,
+  "1680s": 117,
+  "1690s": 71,
+  "1700s": 59,
+  "1710s": 20,
+  "1720s": 23,
+  "1730s": 26,
+  "1740s": 12,
+  "1750s": 23,
+  "1760s": 26,
+  "1770s": 43,
+  "1780s": 63,
+  "1790s": 66,
+  "1800s": 125,
+  "1810s": 64,
+  "1820s": 109,
+  "1830s": 80,
+  "1840s": 86,
+  "1850s": 125,
+  "1860s": 203,
+  "1870s": 205,
+  "1880s": 263,
+  "1890s": 366,
+  "1900s": 993,
+  "1910s": 231,
+  "1920s": 469,
+  "1930s": 647,
+  "1940s": 1106,
+  "1950s": 1298,
+  "1960s": 2024,
+  "1970s": 3018,
+  "1980s": 43004,
+  "1990s": 194211,
+  "2000s": 17,
+  "2010s": 1,
+  "9990s": 1,
+  "unknown": 66
+ },
+ "latam_decades": {
+  "1670s": 1,
+  "1750s": 1,
+  "1780s": 2,
+  "1800s": 2,
+  "1820s": 9,
+  "1830s": 5,
+  "1840s": 3,
+  "1850s": 4,
+  "1860s": 3,
+  "1870s": 2,
+  "1880s": 8,
+  "1890s": 7,
+  "1900s": 69,
+  "1910s": 12,
+  "1920s": 18,
+  "1930s": 22,
+  "1940s": 46,
+  "1950s": 96,
+  "1960s": 199,
+  "1970s": 376,
+  "1980s": 6945,
+  "1990s": 7427,
+  "unknown": 6
+ },
+ "samples": [
+  {
+   "001": "   91008889 ",
+   "year": "1991",
+   "pub": "ilu",
+   "geo": [
+    "s-bo---"
+   ],
+   "title": "Bolivia /"
+  },
+  {
+   "001": "   91008904 ",
+   "year": "1991",
+   "pub": "txu",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Zapotec women /"
+  },
+  {
+   "001": "   91009093 ",
+   "year": "1991",
+   "pub": "enk",
+   "geo": [
+    "nc-----"
+   ],
+   "title": "Central America since independence /"
+  },
+  {
+   "001": "   91009094 ",
+   "year": "1991",
+   "pub": "enk",
+   "geo": [
+    "n-mx---"
+   ],
+   "title": "Mexico since independence /"
+  },
+  {
+   "001": "   91009110 ",
+   "year": "1991",
+   "pub": "enk",
+   "geo": [
+    "s-ec---",
+    "s-pe---"
+   ],
+   "title": "Native society and disease in colonial Ecuador /"
+  },
+  {
+   "001": "   91009333 ",
+   "year": "1991",
+   "pub": "pau",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Politics within the state : elite bureaucrats and industrial policy in authoritarian Brazil /"
+  },
+  {
+   "001": "   91009345 ",
+   "year": "1991",
+   "pub": "nyu",
+   "geo": [
+    "sa-----",
+    "e-sp---",
+    "s------"
+   ],
+   "title": "Pizarro, Orellana, and the exploration of the Amazon /"
+  },
+  {
+   "001": "   91009415 ",
+   "year": "1991",
+   "pub": "ag",
+   "geo": [],
+   "title": "Raíces teológicas del pentecostalismo /"
+  },
+  {
+   "001": "   91009416 ",
+   "year": "1991",
+   "pub": "ag",
+   "geo": [],
+   "title": "Las Cartas de Juan : texto de la versión Reina Valera, revisión de 1960 /"
+  },
+  {
+   "001": "   91009417 ",
+   "year": "1991",
+   "pub": "ag",
+   "geo": [],
+   "title": "El bautismo, sacramento del pacto de gracia /"
+  },
+  {
+   "001": "   91009463 ",
+   "year": "1993",
+   "pub": "nyu",
+   "geo": [
+    "n------",
+    "s------"
+   ],
+   "title": "The earliest Americans /"
+  },
+  {
+   "001": "   91009486 ",
+   "year": "1991",
+   "pub": "ag",
+   "geo": [
+    "nc-----",
+    "n-us---"
+   ],
+   "title": "La crisis centroamericana : un enfoque cristiano /"
+  },
+  {
+   "001": "   91009487 ",
+   "year": "1991",
+   "pub": "ag",
+   "geo": [],
+   "title": "La fe cristiana frente a los desafíos contemporáneos /"
+  },
+  {
+   "001": "   91009494 ",
+   "year": "1991",
+   "pub": "dcu",
+   "geo": [
+    "s-ec---"
+   ],
+   "title": "Ecuador : a country study /"
+  },
+  {
+   "001": "   91009495 ",
+   "year": "1991",
+   "pub": "dcu",
+   "geo": [
+    "nwdr---",
+    "nwht---"
+   ],
+   "title": "Dominican Republic and Haiti : country studies /"
+  },
+  {
+   "001": "   91009647 ",
+   "year": "1991",
+   "pub": "nyu",
+   "geo": [
+    "cl-----",
+    "nwcu---",
+    "n-us---"
+   ],
+   "title": "Latin America in the era of the Cuban Revolution /"
+  },
+  {
+   "001": "   91009652 ",
+   "year": "1991",
+   "pub": "nyu",
+   "geo": [
+    "s-pe---"
+   ],
+   "title": "Volunteer : with the poor in Peru /"
+  },
+  {
+   "001": "   91009723 ",
+   "year": "1991",
+   "pub": "nyu",
+   "geo": [
+    "s------"
+   ],
+   "title": "The campaign /"
+  },
+  {
+   "001": "   91009737 ",
+   "year": "1991",
+   "pub": "cau",
+   "geo": [
+    "s-bl---"
+   ],
+   "title": "Disappearance of the dowry : women, families, and social change in São Paulo, Brazil (1600-1900) /"
+  },
+  {
+   "001": "   91009835 ",
+   "year": "1990",
+   "pub": "mdu",
+   "geo": [
+    "ncpn---",
+    "n-us---"
+   ],
+   "title": "Confidential U.S. State Department central files. decimal number 819 /"
+  }
+ ]
+}
