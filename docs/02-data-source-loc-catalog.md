@@ -158,9 +158,11 @@ Quirks:
 |---|---|---|---|
 | Backfill | All publication years, all Latin American countries | Once, then monthly/quarterly to pick up corrections to old records | ~5,000 requests, 4–5 h |
 | Rolling window | Last 3–5 publication years, per country | Daily | ~300 requests, ~15 min |
+| Bulk snapshot (ADR-017) | MDSConnect Books All 2016, Latin America slice (~640k) | Once, `lakehouse-mds` / `bulk-load.yml` | 43 downloads of ~70 MB, ~1–2 h |
 
-- Idempotent upsert into Delta: `MERGE` on `001`, update only when `005` changed.
-- The same record can match several countries (a work about Argentina and Chile): dedup on `001` before merging.
+- Idempotent upsert into Delta: `MERGE` on the normalized LCCN (`record_key`), the newest `005` wins whichever channel brought it.
+- The same record can match several countries (a work about Argentina and Chile) or arrive through both channels: dedup on `record_key` before merging.
+- The snapshot is filtered outside Databricks (Free Edition has no outbound internet, and landing 10.5M records to keep 6% would waste storage and bronze time).
 
 ## Medallion layout (proposal)
 
@@ -173,7 +175,7 @@ Use `pymarc` for parsing instead of the hand-written XML parsing in the explorat
 
 ## Open decisions
 
-1. **What "country" means** for the catalog: country the work is about (subjects / `043`), country of publication (`008/15-17`) or author nationality. Recommendation: store all three, choose in gold. Ingestion is still driven by subject, the only country filter SRU offers.
+1. ~~**What "country" means**~~ Resolved by ADR-017: silver stores `about_countries` (from `043`), `pub_country` (`008/15-17`) and `harvest_countries` (the SRU query that found it); gold chooses. Author nationality is not in the record.
 2. Country list and the name/adjective terms per country (e.g. `Mexico` + `Mexican`, `Brazil` + `Brazilian`).
 3. Rolling window size (3 vs 5 years).
 4. Connector design: generic per-protocol connectors configured per source (recommended) vs one script per source vs a framework such as `dlt`.

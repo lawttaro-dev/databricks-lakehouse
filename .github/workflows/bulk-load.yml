@@ -1,0 +1,51 @@
+# One-off bulk load of the LoC MDSConnect snapshot (ADR-017), then bronze -> silver.
+# Manual only. qa first with one part (smoke test), then prod with every part.
+# Resumable: a part with its _SUCCESS marker is skipped, so a run cut short can be re-run.
+# The first silver run after ADR-017 rebuilds silver from bronze (new key).
+name: bulk-load
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Environment to load
+        type: choice
+        options: [qa, prod]
+        required: true
+      parts:
+        description: 'MDSConnect parts, e.g. "1" (smoke test) or "1-43"'
+        default: "1"
+        required: true
+
+concurrency:
+  group: extract  # never alongside the daily extraction: both run the loc-sru job
+
+permissions:
+  contents: read
+
+env:
+  DATABRICKS_HOST: https://dbc-fc51ba90-7949.cloud.databricks.com
+  DATABRICKS_AUTH_TYPE: oauth-m2m
+
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    # Same environments as the daily extraction: qa, and prod-data for prod (main only)
+    environment: ${{ inputs.target == 'prod' && 'prod-data' || 'qa' }}
+    timeout-minutes: 180
+    env:
+      DATABRICKS_CLIENT_ID: ${{ secrets.DATABRICKS_CLIENT_ID }}
+      DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      # Inputs go through env, never straight into the script (no shell injection)
+      - name: Land Latin American records
+        env:
+          PARTS: ${{ inputs.parts }}
+          TARGET: ${{ inputs.target }}
+        run: uv run lakehouse-mds --parts "$PARTS" --catalog "$TARGET"
+      - name: Run loc-sru (bronze -> silver)
+        env:
+          TARGET: ${{ inputs.target }}
+        run: .github/scripts/run-job.sh "$TARGET" loc_sru

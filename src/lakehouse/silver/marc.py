@@ -85,3 +85,16 @@ def subject_headings(tag: str) -> Column:
             .alias("vocabulary"),
         ),
     )
+
+
+def normalized_lccn(value: Column) -> Column:
+    """LCCN in its normalized form (LC's rules), so both channels produce the same key.
+
+    "   50012535 " -> "50012535"; "2001-12345" -> "2001012345" (serial padded to 6 digits);
+    anything after "/" (revision info) is dropped. Empty becomes null.
+    """
+    compact = F.lower(F.regexp_replace(F.split(value, "/")[0], r"\s", ""))
+    padded = F.concat(
+        F.substring_index(compact, "-", 1), F.lpad(F.substring_index(compact, "-", -1), 6, "0")
+    )
+    return F.nullif(F.when(compact.contains("-"), padded).otherwise(compact), F.lit(""))

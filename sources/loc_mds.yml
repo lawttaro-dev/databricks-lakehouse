@@ -1,0 +1,20 @@
+# Library of Congress MDSConnect "Books All 2016" snapshot (ADR-017).
+# Measured in docs/02-data-source-loc-catalog.md ("Bulk snapshot").
+source: loc_mds
+protocol: mds
+url_template: https://www.loc.gov/cds/downloads/MDSConnect/BooksAll.2016.part{part:02d}.utf8.gz
+parts: 43
+batch: mds-2016
+
+# Same landing Volume as SRU: bronze reads both; batch=mds-2016 tells the channel
+volume: landing.loc_sru
+page_size: 1000  # records per landed MARCXML page
+
+# A record is kept if any of the three matches (Latin America and the Caribbean)
+filter:
+  # 008/15-17: MARC country of publication
+  published_in: [ag, bl, cl, mx, ck, pe, ve, uy, py, bo, ec, cu, dr, gt, ho, es, nq, cr, pn, pr, ht]
+  # 043 $a geographic area codes: South America, Mexico, Central America, West Indies
+  geo_prefixes: [s-, n-mx, nc, nw]
+  # 650/651 $a $z headings naming a country (name or adjective stem)
+  subject_words: [Argentin, Brazil, Chile, Mexic, Colombia, Peru, Venezuela, Uruguay, Cuba, Bolivia, Ecuador, Paraguay]

@@ -23,12 +23,14 @@ Build a world bibliographic catalog (what was written about each country, per ye
 flowchart LR
     subgraph EXT["External"]
         LOC["Library of Congress<br/>SRU endpoint<br/>lx2.loc.gov:210"]
+        MDS["Library of Congress<br/>MDSConnect snapshot<br/>BooksAll.2016 (43 parts)"]
     end
 
     subgraph RUN["Outside Databricks"]
         CLI["lakehouse-extract<br/>(laptop or GitHub Actions)"]
         CFG[/"sources/loc_sru.yml"/]
         CFG --> CLI
+        BULK["lakehouse-mds<br/>(laptop or bulk-load workflow)<br/>one-off, filters Latin America"]
     end
 
     subgraph DBX["Databricks Free Edition workspace"]
@@ -39,7 +41,7 @@ flowchart LR
         GO[("gold<br/>works by year × country × topic")]
         SYS[("system tables<br/>audit, lineage, billing")]
         VOL -- "Auto Loader<br/>(XML source)" --> BR
-        BR -- "MERGE on record id" --> SI
+        BR -- "MERGE on normalized LCCN" --> SI
         SI -- "aggregations" --> GO
     end
 
@@ -50,6 +52,8 @@ flowchart LR
 
     LOC -- "HTTP, throttled" --> CLI
     CLI -- "Files API (databricks-sdk)" --> VOL
+    MDS -- "gzip MARC 21 download" --> BULK
+    BULK -- "MARCXML pages, Files API" --> VOL
     GO --> SQL
     SYS --> DOCS
     GO --> DOCS
@@ -126,7 +130,7 @@ flowchart LR
 |---|---|---|
 | `landing` | Volumes with files exactly as the source returned them | Never transformed, never deleted by pipelines |
 | `bronze` | One Delta row per source record, the full record kept, plus ingestion metadata. Volume `checkpoints` for streaming state | Append/merge only, nothing dropped |
-| `silver` | Canonical flattened records per source, deduplicated on the source record id. Volume `checkpoints` | Business rules and typing happen here |
+| `silver` | Canonical flattened records per source, one row per work (normalized LCCN, ADR-017). Volume `checkpoints` | Business rules and typing happen here |
 | `gold` | Aggregates for analysis | Rebuilt from silver |
 
 ## 5. Extraction
@@ -192,7 +196,7 @@ sequenceDiagram
 Failure semantics:
 
 - **Budget spent:** the run ends with exit code 0 and reports the pending partitions. The next run with the same batch continues.
-- **Interrupted mid-partition:** that partition has no `_SUCCESS`, so it is redone from the start. Pages are overwritten, and stale pages from a previous attempt may overlap, which is harmless because downstream deduplicates on the record id (MARC `001`).
+- **Interrupted mid-partition:** that partition has no `_SUCCESS`, so it is redone from the start. Pages are overwritten, and stale pages from a previous attempt may overlap, which is harmless because silver deduplicates on the record key (normalized LCCN).
 - **Permanent error** (HTTP 4xx, unexpected diagnostic): exit code 2.
 
 ### Code map
@@ -205,6 +209,18 @@ Failure semantics:
 | `src/lakehouse/extract/storage.py` | `LandingStorage` protocol: `VolumeStorage` (Files API) and `LocalStorage` |
 | `src/lakehouse/extract/cli.py` | `lakehouse-extract` command |
 
+### Bulk snapshot (ADR-017)
+
+`lakehouse-mds` loads the 2016 MDSConnect snapshot once: it downloads each of the 43 gzip parts of binary MARC 21, keeps the records related to Latin America (published there by 008/15-17, geographic area 043, or a country word in a 650/651 subject), and lands them as MARCXML pages of 1,000 records in `landing.loc_sru/batch=mds-2016/part=<NN>/`. A `_SUCCESS` marker per part makes reruns skip finished parts. Bronze reads these pages with the same Auto Loader stream as the SRU pages; silver merges both channels on the normalized LCCN, so the newest version of a work wins whichever channel brought it.
+
+| Module | Responsibility |
+|---|---|
+| `sources/loc_mds.yml` | Snapshot URL template, part count, batch name, Latin America filter |
+| `src/lakehouse/extract/marc21.py` | ISO 2709 reader and MARCXML writer (stdlib only) |
+| `src/lakehouse/extract/mds.py` | Filter, robust download (retries, size and gzip checks, time cap), page landing, resume |
+| `src/lakehouse/extract/mds_cli.py` | `lakehouse-mds` command |
+| `.github/workflows/bulk-load.yml` | Manual run per environment as its service principal, then the `loc_sru` job |
+
 The protocol client is source-agnostic: another library that speaks SRU needs only a new YAML file (ADR-009).
 
 ## 6. Processing
@@ -213,7 +229,7 @@ The protocol client is source-agnostic: another library that speaks SRU needs on
 flowchart LR
     V[("landing Volume<br/>page-*.xml")] -->|"Auto Loader, XML source<br/>rowTag=record, explicit schema<br/>(availableNow, checkpointed)"| P["to_bronze<br/>ids from 001/005,<br/>partitions from the path"]
     P --> B[("bronze.loc_records<br/>record_id, record_modified,<br/>leader, controlfield[], datafield[],<br/>batch, country, year,<br/>source_file, ingested_at")]
-    B -->|"Delta stream (new rows only)<br/>latest version per record_id,<br/>foreachBatch MERGE"| S[("silver.loc_records<br/>title, author, years, languages,<br/>3 country notions, LC class,<br/>subjects as array#lt;struct#gt;")]
+    B -->|"Delta stream (new rows only)<br/>latest version per record_key<br/>(normalized LCCN),<br/>foreachBatch MERGE"| S[("silver.loc_records<br/>title, author, years, languages,<br/>3 country notions, LC class,<br/>subjects as array#lt;struct#gt;")]
     S -->|"group by year, country, topic"| G[("gold.works_by_year_country_topic")]
 
     classDef planned stroke-dasharray: 5 5
@@ -226,7 +242,7 @@ flowchart LR
 - Job `resources/loc_sru_job.yml`: one serverless job per source, tasks `bronze → silver`, both from the project wheel.
 - Written in PySpark as pure `DataFrame -> DataFrame` functions, unit-tested locally. Only the job entry points read and write tables, with the catalog passed as a parameter.
 - Orchestrated as one Lakeflow Job per source (`bronze → silver → gold` tasks), defined in `resources/*.yml`.
-- The same record can match several countries (a work about Argentina and Chile), and the same page can be landed twice. Both are resolved by deduplicating on `record_id` before the MERGE.
+- The same record can match several countries (a work about Argentina and Chile), and the same page can be landed twice. Both are resolved by deduplicating on `record_key` before the MERGE. The key is the normalized LCCN (MARC 010) because the two channels disagree on `001`: SRU puts an internal id there, the MDSConnect snapshot puts the LCCN (ADR-017). Records without an LCCN fall back to `loc-001:<001>`.
 
 ## 7. Implementation status
 
@@ -237,8 +253,9 @@ flowchart LR
 | Asset Bundle with `dev` / `qa` / `prod` targets | Done, job `loc-sru` deployed to dev (by hand), qa (on merge) and prod (`v0.1.0`) |
 | Unity Catalog layout in all three catalogs | Done |
 | SRU extractor (backfill + window, resumable) | Done, running daily in qa and prod |
+| MDSConnect bulk load (ADR-017) | Done in dev; qa and prod through `bulk-load.yml` after merge |
 | Bronze: Auto Loader + XML source | Done, running in dev, qa and prod (prod: 239,187 rows on 2026-12-17) |
-| Silver: flatten + MERGE | Done, running in dev, qa and prod (prod: 140,669 records on 2026-12-17) |
+| Silver: flatten + MERGE (keyed on normalized LCCN since ADR-017) | Done, running in dev, qa and prod (prod: 140,669 records on 2026-12-17) |
 | Gold | Planned |
 | CI/CD (GitHub Actions, service principal) | Done: PR checks, qa deploy on merge, prod deploy on tag with approval (ADR-013) |
 | Scheduled extraction in GitHub Actions | Running daily (ADR-014); bronze/silver runs pause while the Free Edition workspace is idle (ADR-016) |
