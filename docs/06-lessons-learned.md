@@ -18,7 +18,8 @@ What surprised us while building, newest first. Each entry: what happened, why, 
 - **The audit log explained it.** `system.access.audit` shows the block starting 4-6 days after the last human event in the workspace, and lifting within hours of the owner logging in, three times out of three (11-16: refused 09:03, login 15:04, accepted 15:29; 12-09: login 13:14, accepted 13:33; 12-17: refused 13:14, login 18:05, accepted 18:23). Undocumented; our reading is that Free Edition pauses unattended automation.
 - **Look at the audit log before blaming the platform.** We first concluded "Databricks is blocking us and nothing can be done"; one query grouping events per day by human vs service principal showed the pattern.
 - **No usage is recorded while it lasts**, not even storage, which made billing look like the place to search.
-- **Changes:** ADR-015. The extract workflow runs jobs through `.github/scripts/run-job.sh`: a warning on the first blocked day, a failure (and an email that says "log in") once the job has not succeeded for 2 days.
+- **A workaround can fight the goal.** The first fix (ADR-015) made the owner log in every 3 days, which turned a person into a pipeline component in a project meant to run unattended. Replaced the same day by ADR-016: on Free Edition the block is a limit of the lab, reported as a warning; the real fix is a paid workspace once the catalog has consumers.
+- **Changes:** the extract workflow runs jobs through `.github/scripts/run-job.sh`, which reports the block as a warning and fails on any other error.
 
 ## 2026-11-16 — Nine red scheduled runs
 
