@@ -13,6 +13,7 @@ dependencies = [
 
 [project.scripts]
 lakehouse-extract = "lakehouse.extract.cli:main"
+lakehouse-mds = "lakehouse.extract.mds_cli:main"
 lakehouse-bronze = "lakehouse.bronze.job:main"
 lakehouse-silver = "lakehouse.silver.job:main"
 

@@ -10,7 +10,9 @@ SUBJECT = (
     "periods:array<string>,forms:array<string>,vocabulary:string>"
 )
 SILVER_COLUMNS = [
+    ("record_key", "string"),
     ("record_id", "string"),
+    ("channel", "string"),
     ("record_modified", "timestamp"),
     ("title", "string"),
     ("responsibility", "string"),
@@ -23,6 +25,7 @@ SILVER_COLUMNS = [
     ("language", "string"),
     ("languages", "array<string>"),
     ("geo_areas", "array<string>"),
+    ("about_countries", "array<string>"),
     ("lc_call_number", "string"),
     ("lc_class", "string"),
     ("publication", "string"),

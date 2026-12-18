@@ -2,6 +2,13 @@
 
 What surprised us while building, newest first. Each entry: what happened, why, and what we changed. Decisions themselves live in [03-decisions.md](03-decisions.md).
 
+## 2026-12-18 — Loading the bulk snapshot
+
+- **Changing a MERGE key means rebuilding the table.** Silver was keyed on `001`; ADR-017 keys it on the normalized LCCN. A streaming MERGE cannot change its key in place (old rows would never match new ones), so the silver job detects a table without `record_key`, drops it with its checkpoint, and replays bronze. Bronze keeps everything as received, which is what makes this cheap.
+- **ANSI mode bites on empty strings.** `regexp_extract` returns `""` when the path has no `year=` segment (snapshot pages), and casting `""` to int fails under ANSI. Wrap it in `nullif(..., "")`.
+- **MARCXML needs cleaning.** Old binary MARC records carry control characters that are illegal in XML 1.0; the writer strips them, otherwise the page is not well-formed XML.
+- **Two channels, one key.** The SRU record for a work and its snapshot version have different `001` but the same LCCN once normalized (spaces stripped, suffix after `/` dropped, serial padded to 6 digits).
+
 ## 2026-12-17 — Exploring NLP and a bulk snapshot
 
 - **A free LLM service for the NLP phase.** UNC Supercómputo serves open models to the UNC community for academic and scientific use (Open WebUI, OpenAI-compatible API, no daily token cap): `qwen4-35b`, `gemma4-26b` for chat, `bge-m3` (multilingual) for embeddings. 600 embeddings took ~40 s. Databricks Free Edition has no outbound internet, so calls must run outside, like the extractor.

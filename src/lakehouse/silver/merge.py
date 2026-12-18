@@ -11,7 +11,7 @@ COUNTRIES_UNION = "array_sort(array_union(t.harvest_countries, s.harvest_countri
 
 
 def merge_into(updates: DataFrame, table: str) -> None:
-    """MERGE `updates` (one row per record_id) into `table`, creating it on the first run.
+    """MERGE `updates` (one row per record_key) into `table`, creating it on the first run.
 
     - New record: inserted.
     - Known record with a newer 005: every column replaced, countries unioned.
@@ -28,7 +28,7 @@ def merge_into(updates: DataFrame, table: str) -> None:
     (
         DeltaTable.forName(spark, table)
         .alias("t")
-        .merge(updates.alias("s"), "t.record_id = s.record_id")
+        .merge(updates.alias("s"), "t.record_key = s.record_key")
         .whenMatchedUpdate(condition=NEWER, set=replace_all)
         .whenMatchedUpdate(
             condition="size(array_except(s.harvest_countries, t.harvest_countries)) > 0",

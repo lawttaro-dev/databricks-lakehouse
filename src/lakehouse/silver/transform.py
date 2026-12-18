@@ -9,10 +9,12 @@ from pyspark.sql import functions as F
 from lakehouse.catalog import TableDoc
 from lakehouse.silver.marc import (
     all_subfields,
+    controlfield,
     first_datafield,
     first_subfield,
     fixed_field,
     joined,
+    normalized_lccn,
     subject_headings,
     tidy,
 )
@@ -25,12 +27,21 @@ SILVER_DOC = TableDoc(
     name="loc_records",
     schema="silver",
     description=(
-        "Library of Congress catalog records, one row per record (MARC 001): the latest "
-        "version by 005, flattened into canonical columns. Upserted from bronze.loc_records "
-        "with MERGE (ADR-012). Trailing ISBD punctuation is removed from text fields."
+        "Library of Congress catalog records, one row per work (normalized LCCN, ADR-017): "
+        "the latest version by 005 from either channel (SRU or the MDSConnect snapshot), "
+        "flattened into canonical columns. Upserted from bronze.loc_records with MERGE "
+        "(ADR-012). Trailing ISBD punctuation is removed from text fields."
     ),
     columns={
-        "record_id": "MARC 001: LoC record control number. Unique.",
+        "record_key": (
+            "Unique key: the normalized LCCN (010 $a), the same through both channels; "
+            "loc-001:<001> for the few records without one."
+        ),
+        "record_id": (
+            "MARC 001 of the kept version: LoC's internal record id (SRU) or the LCCN "
+            "(MDSConnect). Use record_key to join."
+        ),
+        "channel": "Where the kept version came from: sru (daily harvest) or mds (2016 snapshot).",
         "record_modified": "MARC 005: when LoC last changed the record. Drives updates.",
         "title": "245 $a $b: title and subtitle.",
         "responsibility": "245 $c: statement of responsibility as printed (authors, editors).",
@@ -43,6 +54,10 @@ SILVER_DOC = TableDoc(
         "language": "008/35-37: main language, MARC code (spa, eng, por).",
         "languages": "041 $a: every language of the work (original and translations).",
         "geo_areas": "043 $a: geographic areas the work is about (s-ag Argentina, s-cl Chile).",
+        "about_countries": (
+            "Latin American countries the work is about, from geo_areas, as ISO codes "
+            '(AR, BR, ...), sorted. The "about" meaning of country (ADR-017).'
+        ),
         "lc_call_number": "050 $a $b: LC call number.",
         "lc_class": "Leading letters of the LC call number; the first letter is the discipline.",
         "publication": "264 (2nd indicator 1) or 260, $a $b $c: place, publisher, date.",
@@ -53,27 +68,49 @@ SILVER_DOC = TableDoc(
         "isbns": "020 $a: valid ISBNs (cancelled or invalid ones in $z are left out).",
         "oclc": "035 $a (OCoLC) number: OCLC WorldCat id, to link with other catalogs.",
         "harvest_countries": (
-            "Every country query that returned the record (AR, MX, BR, CL), sorted. "
-            "More than one for works about several countries."
+            "Every SRU country query that returned the record (AR, MX, BR, CL), sorted. "
+            "Empty for works only in the MDSConnect snapshot."
         ),
         "ingested_at": "When the stored version was written to bronze.",
     },
 )
 
 
-def latest_per_record(bronze: DataFrame) -> DataFrame:
-    """One row per record_id: the newest version (by 005), with every country it matched.
+# 043 codes (trailing dashes stripped) -> ISO 3166 codes, Latin America and the Caribbean
+GEO_TO_COUNTRY = {
+    "s-ag": "AR", "s-bl": "BR", "s-cl": "CL", "n-mx": "MX", "s-ck": "CO", "s-pe": "PE",
+    "s-ve": "VE", "s-uy": "UY", "s-py": "PY", "s-bo": "BO", "s-ec": "EC", "nwcu": "CU",
+    "nwdr": "DO", "ncgt": "GT", "ncho": "HN", "nces": "SV", "ncnq": "NI", "nccr": "CR",
+    "ncpn": "PA", "nwpr": "PR", "nwht": "HT",
+}  # fmt: skip
 
-    The same record shows up several times in bronze: landed twice (re-harvests, overlapping
-    pages) or matched by several country queries (a work about Argentina and Chile).
+
+def with_keys(bronze: DataFrame) -> DataFrame:
+    """Add `record_key` (one value per work, whatever the channel) and `channel`."""
+    lccn = normalized_lccn(first_subfield(first_datafield("010"), "a"))
+    return bronze.withColumns(
+        {
+            "record_key": F.coalesce(lccn, F.concat(F.lit("loc-001:"), controlfield("001"))),
+            "channel": F.when(F.col("batch").startswith("mds"), "mds").otherwise("sru"),
+        }
+    )
+
+
+def latest_per_record(bronze: DataFrame) -> DataFrame:
+    """One row per record_key: the newest version (by 005), with every country it matched.
+
+    The same work shows up several times in bronze: landed twice (re-harvests, overlapping
+    pages), matched by several country queries (a work about Argentina and Chile), or
+    delivered by both channels (SRU and the MDSConnect snapshot, ADR-017).
     """
-    by_record = Window.partitionBy("record_id")
+    by_record = Window.partitionBy("record_key")
     newest_first = by_record.orderBy(
         F.col("record_modified").desc_nulls_last(), F.col("ingested_at").desc()
     )
     countries = F.array_sort(F.collect_set("country").over(by_record))
     return (
-        bronze.withColumn("harvest_countries", countries)
+        with_keys(bronze)
+        .withColumn("harvest_countries", countries)
         .withColumn("rank", F.row_number().over(newest_first))
         .where("rank = 1")
         .drop("rank")
@@ -89,8 +126,14 @@ def flatten(records: DataFrame) -> DataFrame:
     pub_year = fixed_field("008", 7, 4)
     oclc = F.filter(all_subfields("035", "a"), lambda value: value.rlike(r"^\(OCoLC\)\d+$"))
 
+    geo_areas = F.transform(all_subfields("043", "a"), strip_trailing_dashes)
+    country_of = F.create_map(*[F.lit(x) for pair in GEO_TO_COUNTRY.items() for x in pair])
+    about = F.filter(F.transform(geo_areas, lambda code: country_of[code]), F.isnotnull)
+
     return records.select(
+        "record_key",
         "record_id",
+        "channel",
         "record_modified",
         joined(title, "a", "b").alias("title"),
         joined(title, "c").alias("responsibility"),
@@ -103,7 +146,8 @@ def flatten(records: DataFrame) -> DataFrame:
         fixed_field("008", 15, 3).alias("pub_country"),
         fixed_field("008", 35, 3).alias("language"),
         all_subfields("041", "a").alias("languages"),
-        F.transform(all_subfields("043", "a"), strip_trailing_dashes).alias("geo_areas"),
+        geo_areas.alias("geo_areas"),
+        F.array_sort(F.array_distinct(about)).alias("about_countries"),
         joined(call_number, "a", "b").alias("lc_call_number"),
         F.nullif(
             F.regexp_extract(first_subfield(call_number, "a"), r"^[A-Z]+", 0), F.lit("")

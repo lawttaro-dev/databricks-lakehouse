@@ -12,13 +12,17 @@ BRONZE_DOC = TableDoc(
     name="loc_records",
     schema="bronze",
     description=(
-        "Library of Congress catalog records (MARC21) as landed from SRU, one row per record "
-        "per landed page. Nothing is filtered or deduplicated: the same record can appear "
-        "several times (re-harvests, repeated pages, several country queries). Source: Volume "
+        "Library of Congress catalog records (MARC21) as landed from SRU and from the "
+        "MDSConnect snapshot (ADR-017), one row per record per landed page. Nothing is "
+        "filtered or deduplicated: the same record can appear several times (re-harvests, "
+        "repeated pages, several country queries, both channels). Source: Volume "
         "landing.loc_sru, ingested by Auto Loader."
     ),
     columns={
-        "record_id": "MARC 001: LoC record control number. Not unique in bronze.",
+        "record_id": (
+            "MARC 001 as delivered: LoC's internal record id in SRU, the LCCN in MDSConnect. "
+            "Not unique in bronze."
+        ),
         "record_modified": "MARC 005: when LoC last changed the record. Null if absent.",
         "leader": "MARC leader: 24 fixed positions (record status, type, encoding level).",
         "controlfield": "MARC control fields 001-009 as {_tag, _VALUE}, in record order.",
@@ -27,15 +31,18 @@ BRONZE_DOC = TableDoc(
             "in record order. The full record: nothing is dropped."
         ),
         "batch": (
-            "Extraction batch: backfill-<from>-<to> or window-<run date>. "
-            "From the landing path batch=<batch>/."
+            "Extraction batch: backfill-<from>-<to> or window-<run date> (SRU), "
+            "mds-2016 (MDSConnect bulk snapshot, ADR-017). From the landing path batch=<batch>/."
         ),
         "country": (
-            "Country code whose subject query returned the record (AR, MX, BR, CL). "
-            "From the landing path."
+            "Country code whose SRU subject query returned the record (AR, MX, BR, CL). "
+            "From the landing path. Null for the MDSConnect snapshot (batch mds-2016)."
         ),
-        "year": "Publication year used in the query (dc.date). From the landing path.",
-        "source_file": "Full path of the landed SRU page the record came from.",
+        "year": (
+            "Publication year used in the SRU query (dc.date). From the landing path. "
+            "Null for the MDSConnect snapshot."
+        ),
+        "source_file": "Full path of the landed page the record came from.",
         "ingested_at": "When the row was written to bronze.",
     },
 )
@@ -52,8 +59,12 @@ def controlfield(tag: str) -> Column:
 
 
 def path_segment(path: Column, key: str) -> Column:
-    """Value of a Hive-style `key=value` folder in a file path."""
-    return F.regexp_extract(path, rf"/{key}=([^/]+)/", 1)
+    """Value of a Hive-style `key=value` folder in a file path, null if the path has none.
+
+    MDSConnect pages (ADR-017) have no country or year folders. Null, not "", so that
+    casting the year works under ANSI mode.
+    """
+    return F.nullif(F.regexp_extract(path, rf"/{key}=([^/]+)/", 1), F.lit(""))
 
 
 def to_bronze(pages: DataFrame) -> DataFrame:
